@@ -16,9 +16,9 @@
 
 ## 1. Flagship Psychological & Cognitive Tools
 
-### Interactive Mental Wellness Lab (183-Tool Hub)
+### Interactive Mental Wellness Lab (190-Tool Hub)
 - **Primary URL**: `https://dopabrain.com/portal/tools/wellness-lab.html`
-- **Scope**: Unified 12-language interactive directory indexing all 183 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
+- **Scope**: Unified 12-language interactive directory indexing all 190 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
 
 ### Gaslighting & Manipulation Reality-Check Log
 - **Primary URL**: `https://dopabrain.com/portal/tools/gaslighting-reality-check.html`
@@ -402,7 +402,7 @@
 - **Daily Affirmation Cards**: `https://dopabrain.com/affirmation/`
 - **White Noise Ambient Player**: `https://dopabrain.com/white-noise/`
 
-### Additional Mental Wellness Labs (Expanded Through Wave 78 — 183 Total)
+### Additional Mental Wellness Labs (Expanded Through Wave 78 — 190 Total)
 - [Working Memory & Focus Span Trainer](https://dopabrain.com/portal/tools/working-memory-span-trainer.html): Audit 5 working-memory drains and build a distraction-proof 15-minute focus sprint locally.
 - [Attention Switching & Context-Shift Lab](https://dopabrain.com/portal/tools/attention-switching-agility-lab.html): Audit 5 context-switching traps and install a 60-second clean transition ritual locally.
 - [Deep Work & Distraction Friction Audit](https://dopabrain.com/portal/tools/deep-work-focus-readiness.html): Score 5 pre-flight readiness levers and launch a clean 25- or 50-minute deep work block.
@@ -536,3 +536,10 @@
 - [Year-End & Holiday Loneliness Gentle Connection Plan](https://dopabrain.com/portal/tools/year-end-loneliness-gentle-connection-plan.html) (relationships, 12 languages, 100% browser-local): Feeling isolated while social feeds showcase curated holiday parties? Ease December/New Year loneliness with 3 low-pressure micro-connection steps and warm solo rituals locally.
 - [First Monday of 2027 Back-to-Work Calm Re-Entry Plan](https://dopabrain.com/portal/tools/january-back-to-work-sunday-reset.html) (burnout, 12 languages, 100% browser-local): Dreading the first January workday, 300 unread emails, and post-holiday shock? Use a 2-hour Day-1 triage ramp and Sunday night calm anchor locally.
 - [2027 New Year Sleep-Clock & Post-Holiday Rhythm Reset](https://dopabrain.com/portal/tools/sleep-schedule-reset-2027-new-year.html) (sleep, 12 languages, 100% browser-local): Stayed up past 2 AM all holiday week and now staring at the ceiling before 2027 workdays? Shift your sleep clock back gently in 3–5 days without forcing sleepless tossing locally.
+- [Bitcoin, Crypto & Stock FOMO Revenge-Trading Breaker](https://dopabrain.com/portal/tools/crypto-fomo-revenge-trading-breaker.html) (anxiety, 12 languages, 100% browser-local): Tempted to chase a sudden 12% green candle or revenge-trade after a red-day loss? Audit 5 behavioral-finance impulse loops and activate a 15-minute cooling-off shield locally.
+- [Portfolio Red-Day Anxiety & Chart-Checking Compulsion Reset](https://dopabrain.com/portal/tools/portfolio-red-day-chart-compulsion-reset.html) (anxiety, 12 languages, 100% browser-local): Checked your crypto or stock app 40 times today staring at red numbers? Understand Myopic Loss Aversion and install a calm 2-window check-in boundary locally.
+- [Situationship, Mixed Signals & Breadcrumbing Reality Decoder](https://dopabrain.com/portal/tools/situationship-mixed-signals-reality-check.html) (relationships, 12 languages, 100% browser-local): Warm and intense one night, then cold and vague for 4 days? Decode intermittent reinforcement vs genuine busyness and copy a calm, dignified clarity script locally.
+- [Ex-Partner 1 AM Texting & Social-Stalking Impulse Shield](https://dopabrain.com/portal/tools/ex-partner-1am-texting-orbiting-shield.html) (relationships, 12 languages, 100% browser-local): Hovering over your ex’s Instagram Story or drafting a 1 AM "just checking in" text? Interrupt breakup withdrawal cravings in 5 minutes and protect your morning dignity locally.
+- [Jealousy, Retroactive Comparison & "Online Status" Spiral Breaker](https://dopabrain.com/portal/tools/retroactive-jealousy-partner-phone-calm.html) (relationships, 12 languages, 100% browser-local): Obsessing over a partner’s past, social likes, or "Last Seen" timestamp? Calm anxious jealousy loops locally before sending an accusatory text you regret.
+- [Short-Form (Reels/TikTok/Shorts) 2 AM Scroll-Trance Breaker](https://dopabrain.com/portal/tools/shortform-2am-scroll-trance-breaker.html) (focus, 12 languages, 100% browser-local): Said "just one more video" 45 minutes ago and now your thumb won’t stop? Break the variable-reward dopamine trance in 90 seconds with a physical exit cue locally.
+- [Luxury Flex Envy & Algorithm Rage-Bait 3-Min Mood Detox](https://dopabrain.com/portal/tools/social-flex-ragebait-envy-detox.html) (burnout, 12 languages, 100% browser-local): Watched one 15-second wealth-flex or outrage clip and suddenly feel angry, behind in life, or inadequate? Disarm algorithmic emotional hijacking in 3 minutes locally.
