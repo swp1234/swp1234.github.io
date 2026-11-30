@@ -16,9 +16,9 @@
 
 ## 1. Flagship Psychological & Cognitive Tools
 
-### Interactive Mental Wellness Lab (170-Tool Hub)
+### Interactive Mental Wellness Lab (183-Tool Hub)
 - **Primary URL**: `https://dopabrain.com/portal/tools/wellness-lab.html`
-- **Scope**: Unified 12-language interactive directory indexing all 170 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
+- **Scope**: Unified 12-language interactive directory indexing all 183 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
 
 ### Gaslighting & Manipulation Reality-Check Log
 - **Primary URL**: `https://dopabrain.com/portal/tools/gaslighting-reality-check.html`
@@ -402,7 +402,7 @@
 - **Daily Affirmation Cards**: `https://dopabrain.com/affirmation/`
 - **White Noise Ambient Player**: `https://dopabrain.com/white-noise/`
 
-### Additional Mental Wellness Labs (Expanded Through Wave 78 — 170 Total)
+### Additional Mental Wellness Labs (Expanded Through Wave 78 — 183 Total)
 - [Working Memory & Focus Span Trainer](https://dopabrain.com/portal/tools/working-memory-span-trainer.html): Audit 5 working-memory drains and build a distraction-proof 15-minute focus sprint locally.
 - [Attention Switching & Context-Shift Lab](https://dopabrain.com/portal/tools/attention-switching-agility-lab.html): Audit 5 context-switching traps and install a 60-second clean transition ritual locally.
 - [Deep Work & Distraction Friction Audit](https://dopabrain.com/portal/tools/deep-work-focus-readiness.html): Score 5 pre-flight readiness levers and launch a clean 25- or 50-minute deep work block.
@@ -523,3 +523,16 @@
 - [Unsolicited Advice Polite Deflector Scripts](https://dopabrain.com/portal/tools/unsolicited-advice-polite-deflector.html): End nosey lectures in 10 seconds without JADE arguing using warm, graceful topic-pivot scripts.
 - [Late Dinner & Heavy-Meal Sleep Recovery Plan](https://dopabrain.com/portal/tools/late-night-heavy-meal-sleep-reset.html): Ease fullness and midnight restlessness after eating late with a 10-min stroll, left-side rest & zero guilt.
 - [Sleep-Tracker Score Anxiety (Orthosomnia) Reset](https://dopabrain.com/portal/tools/sleep-tracker-orthosomnia-calm-reset.html): Break morning sleep-score nocebo and wearable perfectionism with a 7-day body-first trust reset.
+- [2026 Year-End Quiet Burnout & Decompression Reset](https://dopabrain.com/portal/tools/year-end-quiet-burnout-decompression.html) (burnout, 12 languages, 100% browser-local): Physically online for Q4 wrap-up yet emotionally checked out? Audit 5 quiet-burnout leaks and build a 7-day December decompression ramp locally.
+- [2027 Anti-Resolution & Identity Habit Architect](https://dopabrain.com/portal/tools/new-year-2027-anti-resolution-builder.html) (focus, 12 languages, 100% browser-local): Tired of January resolutions dying by week three? Replace willpower goals with 1 identity anchor, an If-Then cue, and a "Bad-Day" Minimum Viable Habit locally.
+- [Quitter’s Day (Jan 10) Habit Slump Rescue Kit](https://dopabrain.com/portal/tools/quitters-day-january-habit-rescue.html) (focus, 12 languages, 100% browser-local): Did your 2027 New Year routine already slip in week two? Diagnose the exact friction point without shame and restart with a 2-minute Non-Zero Day rescue plan.
+- [Popcorn Brain & Short-Form 2027 Dopamine Reset](https://dopabrain.com/portal/tools/popcorn-brain-2027-dopamine-reset.html) (focus, 12 languages, 100% browser-local): Struggling to read 3 pages or watch a movie without grabbing your phone? Measure short-form attention fragmentation and build a 7-day 2027 analog focus reset locally.
+- [2027 AI-Era Career Anxiety & Human Edge Audit](https://dopabrain.com/portal/tools/agentic-ai-2027-career-calm-audit.html) (burnout, 12 languages, 100% browser-local): Overwhelmed by 2027 Agentic AI headlines and skill-obsolescence dread? Separate headline hype from grounded adaptation and map 3 irreplaceable human strengths locally.
+- [Year-End Spending Guilt & 2027 Money Calm Triage](https://dopabrain.com/portal/tools/holiday-spending-financial-calm-reset.html) (anxiety, 12 languages, 100% browser-local): Feeling December gift pressure, inflation fatigue, or January credit-card dread? Triage 5 money-anxiety loops and draft a calm 3-bucket 2027 financial boundary plan locally.
+- [December Party Fatigue & Polite RSVP Decline Filter](https://dopabrain.com/portal/tools/december-social-fatigue-rsvp-filter.html) (relationships, 12 languages, 100% browser-local): Stretched thin by office parties, reunions, and holiday dinners? Score any invite against your social battery and copy warm, guilt-free decline or 60-min cameo scripts locally.
+- [Dark Winter Mornings & January Blue Monday Energy Plan](https://dopabrain.com/portal/tools/winter-solstice-circadian-energy-plan.html) (sleep, 12 languages, 100% browser-local): Waking up sluggish in pitch-dark December mornings or dreading January’s Blue Monday slump? Audit 5 circadian winter drains and build a morning light + energy protocol locally.
+- [Dry January & 2027 Habit-Break 10-Min Urge Surfer](https://dopabrain.com/portal/tools/dry-january-urge-surf-companion.html) (anxiety, 12 languages, 100% browser-local): Doing Dry January, Sugar-Free January, or a No-Scroll reset in 2027? Spot 5 evening craving triggers and ride out the 10-minute wave with a proven urge-surfing script locally.
+- [2027 Future-Self Quarterly Compass & Energy Map](https://dopabrain.com/portal/tools/future-self-2027-quarterly-compass.html) (sleep, 12 languages, 100% browser-local): Overwhelmed by blank 12-month planners? Bridge temporal discounting by choosing 1 calm Q1–Q4 2027 theme, 3 Stop-Doing boundaries, and one weekly anchor locally.
+- [Year-End & Holiday Loneliness Gentle Connection Plan](https://dopabrain.com/portal/tools/year-end-loneliness-gentle-connection-plan.html) (relationships, 12 languages, 100% browser-local): Feeling isolated while social feeds showcase curated holiday parties? Ease December/New Year loneliness with 3 low-pressure micro-connection steps and warm solo rituals locally.
+- [First Monday of 2027 Back-to-Work Calm Re-Entry Plan](https://dopabrain.com/portal/tools/january-back-to-work-sunday-reset.html) (burnout, 12 languages, 100% browser-local): Dreading the first January workday, 300 unread emails, and post-holiday shock? Use a 2-hour Day-1 triage ramp and Sunday night calm anchor locally.
+- [2027 New Year Sleep-Clock & Post-Holiday Rhythm Reset](https://dopabrain.com/portal/tools/sleep-schedule-reset-2027-new-year.html) (sleep, 12 languages, 100% browser-local): Stayed up past 2 AM all holiday week and now staring at the ceiling before 2027 workdays? Shift your sleep clock back gently in 3–5 days without forcing sleepless tossing locally.
