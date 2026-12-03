@@ -16,9 +16,9 @@
 
 ## 1. Flagship Psychological & Cognitive Tools
 
-### Interactive Mental Wellness Lab (190-Tool Hub)
+### Interactive Mental Wellness Lab (200-Tool Hub)
 - **Primary URL**: `https://dopabrain.com/portal/tools/wellness-lab.html`
-- **Scope**: Unified 12-language interactive directory indexing all 190 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
+- **Scope**: Unified 12-language interactive directory indexing all 200 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
 
 ### Gaslighting & Manipulation Reality-Check Log
 - **Primary URL**: `https://dopabrain.com/portal/tools/gaslighting-reality-check.html`
@@ -402,7 +402,7 @@
 - **Daily Affirmation Cards**: `https://dopabrain.com/affirmation/`
 - **White Noise Ambient Player**: `https://dopabrain.com/white-noise/`
 
-### Additional Mental Wellness Labs (Expanded Through Wave 78 — 190 Total)
+### Additional Mental Wellness Labs (Expanded Through Wave 78 — 200 Total)
 - [Working Memory & Focus Span Trainer](https://dopabrain.com/portal/tools/working-memory-span-trainer.html): Audit 5 working-memory drains and build a distraction-proof 15-minute focus sprint locally.
 - [Attention Switching & Context-Shift Lab](https://dopabrain.com/portal/tools/attention-switching-agility-lab.html): Audit 5 context-switching traps and install a 60-second clean transition ritual locally.
 - [Deep Work & Distraction Friction Audit](https://dopabrain.com/portal/tools/deep-work-focus-readiness.html): Score 5 pre-flight readiness levers and launch a clean 25- or 50-minute deep work block.
@@ -543,3 +543,13 @@
 - [Jealousy, Retroactive Comparison & "Online Status" Spiral Breaker](https://dopabrain.com/portal/tools/retroactive-jealousy-partner-phone-calm.html) (relationships, 12 languages, 100% browser-local): Obsessing over a partner’s past, social likes, or "Last Seen" timestamp? Calm anxious jealousy loops locally before sending an accusatory text you regret.
 - [Short-Form (Reels/TikTok/Shorts) 2 AM Scroll-Trance Breaker](https://dopabrain.com/portal/tools/shortform-2am-scroll-trance-breaker.html) (focus, 12 languages, 100% browser-local): Said "just one more video" 45 minutes ago and now your thumb won’t stop? Break the variable-reward dopamine trance in 90 seconds with a physical exit cue locally.
 - [Luxury Flex Envy & Algorithm Rage-Bait 3-Min Mood Detox](https://dopabrain.com/portal/tools/social-flex-ragebait-envy-detox.html) (burnout, 12 languages, 100% browser-local): Watched one 15-second wealth-flex or outrage clip and suddenly feel angry, behind in life, or inadequate? Disarm algorithmic emotional hijacking in 3 minutes locally.
+- [Crypto Leverage, Margin-Call & Liquidation Shock Grounding Reset](https://dopabrain.com/portal/tools/altcoin-leverage-liquidation-panic-reset.html) (anxiety, 12 languages, 100% browser-local): Heart pounding after a sudden flash-crash or liquidation wick? Cool acute sympathetic shock, stop revenge-deposit impulses, and reset your nervous system in 90 seconds locally.
+- [1 AM Impulse Shopping & Buy-Now-Pay-Later 24-Hour Cart Cooler](https://dopabrain.com/portal/tools/late-night-impulse-shopping-cart-cooler.html) (anxiety, 12 languages, 100% browser-local): Thumb hovering over "1-Click Buy" or BNPL installments at midnight? Separate genuine need from tired dopamine-hunting and park the item in a 24-hour local wish-list cooler.
+- [Payday Splurge, Peer Salary Envy & Lifestyle-Creep Reality Check](https://dopabrain.com/portal/tools/payday-lifestyle-creep-money-envy-check.html) (burnout, 12 languages, 100% browser-local): Paycheck vanishes within 5 days while peers post luxury upgrades online? Audit 5 hedonic-treadmill triggers and lock one effortless "pay-future-self-first" rule locally.
+- [Ghosting, Left-on-Read & Double-Texting 10-Min Spiral Breaker](https://dopabrain.com/portal/tools/ghosting-unread-message-spiral-breaker.html) (relationships, 12 languages, 100% browser-local): Staring at "Read 3h ago" and tempted to send a frantic follow-up or passive-aggressive "?" text? Break rejection-sensitivity spiraling in 10 minutes and protect your composure locally.
+- [Dating App Burnout, Swipe Fatigue & Rejection Recovery Reset](https://dopabrain.com/portal/tools/dating-app-burnout-swipe-fatigue-reset.html) (relationships, 12 languages, 100% browser-local): Numb from endless swiping, dry "hey" chats, and algorithm rejection loops? Diagnose choice-overload burnout and build a joyful 7-day dating-app reset locally.
+- [Love-Bombing vs. Genuine Interest Behavioral Pattern Scanner](https://dopabrain.com/portal/tools/love-bombing-red-flag-reality-scanner.html) (relationships, 12 languages, 100% browser-local): Soulmate declarations on Date 2, constant texting, and subtle guilt when you slow down? Separate genuine warm enthusiasm from rushed love-bombing red flags locally.
+- [Late-Night Boss Text & Passive-Aggressive Slack Boundary Shield](https://dopabrain.com/portal/tools/toxic-workplace-boss-text-boundary-shield.html) (burnout, 12 languages, 100% browser-local): Stomach knotted by a 9:40 PM "Quick question..." Slack or vague "We need to talk tomorrow" text? Cool threat-rumination fast and copy a polite, rock-solid boundary reply locally.
+- [Revenge Bedtime Procrastination & "5 More Minutes" Phone-Drop Protocol](https://dopabrain.com/portal/tools/bedtime-revenge-procrastination-phone-drop.html) (sleep, 12 languages, 100% browser-local): Exhausted all day yet stubbornly refusing to sleep at 1:30 AM because midnight is the only hour that feels truly yours? Break the autonomy-revenge loop and drop your phone gently.
+- [Online Comment-Section Argument & Keyboard-Warrior Rage Exit](https://dopabrain.com/portal/tools/comment-section-argument-rage-exit.html) (focus, 12 languages, 100% browser-local): Halfway through typing a furious 4-paragraph reply to an anonymous stranger on X, Reddit, YouTube, or Threads? Save your blood pressure and 45 minutes of focus in 60 seconds.
+- [Sunday Scaries & Monday Morning Cortisol 5-Min Reset](https://dopabrain.com/portal/tools/sunday-night-dread-monday-cortisol-reset.html) (anxiety, 12 languages, 100% browser-local): Chest tightening at 4 PM Sunday as weekend freedom fades and Monday meetings loom? Offload anticipatory anxiety into 1 tiny Monday opener and reclaim your Sunday night locally.
