@@ -16,9 +16,9 @@
 
 ## 1. Flagship Psychological & Cognitive Tools
 
-### Interactive Mental Wellness Lab (200-Tool Hub)
+### Interactive Mental Wellness Lab (210-Tool Hub)
 - **Primary URL**: `https://dopabrain.com/portal/tools/wellness-lab.html`
-- **Scope**: Unified 12-language interactive directory indexing all 200 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
+- **Scope**: Unified 12-language interactive directory indexing all 210 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
 
 ### Gaslighting & Manipulation Reality-Check Log
 - **Primary URL**: `https://dopabrain.com/portal/tools/gaslighting-reality-check.html`
@@ -402,7 +402,7 @@
 - **Daily Affirmation Cards**: `https://dopabrain.com/affirmation/`
 - **White Noise Ambient Player**: `https://dopabrain.com/white-noise/`
 
-### Additional Mental Wellness Labs (Expanded Through Wave 78 — 200 Total)
+### Additional Mental Wellness Labs (Expanded Through Wave 78 — 210 Total)
 - [Working Memory & Focus Span Trainer](https://dopabrain.com/portal/tools/working-memory-span-trainer.html): Audit 5 working-memory drains and build a distraction-proof 15-minute focus sprint locally.
 - [Attention Switching & Context-Shift Lab](https://dopabrain.com/portal/tools/attention-switching-agility-lab.html): Audit 5 context-switching traps and install a 60-second clean transition ritual locally.
 - [Deep Work & Distraction Friction Audit](https://dopabrain.com/portal/tools/deep-work-focus-readiness.html): Score 5 pre-flight readiness levers and launch a clean 25- or 50-minute deep work block.
@@ -553,3 +553,13 @@
 - [Revenge Bedtime Procrastination & "5 More Minutes" Phone-Drop Protocol](https://dopabrain.com/portal/tools/bedtime-revenge-procrastination-phone-drop.html) (sleep, 12 languages, 100% browser-local): Exhausted all day yet stubbornly refusing to sleep at 1:30 AM because midnight is the only hour that feels truly yours? Break the autonomy-revenge loop and drop your phone gently.
 - [Online Comment-Section Argument & Keyboard-Warrior Rage Exit](https://dopabrain.com/portal/tools/comment-section-argument-rage-exit.html) (focus, 12 languages, 100% browser-local): Halfway through typing a furious 4-paragraph reply to an anonymous stranger on X, Reddit, YouTube, or Threads? Save your blood pressure and 45 minutes of focus in 60 seconds.
 - [Sunday Scaries & Monday Morning Cortisol 5-Min Reset](https://dopabrain.com/portal/tools/sunday-night-dread-monday-cortisol-reset.html) (anxiety, 12 languages, 100% browser-local): Chest tightening at 4 PM Sunday as weekend freedom fades and Monday meetings loom? Offload anticipatory anxiety into 1 tiny Monday opener and reclaim your Sunday night locally.
+- [Meme Coin & Bag-Holding Sunk-Cost Bias Reality Check](https://dopabrain.com/portal/tools/meme-coin-rugpull-sunk-cost-exit.html) (anxiety, 12 languages, 100% browser-local): Staring at a -70% altcoin or meme-coin bag wondering whether to double down just to break even? Separate sunk-cost illusion from rational boundaries locally.
+- [Stock Earnings & Options Gamble Impulse Pause](https://dopabrain.com/portal/tools/stock-earnings-gamble-fomo-pause.html) (anxiety, 12 languages, 100% browser-local): Tempted to place a last-minute earnings lottery bet or short-dated options gamble before market close? Separate entertainment adrenaline from calm decision-making locally.
+- [24/7 Crypto Ticker & Whale-Alert Doomcheck Stopper](https://dopabrain.com/portal/tools/crypto-whale-alert-doomcheck-stopper.html) (focus, 12 languages, 100% browser-local): Unlocking your phone every 6 minutes to check 24/7 price tickers, funding rates, and whale alerts? Quantify your attention tax and build a calm check-in schedule locally.
+- [Breadcrumbing & Intermittent-Reward Reality Check](https://dopabrain.com/portal/tools/breadcrumbing-mixed-signals-truth-check.html) (relationships, 12 languages, 100% browser-local): Getting random "hey stranger" texts or story likes with zero real plans? Decode intermittent reinforcement hooks and build a clear self-respect boundary locally.
+- [Ex-Partner Social Media Stalking Detox Lock](https://dopabrain.com/portal/tools/stalking-ex-social-media-detox-lock.html) (relationships, 12 languages, 100% browser-local): Urge to check an ex’s Instagram stories, follower count, or mutual friends’ tags? Break the self-hurting surveillance loop and protect your healing streak locally.
+- [Partner Phone-Check & Jealousy Impulse Pause](https://dopabrain.com/portal/tools/jealousy-partner-phone-check-pause.html) (relationships, 12 languages, 100% browser-local): Feeling a sudden spike to snoop on your partner’s phone, messages, or location? Cool acute attachment alarm and choose honest direct communication over secret checking locally.
+- [Reels & TikTok Looks/Wealth Comparison Reality Reset](https://dopabrain.com/portal/tools/reels-tiktok-comparison-body-money-reset.html) (burnout, 12 languages, 100% browser-local): Feeling sudden inadequacy after 20 minutes of filtered looks, luxury travel, and viral income reels? Deconstruct algorithmic highlight-reel distortion in 90 seconds locally.
+- [Midnight Food Delivery & Late-Night Craving Pause](https://dopabrain.com/portal/tools/late-night-food-delivery-dopamine-pause.html) (sleep, 12 languages, 100% browser-local): Hovering over the checkout button on a food-delivery app at 11:30 PM? Distinguish true physical hunger from stressed-out dopamine reward-seeking in 60 seconds locally.
+- [Gacha & Lootbox "One More Pull" Sunk-Cost Stopper](https://dopabrain.com/portal/tools/gacha-lootbox-one-more-pull-stopper.html) (focus, 12 languages, 100% browser-local): Chasing pity timers, limited banners, or "just one more pull" top-ups? Decode near-miss variable-ratio design traps and lock your budget boundary in 60 seconds locally.
+- [Burnout Rage-Quit & Angry Message Cooldown Lock](https://dopabrain.com/portal/tools/burnout-rage-quit-email-cooldown.html) (burnout, 12 languages, 100% browser-local): Typing a furious Slack reply or resignation email right after an unfair meeting? Lock the Send button for 10 minutes and turn raw adrenaline into strategic leverage locally.
