@@ -368,6 +368,21 @@
                 if (clean === '/wellness-lab' || clean === '/mental-health-tools' || clean === '/cbt-tools' || clean === '/self-help-tools' || clean === '/therapy-tools' || clean === '/mindfulness-tools') {
                     return { url: '/portal/tools/wellness-lab.html' + search, verify: false };
                 }
+                if (clean === '/attachment-style-test') {
+                    return { url: '/attachment-style/' + search, verify: false };
+                }
+                if (clean === '/stress-level-check') {
+                    return { url: '/stress-check/' + search, verify: false };
+                }
+                if (clean === '/privacy-policy' || clean === '/privacy' || clean === '/legal' || clean === '/impressum' || clean === '/imprint') {
+                    return { url: '/portal/privacy-policy.html', verify: false };
+                }
+                if (clean === '/terms' || clean === '/terms-of-service' || clean === '/tos') {
+                    return { url: '/portal/terms.html', verify: false };
+                }
+                if (clean === '/about' || clean === '/about-us' || clean === '/team' || clean === '/contact' || clean === '/contact-us' || clean === '/help' || clean === '/support') {
+                    return { url: '/portal/about.html', verify: false };
+                }
                 if (/^\/quiz\/programacion/i.test(clean)) {
                     return { url: '/iq-test/?lang=es', verify: false };
                 }
