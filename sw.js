@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v6-figma2026';
+const CACHE_NAME = 'root-domain-v7-sw-guard';
 const urlsToCache = [
     './',
     './index.html',
@@ -30,12 +30,29 @@ self.addEventListener('install', (event) => {
     self.skipWaiting();
 });
 
-// Fetch - Network first, fall back to cache
+// Fetch - GET & same-origin only; network-first for HTML/locales, ok basic cache for static assets
 self.addEventListener('fetch', (event) => {
+    if (event.request.method !== 'GET') return;
+
+    const requestUrl = new URL(event.request.url);
+    if (requestUrl.origin !== self.location.origin) return;
+
+    const isLocaleJson = requestUrl.pathname.includes('/js/locales/') && requestUrl.pathname.endsWith('.json');
+    const isHtmlNavigation = event.request.mode === 'navigate' || requestUrl.pathname.endsWith('.html');
+
+    if (isLocaleJson || isHtmlNavigation) {
+        event.respondWith(
+            fetch(event.request).catch(() => caches.match(event.request))
+        );
+        return;
+    }
+
     event.respondWith(
-        fetch(event.request).then(r => {
-            const c = r.clone();
-            caches.open(CACHE_NAME).then(cache => cache.put(event.request, c));
+        fetch(event.request).then((r) => {
+            if (r && r.ok && r.type === 'basic') {
+                const c = r.clone();
+                caches.open(CACHE_NAME).then((cache) => cache.put(event.request, c));
+            }
             return r;
         }).catch(() => caches.match(event.request))
     );
