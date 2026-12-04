@@ -16,9 +16,9 @@
 
 ## 1. Flagship Psychological & Cognitive Tools
 
-### Interactive Mental Wellness Lab (210-Tool Hub)
+### Interactive Mental Wellness Lab (220-Tool Hub)
 - **Primary URL**: `https://dopabrain.com/portal/tools/wellness-lab.html`
-- **Scope**: Unified 12-language interactive directory indexing all 210 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
+- **Scope**: Unified 12-language interactive directory indexing all 220 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering and `?lang=` preservation across every tool link.
 
 ### Gaslighting & Manipulation Reality-Check Log
 - **Primary URL**: `https://dopabrain.com/portal/tools/gaslighting-reality-check.html`
@@ -402,7 +402,7 @@
 - **Daily Affirmation Cards**: `https://dopabrain.com/affirmation/`
 - **White Noise Ambient Player**: `https://dopabrain.com/white-noise/`
 
-### Additional Mental Wellness Labs (Expanded Through Wave 78 — 210 Total)
+### Additional Mental Wellness Labs (Expanded Through Wave 78 — 220 Total)
 - [Working Memory & Focus Span Trainer](https://dopabrain.com/portal/tools/working-memory-span-trainer.html): Audit 5 working-memory drains and build a distraction-proof 15-minute focus sprint locally.
 - [Attention Switching & Context-Shift Lab](https://dopabrain.com/portal/tools/attention-switching-agility-lab.html): Audit 5 context-switching traps and install a 60-second clean transition ritual locally.
 - [Deep Work & Distraction Friction Audit](https://dopabrain.com/portal/tools/deep-work-focus-readiness.html): Score 5 pre-flight readiness levers and launch a clean 25- or 50-minute deep work block.
@@ -563,3 +563,13 @@
 - [Midnight Food Delivery & Late-Night Craving Pause](https://dopabrain.com/portal/tools/late-night-food-delivery-dopamine-pause.html) (sleep, 12 languages, 100% browser-local): Hovering over the checkout button on a food-delivery app at 11:30 PM? Distinguish true physical hunger from stressed-out dopamine reward-seeking in 60 seconds locally.
 - [Gacha & Lootbox "One More Pull" Sunk-Cost Stopper](https://dopabrain.com/portal/tools/gacha-lootbox-one-more-pull-stopper.html) (focus, 12 languages, 100% browser-local): Chasing pity timers, limited banners, or "just one more pull" top-ups? Decode near-miss variable-ratio design traps and lock your budget boundary in 60 seconds locally.
 - [Burnout Rage-Quit & Angry Message Cooldown Lock](https://dopabrain.com/portal/tools/burnout-rage-quit-email-cooldown.html) (burnout, 12 languages, 100% browser-local): Typing a furious Slack reply or resignation email right after an unfair meeting? Lock the Send button for 10 minutes and turn raw adrenaline into strategic leverage locally.
+- [Crypto Airdrop & Presale Urgency FOMO Pause](https://dopabrain.com/portal/tools/crypto-airdrop-scam-fomo-pause.html) (anxiety, 12 languages, 100% browser-local): Rushing to connect a wallet or join a "limited 10-minute" presale or airdrop link? Slow down artificial scarcity panic and verify safety calmly locally.
+- [BNPL & Credit-Card Installment Pain-of-Paying Check](https://dopabrain.com/portal/tools/credit-card-bnpl-installment-trap-check.html) (anxiety, 12 languages, 100% browser-local): Tempted by "Only 4 easy payments of $39"? Restore the real full-price awareness that Buy-Now-Pay-Later buttons deliberately numb before checkout locally.
+- [Housing, Rent & Wealth-Gap Comparison Anxiety Reset](https://dopabrain.com/portal/tools/housing-rent-salary-comparison-spiral.html) (burnout, 12 languages, 100% browser-local): Doom-browsing real-estate listings, rent calculators, or peer net-worth threads at midnight? Cool macro-economic comparison overwhelm and reclaim calm agency locally.
+- [Typing-Dots & Reply-Wait Texting Anxiety Calm](https://dopabrain.com/portal/tools/texting-anxiety-typing-dots-spiral-calm.html) (relationships, 12 languages, 100% browser-local): Staring at disappearing "..." typing bubbles, online status green dots, or a 3-hour reply delay? Break chat-screen hypervigilance and put your phone down calmly locally.
+- [Ex "Hey Stranger" Hoovering & Nostalgia Reality Check](https://dopabrain.com/portal/tools/toxic-ex-hoovering-comeback-reality-check.html) (relationships, 12 languages, 100% browser-local): Just received a sudden "I miss you" or "thinking of you" text from an unhealthy ex? Separate rosy nostalgia from real behavioral change before replying locally.
+- [One-Sided Friendship & Emotional-Dumping Drain Audit](https://dopabrain.com/portal/tools/one-sided-friendship-energy-drain-audit.html) (relationships, 12 languages, 100% browser-local): Always the listener, planner, and crisis hotline while they disappear whenever you need support? Audit reciprocity objectively and set calm energy boundaries locally.
+- [YouTube Shorts & Autoplay 3-Hour Binge Ejector](https://dopabrain.com/portal/tools/youtube-shorts-autoplay-binge-eject.html) (focus, 12 languages, 100% browser-local): Came to look up one 2-minute tutorial and woke up 90 minutes deep in Shorts and autoplay? Break passive video trance and regain intentional momentum in 90 seconds locally.
+- [Breaking Crisis-News & Doom-Headline Cortisol Detox](https://dopabrain.com/portal/tools/news-doom-war-economy-cortisol-detox.html) (focus, 12 languages, 100% browser-local): Refreshing breaking crisis headlines, recession warnings, and outrage threads 20 times a day? Separate staying informed from chronic helplessness cortisol locally.
+- [AI Job-Replacement Midnight Panic Grounding Reset](https://dopabrain.com/portal/tools/ai-job-replacement-midnight-panic-reset.html) (burnout, 12 languages, 100% browser-local): Staring at viral AI demo threads at 1 AM worrying your skills are obsolete overnight? Separate sensational tech hype from durable human leverage and calm action locally.
+- ["What-the-Hell Effect" All-or-Nothing Habit Slip Rescue](https://dopabrain.com/portal/tools/perfectionist-all-or-nothing-diet-habit-reset.html) (sleep, 12 languages, 100% browser-local): Had one off-plan snack, missed one workout, or broke a streak and now tempted to throw away the whole week? Stop perfectionist collapse and bounce back in 60 seconds locally.
