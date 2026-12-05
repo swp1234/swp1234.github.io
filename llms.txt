@@ -261,6 +261,19 @@ DopaBrain (https://dopabrain.com) is an interactive mental health, cognitive fit
 - [Dream Fortune & Symbolism](https://dopabrain.com/dream-fortune/): Symbolic dream analysis and subconscious emotional reflection.
 - [Puzzle 2048](https://dopabrain.com/puzzle-2048/): Browser-based sliding tile puzzle.
 
+## High-Impact Interactive Collections & Flagship Guides
+
+- [High-Arousal Impulse Breakers (37 Browser-Private Cooldowns)](https://dopabrain.com/portal/tools/wellness-lab.html?mood=impulse): 37 browser-local 90s-to-15m behavioral friction cooldowns covering FOMO, doomscrolling, late-night texting urges, and perfectionist spirals.
+- [2026 to 2027 Reset & Anti-Resolution Suite](https://dopabrain.com/portal/tools/wellness-lab.html?mood=year2027): 13 practical year-end burnout recovery, 2-minute Minimum Viable Habit, and focus reset workspaces.
+- [HSP Coping Strategies Guide (EN)](https://dopabrain.com/portal/blog/en/hsp-coping-strategies-highly-sensitive.html): Evidence-cited sensory overload recovery strategies paired with a 5-minute sensory reset tool.
+- [Doomscrolling & Screen-Loop Circuit Breaker Guide (EN)](https://dopabrain.com/portal/blog/en/doom-scrolling-mental-health-effects.html): Research-backed friction methods for ending late-night infinite scroll loops.
+- [Future Self Continuity Reflection Guide (EN)](https://dopabrain.com/portal/blog/en/future-self-prediction-quiz.html): Temporal discounting exploration linked directly to the interactive Future Self exercise.
+- [Crypto FOMO & Revenge Trading Psychology Guide (EN)](https://dopabrain.com/portal/blog/en/bitcoin-crypto-fomo-revenge-trading-psychology-guide.html): Educational behavioral economics guide on Prospect Theory and cooling-off buffers (non-financial).
+- [2 AM Short-Form Scroll-Trance Breaker Guide (EN)](https://dopabrain.com/portal/blog/en/shortform-2am-reels-tiktok-scroll-trance-breaker-guide.html): How variable-ratio autoplay loops work and a 90-second browser-local exit cue.
+- [K-pop Positions Explained Guide (EN)](https://dopabrain.com/portal/blog/en/kpop-positions-explained-guide.html): Interactive K-pop group role guide linked to the K-pop Role Roster analyzer.
+- [Top 10 Free Browser Brain Training Games (FR)](https://dopabrain.com/portal/blog/fr/jeux-entrainement-cerveau-2026.html): French-language guide to instant cognitive and spatial puzzle breaks without signup.
+- [Dopamine Detox & Brain Reset Guide (KO)](https://dopabrain.com/portal/blog/ko/dopamine-detox-guide-reset-brain.html): Korean-language reward-system reset guide with actionable stimulus-reduction steps.
+
 ## Comprehensive Directory & Documentation
 
 - [Full LLMs Directory](https://dopabrain.com/llms-full.txt): Detailed breakdown with methodology citations, scoring rubrics, sub-paths, and API details.
