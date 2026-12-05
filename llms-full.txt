@@ -588,3 +588,4 @@
 - **K-pop Positions Explained Guide (EN)**: `https://dopabrain.com/portal/blog/en/kpop-positions-explained-guide.html`
 - **Brain Training Games Guide (FR)**: `https://dopabrain.com/portal/blog/fr/jeux-entrainement-cerveau-2026.html`
 - **Dopamine Detox Guide (KO)**: `https://dopabrain.com/portal/blog/ko/dopamine-detox-guide-reset-brain.html`
+- **RSS 2.0 Syndication Feeds**: `https://dopabrain.com/portal/blog/feed.xml` (global), plus locale feeds at `https://dopabrain.com/portal/blog/en/feed.xml`, `https://dopabrain.com/portal/blog/ko/feed.xml`, `https://dopabrain.com/portal/blog/ja/feed.xml`, `https://dopabrain.com/portal/blog/zh/feed.xml`, `https://dopabrain.com/portal/blog/de/feed.xml`, and `https://dopabrain.com/portal/blog/fr/feed.xml`.

@@ -277,3 +277,4 @@ DopaBrain (https://dopabrain.com) is an interactive mental health, cognitive fit
 ## Comprehensive Directory & Documentation
 
 - [Full LLMs Directory](https://dopabrain.com/llms-full.txt): Detailed breakdown with methodology citations, scoring rubrics, sub-paths, and API details.
+- [All-Language Guides RSS Feed](https://dopabrain.com/portal/blog/feed.xml): RSS 2.0 syndication feed of DopaBrain's top curated behavioral psychology and wellness guides (`en`, `ko`, `ja`, `zh`, `de`, `fr` locale feeds also available at `/portal/blog/{lang}/feed.xml`).

@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v8-entity-geo';
+const CACHE_NAME = 'root-domain-v9-rss-oss';
 const urlsToCache = [
     './',
     './index.html',
