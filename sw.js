@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v12-wave3-geo';
+const CACHE_NAME = 'root-domain-v13-wave4-oss10';
 const urlsToCache = [
     './',
     './index.html',
