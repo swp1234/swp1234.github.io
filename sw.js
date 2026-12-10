@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v18-universal-ad-loader';
+const CACHE_NAME = 'root-domain-v19-llms-oss13-sync';
 const urlsToCache = [
     './',
     './index.html',
