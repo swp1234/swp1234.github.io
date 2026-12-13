@@ -18,7 +18,7 @@
 
 ### Interactive Mental Wellness Lab (225-Tool Hub)
 - **Primary URL**: `https://dopabrain.com/portal/tools/wellness-lab.html`
-- **Scope**: Unified 12-language interactive directory indexing all 225 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering, `?lang=` preservation across every tool link, and 225/225 (100%) full native 8-language (`en/ko/zh/ja/de/fr/es/pt`) interactive UI, protocols, and 1080x1920 Story Cards.
+- **Scope**: Unified 12-language interactive directory indexing all 225 free, client-side CBT, somatic, burnout, boundary, attachment, ADHD focus, working memory, social battery, and sleep regulation workspaces with instant category filtering, `?lang=` preservation across every tool link, 225/225 (100%) full native 8-language (`en/ko/zh/ja/de/fr/es/pt`) interactive UI, 225/225 FAQPage & WebApplication schemas (plus 211/213 FAQPage guides), and 12-language 1080x1920 Story Cards across 225 labs & 17+ standalone apps.
 
 ### Gaslighting & Manipulation Reality-Check Log
 - **Primary URL**: `https://dopabrain.com/portal/tools/gaslighting-reality-check.html`
