@@ -26,15 +26,19 @@
     "title": "🔥 Popular"
   },
   "cta": {
-    "desc": "¿Buscas otra cosa? El archivo completo sigue disponible por separado.",
-    "button": "Abrir el archivo completo →",
+    "desc": "¿Buscas el catálogo completo? Explora 225+ laboratorios de bienestar, tests, juegos y guías en 12 idiomas.",
+    "button": "Abrir 225+ Labs y Portal Completo →",
     "explore": "Explora 60+ contenidos gratis →",
     "primary": "Revisar mi patrón de estrés →",
     "secondary": "Explorar sensibilidad sensorial"
   },
   "footer": {
     "copyright": "© 2026 DopaBrain. Todo el contenido es gratuito.",
-    "privacy": "Política de Privacidad"
+    "privacy": "Política de Privacidad",
+    "labs": "225 Labs",
+    "guides": "Guías",
+    "about": "Acerca de",
+    "terms": "Términos"
   },
   "directory": {
     "title": "Todo el contenido"
@@ -86,5 +90,31 @@
   "sort": {
     "popular": "🔥 Más populares",
     "latest": "✨ Más recientes"
+  },
+  "strengths": {
+    "pillar1": "🧭 225+ Labs Interactivos",
+    "pillar2": "🌍 12 Idiomas Nativos",
+    "pillar3": "🔒 100% Local y Privado",
+    "pillar4": "⚡ Sin Registro al Instante"
+  },
+  "fresh": {
+    "kicker": "✨ Lanzamientos Dic 2026 y Favoritos",
+    "title": "Novedades y Fortalezas Recientes",
+    "desc": "Prueba al instante nuestros 5 laboratorios nuevos de diciembre 2026 y las rutas con mayor retención en tu navegador.",
+    "tagNew": "NUEVO",
+    "tagHot": "TOP",
+    "tagHub": "HUB",
+    "card1Title": "Colección Nueva Dic 2026 (5)",
+    "card1Desc": "Fatiga por IA, suscripciones, cronotipo y capacidad diaria",
+    "card2Title": "Reset de Fatiga por Prompts IA",
+    "card2Desc": "Recupera criterio propio frente a la delegación continua",
+    "card3Title": "Auditoría Calma de Suscripciones",
+    "card3Desc": "Detecta fugas mensuales silenciosas y recorta sin culpa",
+    "card4Title": "Medidor de Capacidad Emocional",
+    "card4Desc": "Evalúa tu margen real antes de aceptar un compromiso más",
+    "card5Title": "Dinero, Amor y Scroll (37)",
+    "card5Desc": "Frena FOMO financiero, ansiedad de respuesta y reels 2 AM",
+    "card6Title": "Protocolo Détox de Dopamina",
+    "card6Desc": "Reinicia tu enfoque paso a paso ante la sobreestimulación"
   }
 }

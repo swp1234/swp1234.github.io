@@ -26,15 +26,19 @@
     "title": "🔥 Popüler"
   },
   "cta": {
-    "desc": "Başka bir şey mi arıyorsun? Tam arşiv ayrı olarak erişilebilir.",
-    "button": "Tam arşivi aç →",
+    "desc": "Tüm arşivi görmek ister misiniz? 12 dilde 225+ zihinsel sağlık labı, testler ve rehberlere geçin.",
+    "button": "225+ Lab ve Tam Portalı Aç →",
     "explore": "60+ ücretsiz içeriği keşfet →",
     "primary": "Stres örüntümü kontrol et →",
     "secondary": "Duyusal hassasiyeti keşfet"
   },
   "footer": {
     "copyright": "© 2026 DopaBrain. Tüm içerikler ücretsizdir.",
-    "privacy": "Gizlilik Politikası"
+    "privacy": "Gizlilik Politikası",
+    "labs": "225 Lab",
+    "guides": "Rehberler",
+    "about": "Hakkında",
+    "terms": "Koşullar"
   },
   "directory": {
     "title": "Tüm içerik"
@@ -86,5 +90,31 @@
   "sort": {
     "popular": "🔥 En Popüler",
     "latest": "✨ En Yeni"
+  },
+  "strengths": {
+    "pillar1": "🧭 225+ Etkileşimli Lab",
+    "pillar2": "🌍 12 Yerel Dil",
+    "pillar3": "🔒 %100 Tarayıcıda Gizli",
+    "pillar4": "⚡ Kayıtsız Anında Başla"
+  },
+  "fresh": {
+    "kicker": "✨ Aralık 2026 Yenileri ve Favoriler",
+    "title": "Yeni Çıkanlar ve Öne Çıkanlar",
+    "desc": "Aralık 2026 tarihli 5 yeni laboratuvarı ve en yüksek etkileşimli odak protokollerini kayıt olmadan tarayıcıda hemen deneyin.",
+    "tagNew": "YENİ",
+    "tagHot": "POPÜLER",
+    "tagHub": "MERKEZ",
+    "card1Title": "Aralık 2026 Yeni 5 Koleksiyon",
+    "card1Desc": "Yapay zeka yorgunluğu, abonelik sakinliği ve günlük kapasite",
+    "card2Title": "AI İstem Yorgunluğu Sıfırlama",
+    "card2Desc": "Sürekli devretme yerine özgün düşünce netliğini geri kazan",
+    "card3Title": "Sakin Abonelik Maliyet Denetimi",
+    "card3Desc": "Sessiz aylık sızıntıları bul ve suçluluk duymadan azalt",
+    "card4Title": "Günlük Duygusal Kapasite Ölçer",
+    "card4Desc": "Yeni bir söz vermeden önce bugünkü zihin alanını ölç",
+    "card5Title": "Para, Aşk ve Kaydırma (37)",
+    "card5Desc": "Kripto FOMO, mesaj stresi ve gece 2 döngülerini durdur",
+    "card6Title": "Dopamin Detoksu Protokolü",
+    "card6Desc": "Aşırı uyarımı sakinleştiren adım adım odak sıfırlama"
   }
 }

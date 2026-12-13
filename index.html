@@ -11,7 +11,7 @@
     <!-- SEO Meta Tags -->
     <title>DopaBrain - Free Stress, HSP & Brain Tools</title>
     <meta name="description" content="Start with DopaBrain's most useful free experiences: stress check, HSP test, brain quizzes and 2048 strategy. Private, instant and no signup.">
-    <meta name="dateModified" content="2026-11-12">
+    <meta name="dateModified" content="2026-12-13">
     <meta name="author" content="DopaBrain">
     <link rel="canonical" href="https://dopabrain.com/">
 
@@ -95,6 +95,9 @@
             "https://github.com/swp1234/vanilla-kbd-search-filter",
             "https://github.com/swp1234/cf-pages-clean-url-audit",
             "https://github.com/swp1234/vanilla-hreflang-audit",
+            "https://github.com/swp1234/vanilla-ad-bounce-guard",
+            "https://github.com/swp1234/vanilla-focus-timer",
+            "https://github.com/swp1234/vanilla-color-jnd",
             "https://dev.to/woodori1234max",
             "https://disquiet.io/products/dopabrain"
           ]
@@ -105,7 +108,7 @@
           "name": "DopaBrain - Focused Stress, HSP and Brain Tools",
           "url": "https://dopabrain.com/",
           "datePublished": "2024-01-01",
-          "dateModified": "2026-11-12",
+          "dateModified": "2026-12-13",
           "isPartOf": { "@id": "https://dopabrain.com/#website" },
           "mainEntity": { "@id": "https://dopabrain.com/#focus-list" }
         },
@@ -741,6 +744,162 @@
             .hero-cta { padding: 14px 28px; font-size: 15px; }
             .cta-section { padding: 28px 18px; }
         }
+        /* ===== STRENGTHS & FRESH HIGHLIGHTS (Wave P11) ===== */
+        .strengths-strip {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin: 0 auto 24px;
+            max-width: 780px;
+        }
+        .strength-pill {
+            display: inline-flex;
+            align-items: center;
+            min-height: 36px;
+            padding: 6px 14px;
+            border-radius: 9999px;
+            font-size: 12.5px;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid var(--border-card);
+            color: var(--text-secondary);
+        }
+        .fresh-highlights {
+            margin: 0 auto 28px;
+            padding: 24px 22px;
+            background: linear-gradient(180deg, rgba(16, 24, 42, 0.92), rgba(10, 15, 30, 0.92));
+            border: 1px solid var(--border-card);
+            border-radius: 20px;
+            box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+            text-align: left;
+        }
+        .fresh-head {
+            text-align: center;
+            margin-bottom: 18px;
+        }
+        .fresh-kicker {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--neon-cyan);
+            margin-bottom: 8px;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            background: var(--surface-elevated);
+            border: 1px solid var(--border-card);
+        }
+        .fresh-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 6px;
+        }
+        .fresh-desc {
+            font-size: 13.5px;
+            color: var(--text-secondary);
+            line-height: 1.55;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+        .fresh-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+        .fresh-card {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-height: 68px;
+            padding: 14px 16px;
+            background: var(--surface-card);
+            border: 1px solid var(--border-card);
+            border-radius: 14px;
+            color: var(--text);
+            text-decoration: none;
+            transition: transform 0.2s var(--ease), border-color 0.2s var(--ease), background 0.2s var(--ease), box-shadow 0.2s var(--ease);
+        }
+        .fresh-card:hover {
+            transform: translateY(-2px);
+            border-color: rgba(99, 102, 241, 0.72);
+            background: var(--surface-elevated);
+            box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+        }
+        .fresh-card-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            font-size: 20px;
+            background: var(--surface-elevated);
+            border: 1px solid var(--border-card);
+        }
+        .fresh-card-body {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        .fresh-card-top {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .fresh-card-badge {
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 2px 7px;
+            border-radius: 999px;
+            color: var(--fresh-accent, var(--neon-cyan));
+            background: rgba(99, 102, 241, 0.14);
+        }
+        .fresh-card-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text);
+        }
+        .fresh-card-desc {
+            font-size: 12.5px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+        .fresh-card-arrow {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-dim);
+            flex-shrink: 0;
+            transition: transform 0.2s var(--ease), color 0.2s var(--ease);
+        }
+        .fresh-card:hover .fresh-card-arrow {
+            transform: translateX(3px);
+            color: var(--neon-cyan);
+        }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 14px;
+            margin-top: 8px;
+        }
+
+        @media (max-width: 640px) {
+            .fresh-highlights { padding: 18px 14px; margin-bottom: 24px; }
+            .fresh-title { font-size: 19px; }
+            .fresh-grid { grid-template-columns: 1fr; }
+        }
+
         /* ===== REDUCED MOTION ===== */
         @media (prefers-reduced-motion: reduce) {
             .hero-glow, .logo-icon { animation: none !important; }
@@ -766,10 +925,15 @@
         [data-theme="light"] .start-here-label,
         [data-theme="light"] .start-card-kicker,
         [data-theme="light"] .start-card-cta,
+        [data-theme="light"] .fresh-kicker,
+        [data-theme="light"] .fresh-card-badge,
+        [data-theme="light"] .fresh-card:hover .fresh-card-arrow,
         [data-theme="light"] .culture-signal-compact-badge,
         [data-theme="light"] .culture-signal-compact-arrow { color: #4338ca; }
         [data-theme="light"] .cta-link { color: #ffffff; }
-        [data-theme="light"] .start-here { background: rgba(255, 255, 255, 0.8); }
+        [data-theme="light"] .start-here,
+        [data-theme="light"] .fresh-highlights { background: rgba(255, 255, 255, 0.85); }
+        [data-theme="light"] .strength-pill { background: rgba(99, 102, 241, 0.08); color: #1e293b; }
         [data-theme="light"] .lang-btn { color: var(--text); }
         [data-theme="light"] .hero-glow { opacity: 0.35; }
 
@@ -890,14 +1054,86 @@
             <a href="/iq-test/" class="pick-card" data-root-event="root_pick_click" data-root-surface="focus_pick" data-app="iq-test" data-emoji="05" style="--accent:#ffb800" data-i18n="focus.iq">05 IQ Test</a>
             <a href="/portal/tools/kpop-role-roster.html" class="pick-card" data-root-event="root_pick_click" data-root-surface="focus_pick" data-app="kpop-role-roster" data-emoji="06" style="--accent:#ff2d78" data-i18n="focus.kpop">06 K-pop Role Roster</a>
         </div>
+
+        <section class="strengths-strip reveal" aria-label="Core Strengths">
+            <span class="strength-pill" data-i18n="strengths.pillar1">🧭 225+ Interactive Labs</span>
+            <span class="strength-pill" data-i18n="strengths.pillar2">🌍 12 Native Languages</span>
+            <span class="strength-pill" data-i18n="strengths.pillar3">🔒 100% Browser-Local</span>
+            <span class="strength-pill" data-i18n="strengths.pillar4">⚡ Instant · Zero Signup</span>
+        </section>
+
+        <section class="fresh-highlights reveal" id="fresh-highlights" aria-labelledby="fresh-title">
+            <div class="fresh-head">
+                <span class="fresh-kicker" data-i18n="fresh.kicker">✨ Dec 2026 Fresh Launches &amp; Top Labs</span>
+                <h2 class="fresh-title" id="fresh-title" data-i18n="fresh.title">What’s New &amp; Trending Now</h2>
+                <p class="fresh-desc" data-i18n="fresh.desc">Jump straight into our 5 newest December 2026 labs and highest-engagement protocols — private, instant, and personalized in your browser.</p>
+            </div>
+            <div class="fresh-grid">
+                <a href="/portal/tools/wellness-lab.html?mood=new5" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="wellness-lab-new5" style="--fresh-accent:#38bdf8">
+                    <span class="fresh-card-icon" aria-hidden="true">✨</span>
+                    <span class="fresh-card-body">
+                        <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card1Title">Dec 2026 New 5 Collection</span></span>
+                        <span class="fresh-card-desc" data-i18n="fresh.card1Desc">AI fatigue, subscription calm, focus &amp; bandwidth gauges</span>
+                    </span>
+                    <span class="fresh-card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="/portal/tools/ai-prompt-fatigue-human-thinking-reset.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="ai-prompt-fatigue-human-thinking-reset" style="--fresh-accent:#8b5cf6">
+                    <span class="fresh-card-icon" aria-hidden="true">🤖</span>
+                    <span class="fresh-card-body">
+                        <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card2Title">AI Prompt Fatigue Reset</span></span>
+                        <span class="fresh-card-desc" data-i18n="fresh.card2Desc">Stop delegation burnout and reclaim original thinking</span>
+                    </span>
+                    <span class="fresh-card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="/portal/tools/subscription-creep-financial-calm-audit.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="subscription-creep-financial-calm-audit" style="--fresh-accent:#f59e0b">
+                    <span class="fresh-card-icon" aria-hidden="true">💳</span>
+                    <span class="fresh-card-body">
+                        <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card3Title">Subscription Creep Calm Audit</span></span>
+                        <span class="fresh-card-desc" data-i18n="fresh.card3Desc">Spot silent monthly drains and trim with zero guilt</span>
+                    </span>
+                    <span class="fresh-card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="/portal/tools/emotional-bandwidth-daily-capacity-gauge.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="emotional-bandwidth-daily-capacity-gauge" style="--fresh-accent:#ec4899">
+                    <span class="fresh-card-icon" aria-hidden="true">🔋</span>
+                    <span class="fresh-card-body">
+                        <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card4Title">Emotional Bandwidth Gauge</span></span>
+                        <span class="fresh-card-desc" data-i18n="fresh.card4Desc">Measure daily capacity before overcommitting today</span>
+                    </span>
+                    <span class="fresh-card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="/portal/tools/wellness-lab.html?mood=impulse" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="wellness-lab-impulse" style="--fresh-accent:#f97316">
+                    <span class="fresh-card-icon" aria-hidden="true">🔥</span>
+                    <span class="fresh-card-body">
+                        <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagHub">HUB</span><span class="fresh-card-title" data-i18n="fresh.card5Title">Money, Love &amp; Scroll (37)</span></span>
+                        <span class="fresh-card-desc" data-i18n="fresh.card5Desc">Break crypto FOMO, ghosting stress &amp; 2 AM scroll loops</span>
+                    </span>
+                    <span class="fresh-card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="/portal/tools/dopamine-detox-protocol.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="dopamine-detox-protocol" style="--fresh-accent:#22c55e">
+                    <span class="fresh-card-icon" aria-hidden="true">🧠</span>
+                    <span class="fresh-card-body">
+                        <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagHot">HOT</span><span class="fresh-card-title" data-i18n="fresh.card6Title">Dopamine Detox Protocol</span></span>
+                        <span class="fresh-card-desc" data-i18n="fresh.card6Desc">Step-by-step focus reset to calm overstimulation</span>
+                    </span>
+                    <span class="fresh-card-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+
         <div class="cta-section reveal">
-            <p class="cta-desc" data-i18n="cta.desc">Looking for something else? The full archive remains available without crowding the main path.</p>
-            <a href="/portal/" class="cta-secondary" id="cta-link" data-root-event="root_cta_click" data-root-surface="archive_portal" data-i18n="cta.button">Open the full archive →</a>
+            <p class="cta-desc" data-i18n="cta.desc">Ready to go deeper? Explore all 225+ Mental Wellness Labs, tests, games, and research guides across 12 languages.</p>
+            <a href="/portal/" class="cta-secondary" id="cta-link" data-root-event="root_cta_click" data-root-surface="archive_portal" data-i18n="cta.button">Open 225+ Labs &amp; Full Portal →</a>
         </div>
 
         <footer class="footer">
             <p data-i18n="footer.copyright">© 2026 DopaBrain. All content is free.</p>
-            <p style="margin-top:8px"><a href="/portal/privacy-policy.html" data-i18n="footer.privacy">개인정보처리방침</a></p>
+            <p class="footer-links">
+                <a href="/portal/tools/wellness-lab.html" data-i18n="footer.labs">225 Wellness Labs</a>
+                <a href="/portal/blog/" data-i18n="footer.guides">Psychology Guides</a>
+                <a href="/portal/about.html" data-i18n="footer.about">About</a>
+                <a href="/portal/terms.html" data-i18n="footer.terms">Terms</a>
+                <a href="/portal/privacy-policy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+            </p>
         </footer>
     </main>
 
@@ -952,7 +1188,7 @@
 
     function updateLocalizedLinks() {
         var lang = getActiveLinkLang();
-        document.querySelectorAll('.start-card, .pick-card, #hero-primary-cta, #hero-secondary-cta, #culture-signal-link, #cta-link').forEach(function(link) {
+        document.querySelectorAll('.start-card, .pick-card, .fresh-card, #hero-primary-cta, #hero-secondary-cta, #culture-signal-link, #cta-link, .footer a').forEach(function(link) {
             localizeLinkElement(link, lang);
         });
     }

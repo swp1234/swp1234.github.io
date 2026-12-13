@@ -374,6 +374,12 @@
                 if (clean === '/stress-level-check') {
                     return { url: '/stress-check/' + search, verify: false };
                 }
+                if (clean === '/past-life-test') {
+                    return { url: '/portal/tools/past-life-story-studio.html' + search, verify: false };
+                }
+                if (clean === '/raise-myself') {
+                    return { url: '/future-self/' + search, verify: false };
+                }
                 if (clean === '/privacy-policy' || clean === '/privacy' || clean === '/legal' || clean === '/impressum' || clean === '/imprint') {
                     return { url: '/portal/privacy-policy.html', verify: false };
                 }

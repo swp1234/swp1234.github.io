@@ -26,15 +26,19 @@
     "title": "🔥 Popular"
   },
   "cta": {
-    "desc": "Procurando outra coisa? O arquivo completo continua disponível separadamente.",
-    "button": "Abrir o arquivo completo →",
+    "desc": "Quer explorar tudo? Abra o portal completo com 225+ laboratórios de bem-estar, testes e guias em 12 idiomas.",
+    "button": "Abrir 225+ Labs e Portal Completo →",
     "explore": "Explore 60+ conteúdos grátis →",
     "primary": "Ver meu padrão de estresse →",
     "secondary": "Explorar sensibilidade sensorial"
   },
   "footer": {
     "copyright": "© 2026 DopaBrain. Todo o conteúdo é gratuito.",
-    "privacy": "Política de Privacidade"
+    "privacy": "Política de Privacidade",
+    "labs": "225 Labs",
+    "guides": "Guias",
+    "about": "Sobre",
+    "terms": "Termos"
   },
   "directory": {
     "title": "Todo o conteúdo"
@@ -86,5 +90,31 @@
   "sort": {
     "popular": "🔥 Mais populares",
     "latest": "✨ Mais recentes"
+  },
+  "strengths": {
+    "pillar1": "🧭 225+ Labs Interativos",
+    "pillar2": "🌍 12 Idiomas Nativos",
+    "pillar3": "🔒 100% Local e Privado",
+    "pillar4": "⚡ Sem Cadastro na Hora"
+  },
+  "fresh": {
+    "kicker": "✨ Lançamentos Dez 2026 e Destaques",
+    "title": "Novidades e Ferramentas em Alta",
+    "desc": "Acesse direto nossos 5 novos laboratórios de dezembro 2026 e os protocolos mais usados — privado e direto no navegador.",
+    "tagNew": "NOVO",
+    "tagHot": "ALTA",
+    "tagHub": "HUB",
+    "card1Title": "Coleção Nova Dez 2026 (5)",
+    "card1Desc": "Fadiga de IA, assinaturas, cronotipo e banda emocional",
+    "card2Title": "Reset de Fadiga por Prompts de IA",
+    "card2Desc": "Recupere clareza própria além da delegação automática",
+    "card3Title": "Auditoria Calma de Assinaturas",
+    "card3Desc": "Ache ralos silenciosos do mês e corte sem culpa",
+    "card4Title": "Medidor de Banda Emocional Diária",
+    "card4Desc": "Veja seu limite real antes de aceitar mais um pedido",
+    "card5Title": "Dinheiro, Amor e Scroll (37)",
+    "card5Desc": "Freie FOMO, ansiedade de resposta e reels às 2h",
+    "card6Title": "Protocolo Detox de Dopamina",
+    "card6Desc": "Passos práticos para acalmar excesso de estímulo"
   }
 }

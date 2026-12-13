@@ -26,15 +26,19 @@
     "title": "🔥 Populaire"
   },
   "cta": {
-    "desc": "Vous cherchez autre chose ? L’archive complète reste disponible séparément.",
-    "button": "Ouvrir l’archive complète →",
+    "desc": "Envie d’explorer tout le catalogue ? Accédez aux 225+ labos bien-être, tests et guides en 12 langues.",
+    "button": "Ouvrir les 225+ Labos et le Portail →",
     "explore": "Découvrir 60+ contenus gratuits →",
     "primary": "Vérifier mon schéma de stress →",
     "secondary": "Explorer la sensibilité sensorielle"
   },
   "footer": {
     "copyright": "© 2026 DopaBrain. Tout le contenu est gratuit.",
-    "privacy": "Politique de Confidentialité"
+    "privacy": "Politique de Confidentialité",
+    "labs": "225 Labos",
+    "guides": "Guides",
+    "about": "À propos",
+    "terms": "Conditions"
   },
   "directory": {
     "title": "Tout le contenu"
@@ -86,5 +90,31 @@
   "sort": {
     "popular": "🔥 Les plus populaires",
     "latest": "✨ Les plus récents"
+  },
+  "strengths": {
+    "pillar1": "🧭 225+ Labos Interactifs",
+    "pillar2": "🌍 12 Langues Natives",
+    "pillar3": "🔒 100 % Local & Privé",
+    "pillar4": "⚡ Sans Inscription"
+  },
+  "fresh": {
+    "kicker": "✨ Nouveautés Déc 2026 & Favoris",
+    "title": "Nouveautés & Points Forts Récents",
+    "desc": "Explorez nos 5 nouveaux labos de décembre 2026 et les protocoles les plus consultés — privés et instantanés dans votre navigateur.",
+    "tagNew": "NOUVEAU",
+    "tagHot": "TOP",
+    "tagHub": "HUB",
+    "card1Title": "Sélection Déc 2026 (5 Labos)",
+    "card1Desc": "Fatigue IA, abonnements, chronotype et bande émotionnelle",
+    "card2Title": "Reset Fatigue des Prompts IA",
+    "card2Desc": "Retrouver une pensée claire et autonome au quotidien",
+    "card3Title": "Audit Calme des Abonnements",
+    "card3Desc": "Repérer les fuites mensuelles et trier sans culpabilité",
+    "card4Title": "Jauge de Capacité Émotionnelle",
+    "card4Desc": "Mesurer votre marge réelle avant d’accepter plus",
+    "card5Title": "Argent, Amour & Scroll (37)",
+    "card5Desc": "Freiner FOMO, attente de messages et reels nocturnes",
+    "card6Title": "Protocole Détox Dopamine",
+    "card6Desc": "Apaiser la surstimulation étape par étape"
   }
 }

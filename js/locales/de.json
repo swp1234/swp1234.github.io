@@ -26,15 +26,19 @@
     "title": "🔥 Beliebt"
   },
   "cta": {
-    "desc": "Du suchst etwas anderes? Das vollständige Archiv bleibt separat verfügbar.",
-    "button": "Vollständiges Archiv öffnen →",
+    "desc": "Alles entdecken? Öffne das komplette Portal mit 225+ Wellness-Labs, Tests, Spielen und Ratgebern in 12 Sprachen.",
+    "button": "225+ Labs & Gesamtportal öffnen →",
     "explore": "60+ kostenlose Inhalte entdecken →",
     "primary": "Stressmuster prüfen →",
     "secondary": "Sensorische Sensibilität erkunden"
   },
   "footer": {
     "copyright": "© 2026 DopaBrain. Alle Inhalte sind kostenlos.",
-    "privacy": "Datenschutzrichtlinie"
+    "privacy": "Datenschutzrichtlinie",
+    "labs": "225 Labs",
+    "guides": "Ratgeber",
+    "about": "Über uns",
+    "terms": "Bedingungen"
   },
   "directory": {
     "title": "Alle Inhalte"
@@ -86,5 +90,31 @@
   "sort": {
     "popular": "🔥 Beliebt",
     "latest": "✨ Neueste"
+  },
+  "strengths": {
+    "pillar1": "🧭 225+ Interaktive Labs",
+    "pillar2": "🌍 12 Muttersprachen",
+    "pillar3": "🔒 100 % Lokal & Privat",
+    "pillar4": "⚡ Sofort ohne Anmeldung"
+  },
+  "fresh": {
+    "kicker": "✨ Neuheiten Dez 2026 & Top-Labs",
+    "title": "Neuheiten & Beliebte Protokolle",
+    "desc": "Starte direkt in unsere 5 neuen Dezember-2026-Labs und die meistgenutzten Fokus-Routinen — lokal und anonym im Browser.",
+    "tagNew": "NEU",
+    "tagHot": "TOP",
+    "tagHub": "HUB",
+    "card1Title": "Dez 2026 Neuheiten (5 Labs)",
+    "card1Desc": "KI-Müdigkeit, Abo-Check, Chronotyp & Tageskapazität",
+    "card2Title": "KI-Prompt-Ermüdung Reset",
+    "card2Desc": "Eigenständiges Denken und tiefe Klarheit zurückholen",
+    "card3Title": "Abo-Check ohne Schuldgefühle",
+    "card3Desc": "Stille Monatskosten aufspüren und ruhig ausmisten",
+    "card4Title": "Tägliche Emotions-Kapazität",
+    "card4Desc": "Belastungsgrenze prüfen vor der nächsten Zusage",
+    "card5Title": "Geld, Liebe & Scrollen (37)",
+    "card5Desc": "Krypto-FOMO, Ghosting-Stress & 2-Uhr-Reels stoppen",
+    "card6Title": "Dopamin-Detox-Protokoll",
+    "card6Desc": "Schrittweiser Fokus-Reset bei Reizüberflutung"
   }
 }

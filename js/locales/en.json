@@ -26,15 +26,19 @@
     "title": "🔥 Popular"
   },
   "cta": {
-    "desc": "Looking for something else? The full archive remains available without crowding the main path.",
-    "button": "Open the full archive →",
+    "desc": "Ready to go deeper? Explore all 225+ Mental Wellness Labs, tests, games, and research guides across 12 languages.",
+    "button": "Open 225+ Labs & Full Portal →",
     "explore": "Explore 60+ Free Content →",
     "primary": "Check your stress pattern →",
     "secondary": "Explore sensory sensitivity"
   },
   "footer": {
     "copyright": "© 2026 DopaBrain. All content is free.",
-    "privacy": "Privacy Policy"
+    "privacy": "Privacy Policy",
+    "labs": "225 Wellness Labs",
+    "guides": "Psychology Guides",
+    "about": "About",
+    "terms": "Terms"
   },
   "directory": {
     "title": "All Content"
@@ -86,5 +90,31 @@
   "sort": {
     "popular": "🔥 Most Popular",
     "latest": "✨ Latest Releases"
+  },
+  "strengths": {
+    "pillar1": "🧭 225+ Interactive Labs",
+    "pillar2": "🌍 12 Native Languages",
+    "pillar3": "🔒 100% Browser-Local",
+    "pillar4": "⚡ Instant · Zero Signup"
+  },
+  "fresh": {
+    "kicker": "✨ Dec 2026 Fresh Launches & Top Labs",
+    "title": "What’s New & Trending Now",
+    "desc": "Jump straight into our 5 newest December 2026 labs and highest-engagement protocols — private, instant, and personalized in your browser.",
+    "tagNew": "NEW",
+    "tagHot": "HOT",
+    "tagHub": "HUB",
+    "card1Title": "Dec 2026 New 5 Collection",
+    "card1Desc": "AI fatigue, subscription calm, focus & bandwidth gauges",
+    "card2Title": "AI Prompt Fatigue Reset",
+    "card2Desc": "Stop delegation burnout and reclaim original thinking",
+    "card3Title": "Subscription Creep Calm Audit",
+    "card3Desc": "Spot silent monthly drains and trim with zero guilt",
+    "card4Title": "Emotional Bandwidth Gauge",
+    "card4Desc": "Measure daily capacity before overcommitting today",
+    "card5Title": "Money, Love & Scroll (37)",
+    "card5Desc": "Break crypto FOMO, ghosting stress & 2 AM scroll loops",
+    "card6Title": "Dopamine Detox Protocol",
+    "card6Desc": "Step-by-step focus reset to calm overstimulation"
   }
 }

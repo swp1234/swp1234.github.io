@@ -26,15 +26,19 @@
     "title": "🔥 Populer"
   },
   "cta": {
-    "desc": "Mencari yang lain? Arsip lengkap tetap tersedia secara terpisah.",
-    "button": "Buka arsip lengkap →",
+    "desc": "Ingin jelajahi semuanya? Buka 225+ Lab Kesehatan Mental, tes, game, dan panduan dalam 12 bahasa.",
+    "button": "Buka 225+ Lab & Portal Lengkap →",
     "explore": "Jelajahi 60+ konten gratis →",
     "primary": "Periksa pola stres saya →",
     "secondary": "Jelajahi sensitivitas sensorik"
   },
   "footer": {
     "copyright": "© 2026 DopaBrain. Semua konten gratis.",
-    "privacy": "Kebijakan Privasi"
+    "privacy": "Kebijakan Privasi",
+    "labs": "225 Lab",
+    "guides": "Panduan",
+    "about": "Tentang",
+    "terms": "Ketentuan"
   },
   "directory": {
     "title": "Semua konten"
@@ -86,5 +90,31 @@
   "sort": {
     "popular": "🔥 Paling Populer",
     "latest": "✨ Terbaru"
+  },
+  "strengths": {
+    "pillar1": "🧭 225+ Lab Interaktif",
+    "pillar2": "🌍 12 Bahasa Asli",
+    "pillar3": "🔒 100% Lokal & Privat",
+    "pillar4": "⚡ Instan Tanpa Daftar"
+  },
+  "fresh": {
+    "kicker": "✨ Rilis Des 2026 & Terpopuler",
+    "title": "Yang Baru & Paling Banyak Dipakai",
+    "desc": "Coba langsung 5 lab terbaru Desember 2026 dan protokol pemulihan fokus terbaik — privat dan langsung jalan di browser.",
+    "tagNew": "BARU",
+    "tagHot": "TOP",
+    "tagHub": "HUB",
+    "card1Title": "Koleksi Baru Des 2026 (5)",
+    "card1Desc": "Lelah AI, audit langganan, kronotipe & kapasitas harian",
+    "card2Title": "Reset Lelah Prompt AI",
+    "card2Desc": "Pulihkan kejernihan berpikir mandiri dari over-delegasi",
+    "card3Title": "Audit Tenang Langganan",
+    "card3Desc": "Temukan bocor bulanan diam-diam dan pangkas tanpa rasa bersalah",
+    "card4Title": "Ukur Kapasitas Emosi Harian",
+    "card4Desc": "Cek sisa ruang batin sebelum menerima komitmen baru",
+    "card5Title": "Uang, Cinta & Scroll (37)",
+    "card5Desc": "Rem FOMO, cemas chat & loop reels jam 2 pagi",
+    "card6Title": "Protokol Detoks Dopamin",
+    "card6Desc": "Reset fokus bertahap untuk menenangkan overstimulasi"
   }
 }
