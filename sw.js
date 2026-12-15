@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v30-wave-g12d-nervous-reset';
+const CACHE_NAME = 'root-domain-v31-wave-g12e-money-maker';
 const urlsToCache = [
     './',
     './index.html',
