@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v31-wave-g12e-money-maker';
+const CACHE_NAME = 'root-domain-v32-wave-g12f-ga4-top100';
 const urlsToCache = [
     './',
     './index.html',
