@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v22-wave-p20-225-locales-llms';
+const CACHE_NAME = 'root-domain-v23-wave-g1a-crawl-gateway';
 const urlsToCache = [
     './',
     './index.html',
