@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v28-wave-g12b-dopamine-imposter';
+const CACHE_NAME = 'root-domain-v29-wave-g12c-ga4-winners-bridges';
 const urlsToCache = [
     './',
     './index.html',
