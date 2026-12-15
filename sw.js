@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v26-wave-g9-evergreen-llms';
+const CACHE_NAME = 'root-domain-v27-wave-g11-sleep-focus-burnout';
 const urlsToCache = [
     './',
     './index.html',
