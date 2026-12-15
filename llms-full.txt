@@ -593,6 +593,8 @@
 - [2 AM Overthinking & Worry-Parking Brain Dump Calculator](https://dopabrain.com/portal/tools/night-overthinking-brain-dump-calculator.html): Park late-night loops cleanly into Tomorrow, Waiting, or Outside Control buckets locally.
 - [Impulse Purchase Hours-Worked & 72h Cooling-Off Calculator](https://dopabrain.com/portal/tools/impulse-purchase-hours-worked-calculator.html): Convert price tags into net work hours, 5-year compounding examples, and 72-hour cooling locks.
 - [Meeting Fatigue & Maker-Time Survival Calendar Audit](https://dopabrain.com/portal/tools/meeting-fatigue-calendar-audit.html): Quantify annual call load and switch friction and copy polite async decline scripts.
+- [Caffeine Half-Life & Clean Sleep Cutoff Clock Calculator](https://dopabrain.com/portal/tools/caffeine-half-life-sleep-cutoff-calculator.html): Calculate exact remaining bedtime caffeine mg (5.5h decay model) and personal cutoff clock.
+- [Weekly Energy Drain vs. Recharge Battery Audit](https://dopabrain.com/portal/tools/weekly-energy-audit-battery-planner.html): Quantify weekly drain hours vs restorative recharge and save a 1080×1920 Battery Card.
 
 ---
 
