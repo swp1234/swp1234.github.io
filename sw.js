@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v33-wave-g12h-caffeine-energy';
+const CACHE_NAME = 'root-domain-v34-wave-g15-eeat-aliases';
 const urlsToCache = [
     './',
     './index.html',
