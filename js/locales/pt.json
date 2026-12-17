@@ -1,47 +1,45 @@
 {
   "app": {
-    "title": "DopaBrain - Ferramentas Grátis de Estresse, HSP e Cérebro",
-    "description": "Uma seleção focada de ferramentas grátis para estresse, sensibilidade e cérebro. Privadas, instantâneas e sem cadastro."
+    "title": "DopaBrain - Testes de Estresse, HSP e Foco Grátis",
+    "description": "Descubra os momentos do dia a dia que mais cansam você. Teste de estresse, checagem sensorial HSP, timer detox digital e linguagens do amor sem cadastro."
   },
-  "header": {
-    "tagline": "Comece pelo que você precisa",
-    "subtitle": "Ferramentas privadas e úteis, sem cadastro nem instalação."
+  "a11y": {
+    "skip": "Ir para o conteúdo"
   },
-  "brand": {
-    "essence": "<strong>Sem instalação, jogue agora</strong> — jogos grátis, testes de personalidade e quizzes<br>DopaBrain, sua plataforma de conteúdo que ativa a dopamina."
+  "nav": {
+    "tests": "Testes",
+    "games": "Jogos mentais",
+    "guides": "Guias",
+    "allDesktop": "Ver todas as ferramentas",
+    "allMobile": "Ver tudo"
   },
-  "categories": {
-    "games": "🎮 Jogos",
-    "tests": "🔮 Personalidade",
-    "tools": "🧮 Ferramentas",
-    "life": "🧘 Vida"
-  },
-  "stats": {
-    "content": "Conteúdo Grátis",
-    "categories": "Categorias",
-    "free": "100% Grátis",
-    "languages": "Idiomas"
-  },
-  "popular": {
-    "title": "🔥 Popular"
+  "hero": {
+    "titleHtml": "Qual é a paisagem<br>da sua mente hoje?",
+    "subtitle": "Encontre os momentos do cotidiano que drenam sua energia.",
+    "meta": "15 perguntas · ~3 min · Grátis e sem cadastro"
   },
   "cta": {
-    "desc": "Quer explorar tudo? Abra o portal completo com 225+ laboratórios de bem-estar, testes e guias em 12 idiomas.",
-    "button": "Abrir 225+ Labs e Portal Completo →",
-    "explore": "Explore 225+ conteúdos grátis →",
-    "primary": "Ver meu padrão de estresse →",
-    "secondary": "Explorar sensibilidade sensorial"
+    "primary": "Fazer teste de estresse"
+  },
+  "startHere": {
+    "title": "Pequenas pausas para agora",
+    "more": "Ver tudo",
+    "hspTitle": "Checagem Sensorial HSP",
+    "hspDesc": "Minha reação a sons e luzes",
+    "timerTitle": "Timer Detox Digital",
+    "timerDesc": "Afaste-se das telas por instantes",
+    "loveTitle": "Teste Linguagem do Amor",
+    "loveDesc": "Como eu expresso e recebo carinho"
+  },
+  "signal": {
+    "label": "Leitura",
+    "title": "Guia de reset da fadiga cerebral e dopamina"
   },
   "footer": {
-    "copyright": "© 2026 DopaBrain. Todo o conteúdo é gratuito.",
-    "privacy": "Política de Privacidade",
-    "labs": "225 Labs",
-    "guides": "Guias",
+    "copyright": "© DopaBrain",
     "about": "Sobre",
-    "terms": "Termos"
-  },
-  "directory": {
-    "title": "Todo o conteúdo"
+    "terms": "Termos",
+    "privacy": "Privacidade"
   },
   "languages": {
     "ko": "🇰🇷 한국어",
@@ -56,65 +54,5 @@
     "fr": "🇫🇷 Français",
     "hi": "🇮🇳 हिन्दी",
     "ru": "🇷🇺 Русский"
-  },
-  "focus": {
-    "stress": "01 Check de Estresse",
-    "hsp": "02 Teste HSP",
-    "coach": "03 Coach 2048",
-    "brain": "04 Tipo de Cérebro",
-    "iq": "05 Teste de QI",
-    "kpop": "06 Funções K-pop"
-  },
-  "startHere": {
-    "label": "Comece aqui",
-    "title": "Melhores primeiros cliques",
-    "desc": "Va direto para as paginas em que as pessoas realmente ficam.",
-    "mbtiKicker": "Estresse e recuperação",
-    "mbtiTitle": "Iniciar o check de estresse",
-    "mbtiDesc": "Encontre seu padrão de estresse mais forte e receba um próximo passo prático.",
-    "brainKicker": "Sensibilidade e sobrecarga",
-    "brainTitle": "Fazer o teste HSP",
-    "brainDesc": "Explore a sensibilidade sensorial e continue para ferramentas de pausa ou planejamento.",
-    "eqKicker": "Cérebro e estratégia",
-    "eqTitle": "Usar o coach 2048",
-    "eqDesc": "Analise o tabuleiro, visualize jogadas e volte ao jogo.",
-    "cardCta": "Abrir agora"
-  },
-  "signal": {
-    "label": "🔥 Relatório de Tendências 2026",
-    "badge": "Em Alta",
-    "title": "Sobrecarga de Dopamina e Reset Cerebral",
-    "desc": "Identifique sinais de sobrecarga e redefina seus circuitos cerebrais com estratégias científicas.",
-    "cta": "Ler Guia →"
-  },
-  "sort": {
-    "popular": "🔥 Mais populares",
-    "latest": "✨ Mais recentes"
-  },
-  "strengths": {
-    "pillar1": "🧭 225+ Labs Interativos",
-    "pillar2": "🌍 12 Idiomas Nativos",
-    "pillar3": "🔒 100% Local e Privado",
-    "pillar4": "⚡ Sem Cadastro na Hora"
-  },
-  "fresh": {
-    "kicker": "✨ Lançamentos Dez 2026 e Destaques",
-    "title": "Novidades e Ferramentas em Alta",
-    "desc": "Acesse direto nossos 5 novos laboratórios de dezembro 2026 e os protocolos mais usados — privado e direto no navegador.",
-    "tagNew": "NOVO",
-    "tagHot": "ALTA",
-    "tagHub": "HUB",
-    "card1Title": "Coleção Nova Dez 2026 (5)",
-    "card1Desc": "Fadiga de IA, assinaturas, cronotipo e banda emocional",
-    "card2Title": "Reset de Fadiga por Prompts de IA",
-    "card2Desc": "Recupere clareza própria além da delegação automática",
-    "card3Title": "Auditoria Calma de Assinaturas",
-    "card3Desc": "Ache ralos silenciosos do mês e corte sem culpa",
-    "card4Title": "Medidor de Banda Emocional Diária",
-    "card4Desc": "Veja seu limite real antes de aceitar mais um pedido",
-    "card5Title": "Dinheiro, Amor e Scroll (37)",
-    "card5Desc": "Freie FOMO, ansiedade de resposta e reels às 2h",
-    "card6Title": "Protocolo Detox de Dopamina",
-    "card6Desc": "Passos práticos para acalmar excesso de estímulo"
   }
 }

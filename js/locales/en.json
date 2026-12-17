@@ -1,47 +1,45 @@
 {
   "app": {
-    "title": "DopaBrain - Free Stress, HSP & Brain Tools",
-    "description": "A focused collection of free stress, sensitivity and brain tools. Private, instant and no signup."
+    "title": "DopaBrain - Free Stress, HSP & Mindful Tools",
+    "description": "Find the moments that drain you in daily life. Take the Stress Check, HSP Sensory Check, Digital Detox Timer, and Love Language Test free with no signup."
   },
-  "header": {
-    "tagline": "Start with what you need",
-    "subtitle": "A focused collection of private, useful tools — no signup and no install."
+  "a11y": {
+    "skip": "Skip to main content"
   },
-  "brand": {
-    "essence": "<strong>Play instantly, no install needed</strong> — free games, personality tests & quizzes<br>DopaBrain, your dopamine-boosting content platform."
+  "nav": {
+    "tests": "Tests",
+    "games": "Brain Games",
+    "guides": "Guides",
+    "allDesktop": "Explore All Tools",
+    "allMobile": "All Tools"
   },
-  "categories": {
-    "games": "🎮 Games",
-    "tests": "🔮 Personality",
-    "tools": "🧮 Tools",
-    "life": "🧘 Life"
-  },
-  "stats": {
-    "content": "Free Content",
-    "categories": "Categories",
-    "free": "100% Free",
-    "languages": "Languages"
-  },
-  "popular": {
-    "title": "🔥 Popular"
+  "hero": {
+    "titleHtml": "What landscape is<br>your mind today?",
+    "subtitle": "Find the moments that drain you in daily life.",
+    "meta": "15 questions · ~3 min · Free, no signup"
   },
   "cta": {
-    "desc": "Ready to go deeper? Explore all 225+ Mental Wellness Labs, tests, games, and research guides across 12 languages.",
-    "button": "Open 225+ Labs & Full Portal →",
-    "explore": "Explore 225+ Free Content →",
-    "primary": "Check your stress pattern →",
-    "secondary": "Explore sensory sensitivity"
+    "primary": "Take Stress Check"
+  },
+  "startHere": {
+    "title": "Small pauses you need now",
+    "more": "See all",
+    "hspTitle": "HSP Sensory Check",
+    "hspDesc": "How I react to sound and light",
+    "timerTitle": "Digital Detox Timer",
+    "timerDesc": "Step away from screens for a moment",
+    "loveTitle": "Love Language Test",
+    "loveDesc": "How I express and receive care"
+  },
+  "signal": {
+    "label": "Reading",
+    "title": "Dopamine Overload & Brain Fatigue Reset Guide"
   },
   "footer": {
-    "copyright": "© 2026 DopaBrain. All content is free.",
-    "privacy": "Privacy Policy",
-    "labs": "225 Wellness Labs",
-    "guides": "Psychology Guides",
+    "copyright": "© DopaBrain",
     "about": "About",
-    "terms": "Terms"
-  },
-  "directory": {
-    "title": "All Content"
+    "terms": "Terms",
+    "privacy": "Privacy Policy"
   },
   "languages": {
     "ko": "🇰🇷 한국어",
@@ -56,65 +54,5 @@
     "fr": "🇫🇷 Français",
     "hi": "🇮🇳 हिन्दी",
     "ru": "🇷🇺 Русский"
-  },
-  "focus": {
-    "stress": "01 Stress Check",
-    "hsp": "02 HSP Test",
-    "coach": "03 2048 Coach",
-    "brain": "04 Brain Type",
-    "iq": "05 IQ Test",
-    "kpop": "06 K-pop Role Roster"
-  },
-  "startHere": {
-    "label": "Start Here",
-    "title": "Best First Clicks",
-    "desc": "Jump straight into the pages people actually stay on.",
-    "mbtiKicker": "Stress & recovery",
-    "mbtiTitle": "Start the Stress Check",
-    "mbtiDesc": "Find your strongest stress pattern, then get a practical next step.",
-    "brainKicker": "Sensitivity & overload",
-    "brainTitle": "Take the HSP Test",
-    "brainDesc": "Explore sensory sensitivity and continue to reset or planning tools.",
-    "eqKicker": "Brain & strategy",
-    "eqTitle": "Use the 2048 Coach",
-    "eqDesc": "Analyze a board, preview moves and jump back into the game.",
-    "cardCta": "Open now"
-  },
-  "signal": {
-    "label": "🔥 2026 Trend Report",
-    "badge": "Viral Insight",
-    "title": "Dopamine Detox & Brain Fatigue Reset",
-    "desc": "Recognize overload signs and reset your brain reward circuits with evidence-based protocols.",
-    "cta": "Read Guide →"
-  },
-  "sort": {
-    "popular": "🔥 Most Popular",
-    "latest": "✨ Latest Releases"
-  },
-  "strengths": {
-    "pillar1": "🧭 225+ Interactive Labs",
-    "pillar2": "🌍 12 Native Languages",
-    "pillar3": "🔒 100% Browser-Local",
-    "pillar4": "⚡ Instant · Zero Signup"
-  },
-  "fresh": {
-    "kicker": "✨ Dec 2026 Fresh Launches & Top Labs",
-    "title": "What’s New & Trending Now",
-    "desc": "Jump straight into our 5 newest December 2026 labs and highest-engagement protocols — private, instant, and personalized in your browser.",
-    "tagNew": "NEW",
-    "tagHot": "HOT",
-    "tagHub": "HUB",
-    "card1Title": "Dec 2026 New 5 Collection",
-    "card1Desc": "AI fatigue, subscription calm, focus & bandwidth gauges",
-    "card2Title": "AI Prompt Fatigue Reset",
-    "card2Desc": "Stop delegation burnout and reclaim original thinking",
-    "card3Title": "Subscription Creep Calm Audit",
-    "card3Desc": "Spot silent monthly drains and trim with zero guilt",
-    "card4Title": "Emotional Bandwidth Gauge",
-    "card4Desc": "Measure daily capacity before overcommitting today",
-    "card5Title": "Money, Love & Scroll (37)",
-    "card5Desc": "Break crypto FOMO, ghosting stress & 2 AM scroll loops",
-    "card6Title": "Dopamine Detox Protocol",
-    "card6Desc": "Step-by-step focus reset to calm overstimulation"
   }
 }

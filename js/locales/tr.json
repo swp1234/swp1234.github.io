@@ -1,47 +1,45 @@
 {
   "app": {
-    "title": "DopaBrain - Ücretsiz Stres, HSP ve Beyin Araçları",
-    "description": "Stres, duyusal hassasiyet ve beyin için seçilmiş ücretsiz araçlar. Özel, anında ve kayıtsız."
+    "title": "DopaBrain - Ücretsiz Stres, HSP ve Zihin Araçları",
+    "description": "Günlük yaşamda sizi yoran anları keşfedin. Stres testi, HSP duyu kontrolü, dijital detoks zamanlayıcı ve sevgi dili testi ücretsiz ve kayıtsız."
   },
-  "header": {
-    "tagline": "İhtiyacın olanla başla",
-    "subtitle": "Kayıt veya kurulum gerektirmeyen özel ve yararlı araçlar."
+  "a11y": {
+    "skip": "Ana içeriğe geç"
   },
-  "brand": {
-    "essence": "<strong>Kurulum gerektirmez, hemen oyna</strong> — ücretsiz oyunlar, kişilik testleri & quizler<br>DopaBrain, dopamininizi artıran içerik platformu."
+  "nav": {
+    "tests": "Testler",
+    "games": "Zeka Oyunları",
+    "guides": "Rehberler",
+    "allDesktop": "Tüm Araçları Gör",
+    "allMobile": "Tümü"
   },
-  "categories": {
-    "games": "🎮 Oyunlar",
-    "tests": "🔮 Kişilik",
-    "tools": "🧮 Araçlar",
-    "life": "🧘 Yaşam"
-  },
-  "stats": {
-    "content": "Ücretsiz İçerik",
-    "categories": "Kategoriler",
-    "free": "%100 Ücretsiz",
-    "languages": "Diller"
-  },
-  "popular": {
-    "title": "🔥 Popüler"
+  "hero": {
+    "titleHtml": "Bugün zihninin<br>manzarası nasıl?",
+    "subtitle": "Günlük hayatta sizi yoran anları birlikte bulalım.",
+    "meta": "15 soru · ~3 dk · Kayıtsız ve ücretsiz"
   },
   "cta": {
-    "desc": "Tüm arşivi görmek ister misiniz? 12 dilde 225+ zihinsel sağlık labı, testler ve rehberlere geçin.",
-    "button": "225+ Lab ve Tam Portalı Aç →",
-    "explore": "225+ ücretsiz içeriği keşfet →",
-    "primary": "Stres örüntümü kontrol et →",
-    "secondary": "Duyusal hassasiyeti keşfet"
+    "primary": "Stres Testine Başla"
+  },
+  "startHere": {
+    "title": "Şimdi gereken küçük bir mola",
+    "more": "Tümünü gör",
+    "hspTitle": "HSP Duyu Kontrolü",
+    "hspDesc": "Seslere ve ışığa verdiğim tepki",
+    "timerTitle": "Dijital Detoks Sayacı",
+    "timerDesc": "Ekrandan kısa süreliğine uzaklaşın",
+    "loveTitle": "Sevgi Dili Testi",
+    "loveDesc": "Sevgimi gösterme biçimim"
+  },
+  "signal": {
+    "label": "Okuma",
+    "title": "Dopamin Aşırı Yükü ve Beyin Yorgunluğu Rehberi"
   },
   "footer": {
-    "copyright": "© 2026 DopaBrain. Tüm içerikler ücretsizdir.",
-    "privacy": "Gizlilik Politikası",
-    "labs": "225 Lab",
-    "guides": "Rehberler",
+    "copyright": "© DopaBrain",
     "about": "Hakkında",
-    "terms": "Koşullar"
-  },
-  "directory": {
-    "title": "Tüm içerik"
+    "terms": "Koşullar",
+    "privacy": "Gizlilik Politikası"
   },
   "languages": {
     "ko": "🇰🇷 한국어",
@@ -56,65 +54,5 @@
     "fr": "🇫🇷 Français",
     "hi": "🇮🇳 हिन्दी",
     "ru": "🇷🇺 Русский"
-  },
-  "focus": {
-    "stress": "01 Stres Kontrolü",
-    "hsp": "02 HSP Testi",
-    "coach": "03 2048 Koçu",
-    "brain": "04 Beyin Tipi",
-    "iq": "05 IQ Testi",
-    "kpop": "06 K-pop Rol Listesi"
-  },
-  "startHere": {
-    "label": "Buradan başla",
-    "title": "En iyi ilk tıklar",
-    "desc": "İnsanların gerçekten kaldığı sayfalara doğrudan git.",
-    "mbtiKicker": "Stres ve toparlanma",
-    "mbtiTitle": "Stres kontrolünü başlat",
-    "mbtiDesc": "En güçlü stres örüntünü bul ve pratik bir sonraki adım al.",
-    "brainKicker": "Hassasiyet ve aşırı yük",
-    "brainTitle": "HSP testini yap",
-    "brainDesc": "Duyusal hassasiyeti keşfet ve sıfırlama veya planlama araçlarına geç.",
-    "eqKicker": "Beyin ve strateji",
-    "eqTitle": "2048 koçunu kullan",
-    "eqDesc": "Tahtayı analiz et, hamleleri önizle ve oyuna dön.",
-    "cardCta": "Şimdi aç"
-  },
-  "signal": {
-    "label": "🔥 2026 Trend Raporu",
-    "badge": "Gündem",
-    "title": "Dopamin Aşırı Yükü ve Beyin Resetleme",
-    "desc": "Aşırı yük belirtilerini tanıyın ve bilimsel protokollerle odaklanma ve motivasyonunuzu geri kazanın.",
-    "cta": "Rehberi Oku →"
-  },
-  "sort": {
-    "popular": "🔥 En Popüler",
-    "latest": "✨ En Yeni"
-  },
-  "strengths": {
-    "pillar1": "🧭 225+ Etkileşimli Lab",
-    "pillar2": "🌍 12 Yerel Dil",
-    "pillar3": "🔒 %100 Tarayıcıda Gizli",
-    "pillar4": "⚡ Kayıtsız Anında Başla"
-  },
-  "fresh": {
-    "kicker": "✨ Aralık 2026 Yenileri ve Favoriler",
-    "title": "Yeni Çıkanlar ve Öne Çıkanlar",
-    "desc": "Aralık 2026 tarihli 5 yeni laboratuvarı ve en yüksek etkileşimli odak protokollerini kayıt olmadan tarayıcıda hemen deneyin.",
-    "tagNew": "YENİ",
-    "tagHot": "POPÜLER",
-    "tagHub": "MERKEZ",
-    "card1Title": "Aralık 2026 Yeni 5 Koleksiyon",
-    "card1Desc": "Yapay zeka yorgunluğu, abonelik sakinliği ve günlük kapasite",
-    "card2Title": "AI İstem Yorgunluğu Sıfırlama",
-    "card2Desc": "Sürekli devretme yerine özgün düşünce netliğini geri kazan",
-    "card3Title": "Sakin Abonelik Maliyet Denetimi",
-    "card3Desc": "Sessiz aylık sızıntıları bul ve suçluluk duymadan azalt",
-    "card4Title": "Günlük Duygusal Kapasite Ölçer",
-    "card4Desc": "Yeni bir söz vermeden önce bugünkü zihin alanını ölç",
-    "card5Title": "Para, Aşk ve Kaydırma (37)",
-    "card5Desc": "Kripto FOMO, mesaj stresi ve gece 2 döngülerini durdur",
-    "card6Title": "Dopamin Detoksu Protokolü",
-    "card6Desc": "Aşırı uyarımı sakinleştiren adım adım odak sıfırlama"
   }
 }

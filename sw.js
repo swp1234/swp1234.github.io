@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v34-wave-g15-eeat-aliases';
+const CACHE_NAME = 'root-domain-v35-home-redesign-d';
 const urlsToCache = [
     './',
     './index.html',
@@ -7,6 +7,11 @@ const urlsToCache = [
     './manifest.json',
     './icon-192.svg',
     './icon-512.svg',
+    './img/d/logo.svg',
+    './img/d/hero.svg',
+    './img/d/hsp.svg',
+    './img/d/timer.svg',
+    './img/d/love.svg',
     './js/locales/ko.json',
     './js/locales/en.json',
     './js/locales/zh.json',

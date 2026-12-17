@@ -1,47 +1,45 @@
 {
   "app": {
-    "title": "DopaBrain - Kostenlose Stress-, HSP- & Gehirn-Tools",
-    "description": "Eine fokussierte Auswahl kostenloser Stress-, Sensibilitäts- und Gehirn-Tools. Privat, sofort und ohne Anmeldung."
+    "title": "DopaBrain - Kostenlose Stress-, HSP- & Fokus-Tools",
+    "description": "Finde heraus, welche Momente dich im Alltag erschöpfen. Stress-Check, HSP-Sensibilitätstest, Digital-Detox-Timer und Sprache der Liebe gratis ohne Anmeldung."
   },
-  "header": {
-    "tagline": "Beginne mit dem, was du brauchst",
-    "subtitle": "Eine fokussierte Auswahl privater, nützlicher Tools — ohne Anmeldung und Installation."
+  "a11y": {
+    "skip": "Zum Hauptinhalt springen"
   },
-  "brand": {
-    "essence": "<strong>Ohne Installation sofort spielen</strong> — kostenlose Spiele, Persönlichkeitstests & Quizze<br>DopaBrain, Ihre Plattform für Dopamin-Kick-Inhalte."
+  "nav": {
+    "tests": "Tests",
+    "games": "Denkspiele",
+    "guides": "Ratgeber",
+    "allDesktop": "Alle Tools ansehen",
+    "allMobile": "Alle Tools"
   },
-  "categories": {
-    "games": "🎮 Spiele",
-    "tests": "🔮 Persönlichkeit",
-    "tools": "🧮 Tools",
-    "life": "🧘 Leben"
-  },
-  "stats": {
-    "content": "Kostenlose Inhalte",
-    "categories": "Kategorien",
-    "free": "100% Kostenlos",
-    "languages": "Sprachen"
-  },
-  "popular": {
-    "title": "🔥 Beliebt"
+  "hero": {
+    "titleHtml": "Welche Landschaft zeigt<br>dein Geist heute?",
+    "subtitle": "Finde heraus, welche Momente dich im Alltag erschöpfen.",
+    "meta": "15 Fragen · ca. 3 Min · Kostenlos ohne Anmeldung"
   },
   "cta": {
-    "desc": "Alles entdecken? Öffne das komplette Portal mit 225+ Wellness-Labs, Tests, Spielen und Ratgebern in 12 Sprachen.",
-    "button": "225+ Labs & Gesamtportal öffnen →",
-    "explore": "225+ kostenlose Inhalte entdecken →",
-    "primary": "Stressmuster prüfen →",
-    "secondary": "Sensorische Sensibilität erkunden"
+    "primary": "Stress-Check starten"
+  },
+  "startHere": {
+    "title": "Kleine Pausen für jetzt",
+    "more": "Alle ansehen",
+    "hspTitle": "HSP Sensibilitäts-Check",
+    "hspDesc": "Wie ich auf Geräusche & Licht reagiere",
+    "timerTitle": "Digital-Detox-Timer",
+    "timerDesc": "Kurz Abstand vom Bildschirm gewinnen",
+    "loveTitle": "Sprache der Liebe Test",
+    "loveDesc": "Wie ich Zuneigung zeige und erlebe"
+  },
+  "signal": {
+    "label": "Lesetipp",
+    "title": "Ratgeber: Dopamin-Überlastung & Mentale Erschöpfung"
   },
   "footer": {
-    "copyright": "© 2026 DopaBrain. Alle Inhalte sind kostenlos.",
-    "privacy": "Datenschutzrichtlinie",
-    "labs": "225 Labs",
-    "guides": "Ratgeber",
+    "copyright": "© DopaBrain",
     "about": "Über uns",
-    "terms": "Bedingungen"
-  },
-  "directory": {
-    "title": "Alle Inhalte"
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutz"
   },
   "languages": {
     "ko": "🇰🇷 한국어",
@@ -56,65 +54,5 @@
     "fr": "🇫🇷 Français",
     "hi": "🇮🇳 हिन्दी",
     "ru": "🇷🇺 Русский"
-  },
-  "focus": {
-    "stress": "01 Stress-Check",
-    "hsp": "02 HSP-Test",
-    "coach": "03 2048-Coach",
-    "brain": "04 Gehirntyp",
-    "iq": "05 IQ-Test",
-    "kpop": "06 K-pop-Rollenplan"
-  },
-  "startHere": {
-    "label": "Hier beginnen",
-    "title": "Beste erste Klicks",
-    "desc": "Gehe direkt zu den Seiten, auf denen Besucher wirklich bleiben.",
-    "mbtiKicker": "Stress & Erholung",
-    "mbtiTitle": "Stress-Check starten",
-    "mbtiDesc": "Erkenne dein stärkstes Stressmuster und erhalte einen praktischen nächsten Schritt.",
-    "brainKicker": "Sensibilität & Überlastung",
-    "brainTitle": "HSP-Test machen",
-    "brainDesc": "Erkunde sensorische Sensibilität und gehe zu Reset- oder Planungstools weiter.",
-    "eqKicker": "Gehirn & Strategie",
-    "eqTitle": "2048-Coach nutzen",
-    "eqDesc": "Analysiere ein Feld, prüfe Züge und kehre ins Spiel zurück.",
-    "cardCta": "Jetzt offnen"
-  },
-  "signal": {
-    "label": "🔥 Trend-Report 2026",
-    "badge": "Im Fokus",
-    "title": "Dopamin-Überlastung & Gehirn-Reset",
-    "desc": "Erkennen Sie Überlastungssignale und resetten Sie Ihr Belohnungssystem mit wissenschaftlichen Methoden.",
-    "cta": "Leitfaden lesen →"
-  },
-  "sort": {
-    "popular": "🔥 Beliebt",
-    "latest": "✨ Neueste"
-  },
-  "strengths": {
-    "pillar1": "🧭 225+ Interaktive Labs",
-    "pillar2": "🌍 12 Muttersprachen",
-    "pillar3": "🔒 100 % Lokal & Privat",
-    "pillar4": "⚡ Sofort ohne Anmeldung"
-  },
-  "fresh": {
-    "kicker": "✨ Neuheiten Dez 2026 & Top-Labs",
-    "title": "Neuheiten & Beliebte Protokolle",
-    "desc": "Starte direkt in unsere 5 neuen Dezember-2026-Labs und die meistgenutzten Fokus-Routinen — lokal und anonym im Browser.",
-    "tagNew": "NEU",
-    "tagHot": "TOP",
-    "tagHub": "HUB",
-    "card1Title": "Dez 2026 Neuheiten (5 Labs)",
-    "card1Desc": "KI-Müdigkeit, Abo-Check, Chronotyp & Tageskapazität",
-    "card2Title": "KI-Prompt-Ermüdung Reset",
-    "card2Desc": "Eigenständiges Denken und tiefe Klarheit zurückholen",
-    "card3Title": "Abo-Check ohne Schuldgefühle",
-    "card3Desc": "Stille Monatskosten aufspüren und ruhig ausmisten",
-    "card4Title": "Tägliche Emotions-Kapazität",
-    "card4Desc": "Belastungsgrenze prüfen vor der nächsten Zusage",
-    "card5Title": "Geld, Liebe & Scrollen (37)",
-    "card5Desc": "Krypto-FOMO, Ghosting-Stress & 2-Uhr-Reels stoppen",
-    "card6Title": "Dopamin-Detox-Protokoll",
-    "card6Desc": "Schrittweiser Fokus-Reset bei Reizüberflutung"
   }
 }

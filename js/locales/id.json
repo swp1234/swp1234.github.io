@@ -1,47 +1,45 @@
 {
   "app": {
-    "title": "DopaBrain - Alat Stres, HSP & Otak Gratis",
-    "description": "Koleksi terpilih alat stres, sensitivitas, dan otak gratis. Privat, instan, tanpa pendaftaran."
+    "title": "DopaBrain - Tes Stres, HSP & Alat Pikiran Gratis",
+    "description": "Temukan momen sehari-hari yang membuatmu lelah. Cek stres, tes sensorik HSP, timer detoks digital, dan tes bahasa cinta gratis tanpa daftar."
   },
-  "header": {
-    "tagline": "Mulai dari yang Anda butuhkan",
-    "subtitle": "Alat privat dan berguna, tanpa daftar atau instalasi."
+  "a11y": {
+    "skip": "Lanjut ke konten utama"
   },
-  "brand": {
-    "essence": "<strong>Tanpa instal, langsung main</strong> — game gratis, tes kepribadian & kuis<br>DopaBrain, platform konten pemicu dopaminmu."
+  "nav": {
+    "tests": "Tes",
+    "games": "Game Otak",
+    "guides": "Panduan",
+    "allDesktop": "Lihat Semua Alat",
+    "allMobile": "Lihat Semua"
   },
-  "categories": {
-    "games": "🎮 Game",
-    "tests": "🔮 Kepribadian",
-    "tools": "🧮 Alat",
-    "life": "🧘 Kehidupan"
-  },
-  "stats": {
-    "content": "Konten Gratis",
-    "categories": "Kategori",
-    "free": "100% Gratis",
-    "languages": "Bahasa"
-  },
-  "popular": {
-    "title": "🔥 Populer"
+  "hero": {
+    "titleHtml": "Seperti apa lanskap<br>pikiranmu hari ini?",
+    "subtitle": "Temukan momen sehari-hari yang membuat energimu terkuras.",
+    "meta": "15 pertanyaan · ~3 mnt · Gratis tanpa daftar"
   },
   "cta": {
-    "desc": "Ingin jelajahi semuanya? Buka 225+ Lab Kesehatan Mental, tes, game, dan panduan dalam 12 bahasa.",
-    "button": "Buka 225+ Lab & Portal Lengkap →",
-    "explore": "Jelajahi 225+ konten gratis →",
-    "primary": "Periksa pola stres saya →",
-    "secondary": "Jelajahi sensitivitas sensorik"
+    "primary": "Mulai Cek Stres"
+  },
+  "startHere": {
+    "title": "Jeda kecil yang kamu butuhkan",
+    "more": "Lihat semua",
+    "hspTitle": "Cek Sensorik HSP",
+    "hspDesc": "Reaksiku terhadap suara dan cahaya",
+    "timerTitle": "Timer Detoks Digital",
+    "timerDesc": "Menjauh sejenak dari layar ponsel",
+    "loveTitle": "Tes Bahasa Cinta",
+    "loveDesc": "Caraku mengekspresikan rasa sayang"
+  },
+  "signal": {
+    "label": "Bacaan",
+    "title": "Panduan Reset Kelelahan Otak & Dopamin"
   },
   "footer": {
-    "copyright": "© 2026 DopaBrain. Semua konten gratis.",
-    "privacy": "Kebijakan Privasi",
-    "labs": "225 Lab",
-    "guides": "Panduan",
+    "copyright": "© DopaBrain",
     "about": "Tentang",
-    "terms": "Ketentuan"
-  },
-  "directory": {
-    "title": "Semua konten"
+    "terms": "Ketentuan",
+    "privacy": "Kebijakan Privasi"
   },
   "languages": {
     "ko": "🇰🇷 한국어",
@@ -56,65 +54,5 @@
     "fr": "🇫🇷 Français",
     "hi": "🇮🇳 हिन्दी",
     "ru": "🇷🇺 Русский"
-  },
-  "focus": {
-    "stress": "01 Cek Stres",
-    "hsp": "02 Tes HSP",
-    "coach": "03 Pelatih 2048",
-    "brain": "04 Tipe Otak",
-    "iq": "05 Tes IQ",
-    "kpop": "06 Peran K-pop"
-  },
-  "startHere": {
-    "label": "Mulai di sini",
-    "title": "Klik pertama terbaik",
-    "desc": "Langsung masuk ke halaman tempat pengunjung benar-benar bertahan.",
-    "mbtiKicker": "Stres dan pemulihan",
-    "mbtiTitle": "Mulai cek stres",
-    "mbtiDesc": "Temukan pola stres terkuat dan dapatkan langkah praktis berikutnya.",
-    "brainKicker": "Sensitivitas dan beban berlebih",
-    "brainTitle": "Ikuti tes HSP",
-    "brainDesc": "Jelajahi sensitivitas sensorik lalu lanjutkan ke alat reset atau perencanaan.",
-    "eqKicker": "Otak dan strategi",
-    "eqTitle": "Gunakan pelatih 2048",
-    "eqDesc": "Analisis papan, pratinjau langkah, lalu kembali bermain.",
-    "cardCta": "Buka sekarang"
-  },
-  "signal": {
-    "label": "🔥 Laporan Tren 2026",
-    "badge": "Populer",
-    "title": "Kelebihan Dopamin & Reset Otak 2026",
-    "desc": "Kenali tanda-tanda kelebihan dopamin dan pulihkan sirkuit otak Anda dengan panduan berbasis bukti.",
-    "cta": "Baca Panduan →"
-  },
-  "sort": {
-    "popular": "🔥 Paling Populer",
-    "latest": "✨ Terbaru"
-  },
-  "strengths": {
-    "pillar1": "🧭 225+ Lab Interaktif",
-    "pillar2": "🌍 12 Bahasa Asli",
-    "pillar3": "🔒 100% Lokal & Privat",
-    "pillar4": "⚡ Instan Tanpa Daftar"
-  },
-  "fresh": {
-    "kicker": "✨ Rilis Des 2026 & Terpopuler",
-    "title": "Yang Baru & Paling Banyak Dipakai",
-    "desc": "Coba langsung 5 lab terbaru Desember 2026 dan protokol pemulihan fokus terbaik — privat dan langsung jalan di browser.",
-    "tagNew": "BARU",
-    "tagHot": "TOP",
-    "tagHub": "HUB",
-    "card1Title": "Koleksi Baru Des 2026 (5)",
-    "card1Desc": "Lelah AI, audit langganan, kronotipe & kapasitas harian",
-    "card2Title": "Reset Lelah Prompt AI",
-    "card2Desc": "Pulihkan kejernihan berpikir mandiri dari over-delegasi",
-    "card3Title": "Audit Tenang Langganan",
-    "card3Desc": "Temukan bocor bulanan diam-diam dan pangkas tanpa rasa bersalah",
-    "card4Title": "Ukur Kapasitas Emosi Harian",
-    "card4Desc": "Cek sisa ruang batin sebelum menerima komitmen baru",
-    "card5Title": "Uang, Cinta & Scroll (37)",
-    "card5Desc": "Rem FOMO, cemas chat & loop reels jam 2 pagi",
-    "card6Title": "Protokol Detoks Dopamin",
-    "card6Desc": "Reset fokus bertahap untuk menenangkan overstimulasi"
   }
 }

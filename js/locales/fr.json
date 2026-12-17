@@ -1,47 +1,45 @@
 {
   "app": {
-    "title": "DopaBrain - Outils Gratuits Stress, HSP et Cerveau",
-    "description": "Une sélection ciblée d’outils gratuits pour le stress, la sensibilité et le cerveau. Privés, immédiats et sans inscription."
+    "title": "DopaBrain - Tests Stress, HSP et Outils Gratuits",
+    "description": "Identifiez les moments du quotidien qui vous épuisent. Bilan de stress, test sensoriel HSP, minuteur détox et langage de l’amour gratuits sans inscription."
   },
-  "header": {
-    "tagline": "Commencez par ce dont vous avez besoin",
-    "subtitle": "Des outils privés et utiles, sans inscription ni installation."
+  "a11y": {
+    "skip": "Aller au contenu principal"
   },
-  "brand": {
-    "essence": "<strong>Sans installation, jouez maintenant</strong> — jeux gratuits, tests de personnalité & quiz<br>DopaBrain, votre plateforme de contenus qui booste la dopamine."
+  "nav": {
+    "tests": "Tests",
+    "games": "Jeux cérébraux",
+    "guides": "Guides",
+    "allDesktop": "Voir tous les outils",
+    "allMobile": "Tout voir"
   },
-  "categories": {
-    "games": "🎮 Jeux",
-    "tests": "🔮 Personnalité",
-    "tools": "🧮 Outils",
-    "life": "🧘 Vie"
-  },
-  "stats": {
-    "content": "Contenu Gratuit",
-    "categories": "Catégories",
-    "free": "100% Gratuit",
-    "languages": "Langues"
-  },
-  "popular": {
-    "title": "🔥 Populaire"
+  "hero": {
+    "titleHtml": "Quel paysage dessine<br>votre esprit aujourd’hui ?",
+    "subtitle": "Repérez les moments du quotidien qui vous fatiguent.",
+    "meta": "15 questions · ~3 min · Gratuit sans inscription"
   },
   "cta": {
-    "desc": "Envie d’explorer tout le catalogue ? Accédez aux 225+ labos bien-être, tests et guides en 12 langues.",
-    "button": "Ouvrir les 225+ Labos et le Portail →",
-    "explore": "Découvrir 225+ contenus gratuits →",
-    "primary": "Vérifier mon schéma de stress →",
-    "secondary": "Explorer la sensibilité sensorielle"
+    "primary": "Faire le bilan stress"
+  },
+  "startHere": {
+    "title": "Petites pauses du moment",
+    "more": "Tout voir",
+    "hspTitle": "Test Sensoriel HSP",
+    "hspDesc": "Ma réaction aux sons et à la lumière",
+    "timerTitle": "Minuteur Détox Numérique",
+    "timerDesc": "S’éloigner des écrans un instant",
+    "loveTitle": "Test Langage de l’Amour",
+    "loveDesc": "Ma façon d’exprimer mon affection"
+  },
+  "signal": {
+    "label": "Lecture",
+    "title": "Guide pour apaiser surcharge dopaminergique et fatigue mentale"
   },
   "footer": {
-    "copyright": "© 2026 DopaBrain. Tout le contenu est gratuit.",
-    "privacy": "Politique de Confidentialité",
-    "labs": "225 Labos",
-    "guides": "Guides",
+    "copyright": "© DopaBrain",
     "about": "À propos",
-    "terms": "Conditions"
-  },
-  "directory": {
-    "title": "Tout le contenu"
+    "terms": "Conditions",
+    "privacy": "Confidentialité"
   },
   "languages": {
     "ko": "🇰🇷 한국어",
@@ -56,65 +54,5 @@
     "fr": "🇫🇷 Français",
     "hi": "🇮🇳 हिन्दी",
     "ru": "🇷🇺 Русский"
-  },
-  "focus": {
-    "stress": "01 Bilan de Stress",
-    "hsp": "02 Test HSP",
-    "coach": "03 Coach 2048",
-    "brain": "04 Type de Cerveau",
-    "iq": "05 Test de QI",
-    "kpop": "06 Rôles K-pop"
-  },
-  "startHere": {
-    "label": "Commencez ici",
-    "title": "Meilleurs premiers clics",
-    "desc": "Allez directement vers les pages sur lesquelles les visiteurs restent vraiment.",
-    "mbtiKicker": "Stress et récupération",
-    "mbtiTitle": "Commencer le bilan de stress",
-    "mbtiDesc": "Identifiez votre schéma de stress dominant et obtenez une prochaine étape pratique.",
-    "brainKicker": "Sensibilité et surcharge",
-    "brainTitle": "Faire le test HSP",
-    "brainDesc": "Explorez la sensibilité sensorielle puis continuez vers un outil de pause ou de planification.",
-    "eqKicker": "Cerveau et stratégie",
-    "eqTitle": "Utiliser le coach 2048",
-    "eqDesc": "Analysez une grille, prévisualisez les coups et retournez au jeu.",
-    "cardCta": "Ouvrir"
-  },
-  "signal": {
-    "label": "🔥 Rapport Tendances 2026",
-    "badge": "Tendance",
-    "title": "Surcharge de Dopamine et Reset Cérébral",
-    "desc": "Identifiez les signes de surcharge et réinitialisez votre circuit de récompense avec des protocoles éprouvés.",
-    "cta": "Lire le Guide →"
-  },
-  "sort": {
-    "popular": "🔥 Les plus populaires",
-    "latest": "✨ Les plus récents"
-  },
-  "strengths": {
-    "pillar1": "🧭 225+ Labos Interactifs",
-    "pillar2": "🌍 12 Langues Natives",
-    "pillar3": "🔒 100 % Local & Privé",
-    "pillar4": "⚡ Sans Inscription"
-  },
-  "fresh": {
-    "kicker": "✨ Nouveautés Déc 2026 & Favoris",
-    "title": "Nouveautés & Points Forts Récents",
-    "desc": "Explorez nos 5 nouveaux labos de décembre 2026 et les protocoles les plus consultés — privés et instantanés dans votre navigateur.",
-    "tagNew": "NOUVEAU",
-    "tagHot": "TOP",
-    "tagHub": "HUB",
-    "card1Title": "Sélection Déc 2026 (5 Labos)",
-    "card1Desc": "Fatigue IA, abonnements, chronotype et bande émotionnelle",
-    "card2Title": "Reset Fatigue des Prompts IA",
-    "card2Desc": "Retrouver une pensée claire et autonome au quotidien",
-    "card3Title": "Audit Calme des Abonnements",
-    "card3Desc": "Repérer les fuites mensuelles et trier sans culpabilité",
-    "card4Title": "Jauge de Capacité Émotionnelle",
-    "card4Desc": "Mesurer votre marge réelle avant d’accepter plus",
-    "card5Title": "Argent, Amour & Scroll (37)",
-    "card5Desc": "Freiner FOMO, attente de messages et reels nocturnes",
-    "card6Title": "Protocole Détox Dopamine",
-    "card6Desc": "Apaiser la surstimulation étape par étape"
   }
 }
