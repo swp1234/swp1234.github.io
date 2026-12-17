@@ -144,12 +144,12 @@
             --bg: #090d16;
             --surface-card: #111827;
             --surface-elevated: #1a2336;
-            --border-card: #273147;
+            --border-card: #253047;
             --text: #f1f5f9;
             --text-secondary: #cbd5e1;
             --text-dim: #94a3b8;
             --glass: rgba(17, 24, 39, 0.9);
-            --glass-border: #273147;
+            --glass-border: #253047;
             --glass-hover: #1a2336;
             --neon-cyan: #38bdf8;
             --neon-purple: #8b5cf6;
@@ -246,6 +246,23 @@
             display: block;
             filter: drop-shadow(0 0 14px rgba(168, 85, 247, 0.45));
             animation: iconFloat 5s ease-in-out infinite;
+        }
+        .logo-icon.logo-emblem {
+            width: 64px;
+            height: 64px;
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid rgba(129, 140, 248, 0.42);
+            box-shadow: 0 10px 28px rgba(99, 102, 241, 0.32);
+            animation: none;
+            filter: none;
+            background: #0d1322;
+        }
+        .logo-icon.logo-emblem img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }
         @keyframes iconFloat {
             0%, 100% { transform: translateY(0); }
@@ -428,8 +445,8 @@
             display: flex;
             flex-direction: column;
             gap: 12px;
-            min-height: 176px;
-            padding: 20px;
+            min-height: 220px;
+            padding: 0 0 18px;
             background: var(--surface-card);
             border: 1px solid var(--border-card);
             border-radius: 16px;
@@ -439,6 +456,38 @@
             transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease), border-color 0.22s var(--ease), background 0.22s var(--ease);
             position: relative;
             overflow: hidden;
+        }
+        .start-card-art {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: 112px;
+            overflow: hidden;
+            background: #0d1322;
+        }
+        .start-card-art img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.35s var(--ease);
+        }
+        .start-card:hover .start-card-art img {
+            transform: scale(1.05);
+        }
+        .start-card-art::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(17, 24, 39, 0) 35%, rgba(17, 24, 39, 0.88) 100%);
+            pointer-events: none;
+        }
+        .start-card > :not(.start-card-art) {
+            margin-left: 18px;
+            margin-right: 18px;
+        }
+        [data-theme="light"] .start-card-art::after {
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0) 50%, rgba(15, 23, 42, 0.45) 100%);
         }
 
         .start-card::before {
@@ -728,17 +777,20 @@
             .start-grid { grid-template-columns: 1fr; }
         }
         @media (max-width: 480px) {
-            .container { padding: 18px 16px 40px; }
+            .container { padding: 16px 16px 40px; }
             .logo-icon { font-size: 52px; }
+            .logo-icon.logo-emblem { width: 56px; height: 56px; border-radius: 15px; }
             h1 { margin-bottom: 8px; }
             .tagline { font-size: 11px; letter-spacing: 0.1em; margin-bottom: 8px; }
-            .subtitle { font-size: 14px; margin-bottom: 16px; }
-            .hero-actions { flex-direction: column; gap: 10px; margin-bottom: 14px; }
+            .subtitle { font-size: 14px; margin-bottom: 14px; }
+            .hero-actions { flex-direction: column; gap: 10px; margin-bottom: 12px; }
             .hero-actions .hero-cta,
             .hero-actions .cta-secondary { width: 100%; }
-            .start-here { padding: 18px 16px; margin-bottom: 24px; }
+            .start-here { padding: 16px; margin-bottom: 24px; }
             .start-here-title { font-size: 20px; }
-            .start-card { min-height: 0; padding: 16px; }
+            .start-card { min-height: 0; padding: 0 0 16px; }
+            .start-card-art { height: 96px; }
+            .start-card > :not(.start-card-art) { margin-left: 16px; margin-right: 16px; }
             .top-picks { flex-direction: column; gap: 8px; margin-bottom: 24px; }
             .pick-card { width: 100%; justify-content: center; padding: 12px 18px; font-size: 14px; }
             .hero-cta { padding: 14px 28px; font-size: 15px; }
@@ -830,16 +882,23 @@
             box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
         }
         .fresh-card-icon {
-            width: 42px;
-            height: 42px;
+            width: 54px;
+            height: 54px;
             flex-shrink: 0;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            border-radius: 10px;
+            border-radius: 12px;
+            overflow: hidden;
             font-size: 20px;
-            background: var(--surface-elevated);
+            background: #0d1322;
             border: 1px solid var(--border-card);
+        }
+        .fresh-card-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }
         .fresh-card-body {
             flex: 1;
@@ -914,8 +973,8 @@
             --surface-elevated: #f1f5f9;
             --border-card: #e2e8f0;
             --text: #0f172a;
-            --text-secondary: #475569;
-            --text-dim: #64748b;
+            --text-secondary: #334155;
+            --text-dim: #475569;
             --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.07);
         }
         [data-theme="light"] body { background: var(--bg); color: var(--text); }
@@ -987,7 +1046,7 @@
 
         <div class="hero-icon hero-anim" style="--d:0">
             <div class="hero-glow"></div>
-            <span class="logo-icon">🧠</span>
+            <span class="logo-icon logo-emblem"><img src="/portal/img/art/brand-hero.jpg" alt="DopaBrain" width="64" height="64" decoding="async"></span>
         </div>
         <h1 class="hero-title hero-anim" style="--d:1">DopaBrain</h1>
         <p class="tagline hero-anim" style="--d:2" data-i18n="header.tagline">Start with what you need</p>
@@ -1017,7 +1076,7 @@
             </div>
             <div class="start-grid">
                 <a href="/stress-check/" class="start-card" style="--start:#22c55e" data-root-event="root_cta_click" data-root-surface="hero_start_stress">
-                    <span class="start-card-icon">🧭</span>
+                    <span class="start-card-art"><img src="/portal/img/art/stress-check.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
                     <span class="start-card-text">
                         <span class="start-card-kicker" data-i18n="startHere.mbtiKicker">Stress & recovery</span>
                         <strong class="start-card-name" data-i18n="startHere.mbtiTitle">Start the Stress Check</strong>
@@ -1026,7 +1085,7 @@
                     <span class="start-card-cta" data-i18n="startHere.cardCta">Open now</span>
                 </a>
                 <a href="/hsp-test/" class="start-card" style="--start:#7c3aed" data-root-event="root_cta_click" data-root-surface="hero_start_hsp">
-                    <span class="start-card-icon">🌿</span>
+                    <span class="start-card-art"><img src="/portal/img/art/hsp-test.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
                     <span class="start-card-text">
                         <span class="start-card-kicker" data-i18n="startHere.brainKicker">Sensitivity & overload</span>
                         <strong class="start-card-name" data-i18n="startHere.brainTitle">Take the HSP Test</strong>
@@ -1035,7 +1094,7 @@
                     <span class="start-card-cta" data-i18n="startHere.cardCta">Open now</span>
                 </a>
                 <a href="/puzzle-2048/coach.html" class="start-card" style="--start:#00bcd4" data-root-event="root_cta_click" data-root-surface="hero_start_2048_coach">
-                    <span class="start-card-icon">🧩</span>
+                    <span class="start-card-art"><img src="/portal/img/art/coach-2048.jpg" alt="" loading="lazy" decoding="async" width="480" height="270"></span>
                     <span class="start-card-text">
                         <span class="start-card-kicker" data-i18n="startHere.eqKicker">Brain & strategy</span>
                         <strong class="start-card-name" data-i18n="startHere.eqTitle">Use the 2048 Coach</strong>
@@ -1070,7 +1129,7 @@
             </div>
             <div class="fresh-grid">
                 <a href="/portal/tools/wellness-lab.html?mood=new5" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="wellness-lab-new5" style="--fresh-accent:#38bdf8">
-                    <span class="fresh-card-icon" aria-hidden="true">✨</span>
+                    <span class="fresh-card-icon" aria-hidden="true"><img src="/portal/img/art/wellness-labs.jpg" alt="" loading="lazy" decoding="async" width="108" height="108"></span>
                     <span class="fresh-card-body">
                         <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card1Title">Dec 2026 New 5 Collection</span></span>
                         <span class="fresh-card-desc" data-i18n="fresh.card1Desc">AI fatigue, subscription calm, focus &amp; bandwidth gauges</span>
@@ -1078,7 +1137,7 @@
                     <span class="fresh-card-arrow" aria-hidden="true">→</span>
                 </a>
                 <a href="/portal/tools/ai-prompt-fatigue-human-thinking-reset.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="ai-prompt-fatigue-human-thinking-reset" style="--fresh-accent:#8b5cf6">
-                    <span class="fresh-card-icon" aria-hidden="true">🤖</span>
+                    <span class="fresh-card-icon" aria-hidden="true"><img src="/portal/img/art/brand-hero.jpg" alt="" loading="lazy" decoding="async" width="108" height="108"></span>
                     <span class="fresh-card-body">
                         <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card2Title">AI Prompt Fatigue Reset</span></span>
                         <span class="fresh-card-desc" data-i18n="fresh.card2Desc">Stop delegation burnout and reclaim original thinking</span>
@@ -1086,7 +1145,7 @@
                     <span class="fresh-card-arrow" aria-hidden="true">→</span>
                 </a>
                 <a href="/portal/tools/subscription-creep-financial-calm-audit.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="subscription-creep-financial-calm-audit" style="--fresh-accent:#f59e0b">
-                    <span class="fresh-card-icon" aria-hidden="true">💳</span>
+                    <span class="fresh-card-icon" aria-hidden="true"><img src="/portal/img/art/money-life.jpg" alt="" loading="lazy" decoding="async" width="108" height="108"></span>
                     <span class="fresh-card-body">
                         <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card3Title">Subscription Creep Calm Audit</span></span>
                         <span class="fresh-card-desc" data-i18n="fresh.card3Desc">Spot silent monthly drains and trim with zero guilt</span>
@@ -1094,7 +1153,7 @@
                     <span class="fresh-card-arrow" aria-hidden="true">→</span>
                 </a>
                 <a href="/portal/tools/emotional-bandwidth-daily-capacity-gauge.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="emotional-bandwidth-daily-capacity-gauge" style="--fresh-accent:#ec4899">
-                    <span class="fresh-card-icon" aria-hidden="true">🔋</span>
+                    <span class="fresh-card-icon" aria-hidden="true"><img src="/portal/img/art/personality-test.jpg" alt="" loading="lazy" decoding="async" width="108" height="108"></span>
                     <span class="fresh-card-body">
                         <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagNew">NEW</span><span class="fresh-card-title" data-i18n="fresh.card4Title">Emotional Bandwidth Gauge</span></span>
                         <span class="fresh-card-desc" data-i18n="fresh.card4Desc">Measure daily capacity before overcommitting today</span>
@@ -1102,7 +1161,7 @@
                     <span class="fresh-card-arrow" aria-hidden="true">→</span>
                 </a>
                 <a href="/portal/tools/wellness-lab.html?mood=impulse" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="wellness-lab-impulse" style="--fresh-accent:#f97316">
-                    <span class="fresh-card-icon" aria-hidden="true">🔥</span>
+                    <span class="fresh-card-icon" aria-hidden="true"><img src="/portal/img/art/focus-sleep.jpg" alt="" loading="lazy" decoding="async" width="108" height="108"></span>
                     <span class="fresh-card-body">
                         <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagHub">HUB</span><span class="fresh-card-title" data-i18n="fresh.card5Title">Money, Love &amp; Scroll (37)</span></span>
                         <span class="fresh-card-desc" data-i18n="fresh.card5Desc">Break crypto FOMO, ghosting stress &amp; 2 AM scroll loops</span>
@@ -1110,7 +1169,7 @@
                     <span class="fresh-card-arrow" aria-hidden="true">→</span>
                 </a>
                 <a href="/portal/tools/dopamine-detox-protocol.html" class="fresh-card" data-root-event="root_fresh_click" data-root-surface="fresh_highlights" data-app="dopamine-detox-protocol" style="--fresh-accent:#22c55e">
-                    <span class="fresh-card-icon" aria-hidden="true">🧠</span>
+                    <span class="fresh-card-icon" aria-hidden="true"><img src="/portal/img/art/brain-type.jpg" alt="" loading="lazy" decoding="async" width="108" height="108"></span>
                     <span class="fresh-card-body">
                         <span class="fresh-card-top"><span class="fresh-card-badge" data-i18n="fresh.tagHot">HOT</span><span class="fresh-card-title" data-i18n="fresh.card6Title">Dopamine Detox Protocol</span></span>
                         <span class="fresh-card-desc" data-i18n="fresh.card6Desc">Step-by-step focus reset to calm overstimulation</span>
