@@ -1,33 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Focused root/app queue: active monetized search, engagement, or revenue paths. -->
-  <url><loc>https://dopabrain.com/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dopabrain.com/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://dopabrain.com/stress-check/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://dopabrain.com/stress-check/plan.html</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://dopabrain.com/stress-check/script.html</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://dopabrain.com/stress-check/library.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://dopabrain.com/future-self/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://dopabrain.com/stress-type/</loc></url>
   <url><loc>https://dopabrain.com/hsp-test/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://dopabrain.com/hsp-test/reset.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://dopabrain.com/hsp-test/map.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://dopabrain.com/puzzle-2048/</loc></url>
-  <url><loc>https://dopabrain.com/puzzle-2048/coach.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://dopabrain.com/iq-test/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://dopabrain.com/stress-response/</loc></url>
+  <url><loc>https://dopabrain.com/shadow-work/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://dopabrain.com/detox-timer/</loc></url>
+  <url><loc>https://dopabrain.com/white-noise/</loc></url>
+  <url><loc>https://dopabrain.com/pomodoro-timer/</loc></url>
+  <url><loc>https://dopabrain.com/routine-planner/</loc></url>
+  <url><loc>https://dopabrain.com/habit-tracker/</loc></url>
+  <url><loc>https://dopabrain.com/color-personality/</loc></url>
+  <url><loc>https://dopabrain.com/brain-type/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://dopabrain.com/animal-personality/</loc><lastmod>2026-11-12</lastmod></url>
-  <url><loc>https://dopabrain.com/blood-type/</loc></url>
+  <url><loc>https://dopabrain.com/future-self/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://dopabrain.com/kpop-position/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://dopabrain.com/emotional-age/</loc></url>
   <url><loc>https://dopabrain.com/attachment-style/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://dopabrain.com/love-language/</loc></url>
+  <url><loc>https://dopabrain.com/mbti-love/</loc></url>
+  <url><loc>https://dopabrain.com/mbti-love/deck.html</loc></url>
+  <url><loc>https://dopabrain.com/eq-test/</loc><lastmod>2026-09-03</lastmod></url>
   <url><loc>https://dopabrain.com/toxic-trait/</loc></url>
-  <url><loc>https://dopabrain.com/detox-timer/</loc></url>
-  <url><loc>https://dopabrain.com/aura-score/</loc></url>
-  <url><loc>https://dopabrain.com/soul-age/</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://dopabrain.com/villain-origin/</loc></url>
-  <url><loc>https://dopabrain.com/red-green-flag/</loc></url>
-  <url><loc>https://dopabrain.com/ick-factor/</loc></url>
-  <url><loc>https://dopabrain.com/life-in-numbers/</loc></url>
-  <url><loc>https://dopabrain.com/biorhythm/</loc></url>
-  <url><loc>https://dopabrain.com/kpop-position/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://dopabrain.com/emotion-iceberg/</loc></url>
+  <url><loc>https://dopabrain.com/mbti-city/</loc></url>
+  <url><loc>https://dopabrain.com/iq-test/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://dopabrain.com/puzzle-2048/</loc></url>
+  <url><loc>https://dopabrain.com/puzzle-2048/coach.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://dopabrain.com/color-blindness/</loc></url>
-  <url><loc>https://dopabrain.com/white-noise/</loc></url>
+  <url><loc>https://dopabrain.com/word-guess/</loc></url>
+  <url><loc>https://dopabrain.com/minesweeper/</loc></url>
+  <url><loc>https://dopabrain.com/reaction-test/</loc></url>
+  <url><loc>https://dopabrain.com/mental-age/</loc></url>
+  <url><loc>https://dopabrain.com/typing-speed/</loc></url>
+  <url><loc>https://dopabrain.com/snake-game/</loc></url>
+  <url><loc>https://dopabrain.com/dev-quiz/</loc></url>
+  <url><loc>https://dopabrain.com/zodiac-match/</loc></url>
+  <url><loc>https://dopabrain.com/blood-type/</loc></url>
+  <url><loc>https://dopabrain.com/past-life/</loc></url>
+  <url><loc>https://dopabrain.com/biorhythm/</loc></url>
+  <url><loc>https://dopabrain.com/soul-age/</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://dopabrain.com/lottery/</loc></url>
+  <url><loc>https://dopabrain.com/daily-tarot/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://dopabrain.com/aura-reading/</loc></url>
 </urlset>

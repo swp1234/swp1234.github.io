@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Smallest high-confidence queue for manual inspection and recovery. -->
-  <url><loc>https://dopabrain.com/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://dopabrain.com/stress-check/</loc></url>
-  <url><loc>https://dopabrain.com/hsp-test/</loc></url>
-  <url><loc>https://dopabrain.com/puzzle-2048/coach.html</loc></url>
-  <url><loc>https://dopabrain.com/brain-type/</loc></url>
-  <url><loc>https://dopabrain.com/iq-test/</loc></url>
-  <url><loc>https://dopabrain.com/portal/blog/zh/2048-strategy-guide.html</loc></url>
-  <url><loc>https://dopabrain.com/portal/blog/zh/hsp-test-guide.html</loc></url>
-  <url><loc>https://dopabrain.com/portal/blog/en/kpop-positions-explained-guide.html</loc></url>
-  <url><loc>https://dopabrain.com/portal/blog/ko/2026-brain-training-top-10.html</loc></url>
-  <url><loc>https://dopabrain.com/portal/blog/ja/brain-type-test.html</loc></url>
+  <url><loc>https://dopabrain.com/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://dopabrain.com/stress-check/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://dopabrain.com/hsp-test/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://dopabrain.com/puzzle-2048/</loc></url>
+  <url><loc>https://dopabrain.com/puzzle-2048/coach.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://dopabrain.com/brain-type/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://dopabrain.com/iq-test/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://dopabrain.com/future-self/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://dopabrain.com/color-blindness/</loc></url>
+  <url><loc>https://dopabrain.com/white-noise/</loc></url>
+  <url><loc>https://dopabrain.com/portal/tools/kpop-role-roster.html</loc><lastmod>2026-10-31</lastmod></url>
 </urlset>

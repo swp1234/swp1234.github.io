@@ -219,176 +219,44 @@
                 'stress-check': true, 'hsp-test': true, 'future-self': true,
                 'iq-test': true, 'brain-type': true, 'color-blindness': true,
                 'kpop-position': true, 'attachment-style': true, 'animal-personality': true,
-                'stress-type': true, 'emotional-age': true, 'soul-age': true,
+                'emotional-age': true, 'soul-age': true,
                 'love-language': true, 'white-noise': true, 'pomodoro-timer': true
             };
             var LANG_MAP = { cn: 'zh', tw: 'zh', hk: 'zh', kr: 'ko', jp: 'ja', br: 'pt' };
             var VALID_LANGS = { ko:1, en:1, zh:1, hi:1, ru:1, ja:1, es:1, pt:1, id:1, tr:1, de:1, fr:1 };
 
+            // Short addresses seen in search, AI answers and old links, by the kept page that answers them
+            var ALIASES = {
+                '/stress-check/': 'polyvagal-quiz stress-test burnout-quiz social-anxiety exposure-ladder suds-ladder stress-level-check',
+                '/hsp-test/': 'hsp-quiz rsd rsd-test rsd-audit rejection-sensitivity',
+                '/portal/tools/emotion-regulation-planner.html': 'cognitive-distortions cognitive-distortion cbt-reframer emotional-triggers trigger-decoder why-triggered grief-support grief-waves coping-with-loss anger-management anger-cooldown calm-anger',
+                '/attachment-style/': 'attachment-scripts attachment-decoder codependency codependency-test detach-with-love abandonment-anxiety abandonment-soother secure-pause green-flags relationship-green-flags emotional-maturity avoidant-attachment fear-of-engulfment ask-for-space loneliness micro-connection feeling-lonely attachment-style-test',
+                '/portal/tools/racing-mind-bedtime-worry-shelf.html': 'sleep-calculator sleep-reset sleep-cycle overthinking rumination cognitive-shuffle stop-overthinking',
+                '/routine-planner/': 'procrastination-test procrastination-decoder morning-routine morning-energy circadian-launch sunday-scaries monday-anxiety sunday-reset',
+                '/portal/tools/daily-mind-checkin.html': 'daily-checkin mind-checkin mood-checkin',
+                '/shadow-work/': 'imposter-syndrome imposter-test imposter-audit inner-critic self-compassion inner-child-healing shadow-work-tool perfectionism perfectionism-test self-sabotage self-sabotage-test inner-child reparenting inner-child-needs self-worth self-esteem-builder shadow-integration',
+                '/portal/tools/boundary-script-builder.html': 'boundary-scripts boundaries say-no people-pleasing nvc-script conflict-script nonviolent-communication fawn-response stop-people-pleasing guilt-filter false-guilt stop-feeling-guilty',
+                '/stress-response/': 'window-of-tolerance nervous-system emotional-numbness functional-freeze',
+                '/pomodoro-timer/': 'adhd-test executive-dysfunction task-paralysis body-doubling focus-audit',
+                '/hsp-test/reset.html': 'social-battery introvert-recharge hsp-recharge sensory-overload hsp-calm-kit overstimulation-reset',
+                '/portal/tools/grounding-exercise.html': 'somatic-map body-tension pmr-timer vagal-tone vagal-reset physiological-sigh emotional-flashback cptsd-grounding flashback-steps panic-attack anxiety-vs-panic panic-reset freeze-response dissociation-grounding hypervigilance threat-scanning always-on-guard',
+                '/portal/tools/burnout-stress-differential.html': 'energy-audit energy-leaks stop-doing emotional-exhaustion compassion-fatigue burnout-triage workplace-stress work-stress job-stress',
+                '/toxic-trait/': 'gaslighting gaslighting-test darvo grey-rock manipulation-check',
+                '/detox-timer/': 'doomscrolling stop-doomscrolling screen-time',
+                '/portal/tools/decision-matrix.html': 'decision-fatigue mental-declutter default-rules',
+                '/eq-test/': 'toxic-positivity emotional-validation self-validation',
+                '/portal/tools/': 'wellness-lab mental-health-tools cbt-tools self-help-tools therapy-tools mindfulness-tools',
+                '/portal/tools/past-life-story-studio.html': 'past-life-test',
+                '/future-self/': 'raise-myself',
+                '/portal/privacy-policy.html': 'privacy-policy privacy legal impressum imprint',
+                '/portal/terms.html': 'terms terms-of-service tos',
+                '/portal/about.html': 'about about-us team contact contact-us help support'
+            };
+
             function resolveCandidate(p) {
                 var clean = p.replace(/\/+$/, '') || '/';
-                // Direct semantic aliases observed in organic/AI 404 logs
-                if (clean === '/polyvagal-quiz' || clean === '/stress-test' || clean === '/burnout-quiz') {
-                    return { url: '/stress-check/' + search, verify: false };
-                }
-                if (clean === '/hsp-quiz') {
-                    return { url: '/hsp-test/' + search, verify: false };
-                }
-                if (clean === '/cognitive-distortions' || clean === '/cognitive-distortion' || clean === '/cbt-reframer') {
-                    return { url: '/portal/tools/cognitive-distortion-reframer.html' + search, verify: false };
-                }
-                if (clean === '/rsd' || clean === '/rsd-test' || clean === '/rsd-audit' || clean === '/rejection-sensitivity') {
-                    return { url: '/portal/tools/rsd-coping-audit.html' + search, verify: false };
-                }
-                if (clean === '/attachment-scripts' || clean === '/attachment-decoder') {
-                    return { url: '/portal/tools/attachment-trigger-decoder.html' + search, verify: false };
-                }
-                if (clean === '/sleep-calculator' || clean === '/sleep-reset' || clean === '/sleep-cycle') {
-                    return { url: '/portal/tools/sleep-chronotype-reset.html' + search, verify: false };
-                }
-                if (clean === '/procrastination-test' || clean === '/procrastination-decoder') {
-                    return { url: '/portal/tools/procrastination-root-decoder.html' + search, verify: false };
-                }
-                if (clean === '/daily-checkin' || clean === '/mind-checkin' || clean === '/mood-checkin') {
-                    return { url: '/portal/tools/daily-mind-checkin.html' + search, verify: false };
-                }
-                if (clean === '/imposter-syndrome' || clean === '/imposter-test' || clean === '/imposter-audit') {
-                    return { url: '/portal/tools/imposter-syndrome-audit.html' + search, verify: false };
-                }
-                if (clean === '/boundary-scripts' || clean === '/boundaries' || clean === '/say-no' || clean === '/people-pleasing') {
-                    return { url: '/portal/tools/boundary-script-builder.html' + search, verify: false };
-                }
-                if (clean === '/window-of-tolerance' || clean === '/nervous-system' || clean === '/emotional-numbness' || clean === '/functional-freeze') {
-                    return { url: '/portal/tools/window-of-tolerance-check.html' + search, verify: false };
-                }
-                if (clean === '/adhd-test' || clean === '/executive-dysfunction' || clean === '/task-paralysis' || clean === '/body-doubling' || clean === '/focus-audit') {
-                    return { url: '/portal/tools/adhd-focus-friction-audit.html' + search, verify: false };
-                }
-                if (clean === '/inner-critic' || clean === '/self-compassion' || clean === '/inner-child-healing' || clean === '/shadow-work-tool') {
-                    return { url: '/portal/tools/inner-critic-compassion-lab.html' + search, verify: false };
-                }
-                if (clean === '/overthinking' || clean === '/rumination' || clean === '/cognitive-shuffle' || clean === '/stop-overthinking') {
-                    return { url: '/portal/tools/overthinking-rumination-breaker.html' + search, verify: false };
-                }
-                if (clean === '/social-battery' || clean === '/introvert-recharge' || clean === '/hsp-recharge') {
-                    return { url: '/portal/tools/social-battery-recharge-planner.html' + search, verify: false };
-                }
-                if (clean === '/somatic-map' || clean === '/body-tension' || clean === '/pmr-timer') {
-                    return { url: '/portal/tools/somatic-tension-body-map.html' + search, verify: false };
-                }
-                if (clean === '/energy-audit' || clean === '/energy-leaks' || clean === '/stop-doing') {
-                    return { url: '/portal/tools/emotional-energy-audit.html' + search, verify: false };
-                }
-                if (clean === '/gaslighting' || clean === '/gaslighting-test' || clean === '/darvo' || clean === '/grey-rock' || clean === '/manipulation-check') {
-                    return { url: '/portal/tools/gaslighting-reality-check.html' + search, verify: false };
-                }
-                if (clean === '/codependency' || clean === '/codependency-test' || clean === '/detach-with-love') {
-                    return { url: '/portal/tools/codependency-reset-audit.html' + search, verify: false };
-                }
-                if (clean === '/perfectionism' || clean === '/perfectionism-test' || clean === '/self-sabotage' || clean === '/self-sabotage-test') {
-                    return { url: '/portal/tools/perfectionism-loop-decoder.html' + search, verify: false };
-                }
-                if (clean === '/social-anxiety' || clean === '/exposure-ladder' || clean === '/suds-ladder') {
-                    return { url: '/portal/tools/social-anxiety-exposure-ladder.html' + search, verify: false };
-                }
-                if (clean === '/vagal-tone' || clean === '/vagal-reset' || clean === '/physiological-sigh') {
-                    return { url: '/portal/tools/vagal-nervous-system-reset.html' + search, verify: false };
-                }
-                if (clean === '/doomscrolling' || clean === '/stop-doomscrolling' || clean === '/screen-time') {
-                    return { url: '/portal/tools/doomscrolling-circuit-breaker.html' + search, verify: false };
-                }
-                if (clean === '/inner-child' || clean === '/reparenting' || clean === '/inner-child-needs') {
-                    return { url: '/portal/tools/inner-child-need-decoder.html' + search, verify: false };
-                }
-                if (clean === '/decision-fatigue' || clean === '/mental-declutter' || clean === '/default-rules') {
-                    return { url: '/portal/tools/decision-fatigue-declutter.html' + search, verify: false };
-                }
-                if (clean === '/emotional-flashback' || clean === '/cptsd-grounding' || clean === '/flashback-steps') {
-                    return { url: '/portal/tools/emotional-flashback-grounding.html' + search, verify: false };
-                }
-                if (clean === '/panic-attack' || clean === '/anxiety-vs-panic' || clean === '/panic-reset') {
-                    return { url: '/portal/tools/anxiety-vs-panic-reset.html' + search, verify: false };
-                }
-                if (clean === '/emotional-exhaustion' || clean === '/compassion-fatigue' || clean === '/burnout-triage') {
-                    return { url: '/portal/tools/emotional-exhaustion-recovery.html' + search, verify: false };
-                }
-                if (clean === '/toxic-positivity' || clean === '/emotional-validation' || clean === '/self-validation') {
-                    return { url: '/portal/tools/emotional-validation-reframer.html' + search, verify: false };
-                }
-                if (clean === '/abandonment-anxiety' || clean === '/abandonment-soother' || clean === '/secure-pause') {
-                    return { url: '/portal/tools/abandonment-anxiety-soother.html' + search, verify: false };
-                }
-                if (clean === '/nvc-script' || clean === '/conflict-script' || clean === '/nonviolent-communication') {
-                    return { url: '/portal/tools/nvc-conflict-script-builder.html' + search, verify: false };
-                }
-                if (clean === '/morning-routine' || clean === '/morning-energy' || clean === '/circadian-launch') {
-                    return { url: '/portal/tools/morning-energy-architect.html' + search, verify: false };
-                }
-                if (clean === '/emotional-triggers' || clean === '/trigger-decoder' || clean === '/why-triggered') {
-                    return { url: '/portal/tools/emotional-trigger-decoder.html' + search, verify: false };
-                }
-                if (clean === '/workplace-stress' || clean === '/work-stress' || clean === '/job-stress') {
-                    return { url: '/portal/tools/workplace-stress-triage.html' + search, verify: false };
-                }
-                if (clean === '/grief-support' || clean === '/grief-waves' || clean === '/coping-with-loss') {
-                    return { url: '/portal/tools/grief-loss-wave-companion.html' + search, verify: false };
-                }
-                if (clean === '/green-flags' || clean === '/relationship-green-flags' || clean === '/emotional-maturity') {
-                    return { url: '/portal/tools/relationship-green-flag-audit.html' + search, verify: false };
-                }
-                if (clean === '/people-pleasing' || clean === '/fawn-response' || clean === '/stop-people-pleasing') {
-                    return { url: '/portal/tools/people-pleasing-fawn-decoder.html' + search, verify: false };
-                }
-                if (clean === '/functional-freeze' || clean === '/freeze-response' || clean === '/dissociation-grounding') {
-                    return { url: '/portal/tools/functional-freeze-thaw-planner.html' + search, verify: false };
-                }
-                if (clean === '/hypervigilance' || clean === '/threat-scanning' || clean === '/always-on-guard') {
-                    return { url: '/portal/tools/hypervigilance-safety-reset.html' + search, verify: false };
-                }
-                if (clean === '/self-worth' || clean === '/self-esteem-builder' || clean === '/shadow-integration') {
-                    return { url: '/portal/tools/self-worth-evidence-builder.html' + search, verify: false };
-                }
-                if (clean === '/sensory-overload' || clean === '/hsp-calm-kit' || clean === '/overstimulation-reset') {
-                    return { url: '/portal/tools/sensory-overload-calm-kit.html' + search, verify: false };
-                }
-                if (clean === '/avoidant-attachment' || clean === '/fear-of-engulfment' || clean === '/ask-for-space') {
-                    return { url: '/portal/tools/avoidant-attachment-thaw-lab.html' + search, verify: false };
-                }
-                if (clean === '/anger-management' || clean === '/anger-cooldown' || clean === '/calm-anger') {
-                    return { url: '/portal/tools/anger-cooldown-deescalator.html' + search, verify: false };
-                }
-                if (clean === '/guilt-filter' || clean === '/false-guilt' || clean === '/stop-feeling-guilty') {
-                    return { url: '/portal/tools/guilt-vs-responsibility-filter.html' + search, verify: false };
-                }
-                if (clean === '/loneliness' || clean === '/micro-connection' || clean === '/feeling-lonely') {
-                    return { url: '/portal/tools/loneliness-micro-connection-plan.html' + search, verify: false };
-                }
-                if (clean === '/sunday-scaries' || clean === '/monday-anxiety' || clean === '/sunday-reset') {
-                    return { url: '/portal/tools/sunday-scaries-week-reset.html' + search, verify: false };
-                }
-                if (clean === '/wellness-lab' || clean === '/mental-health-tools' || clean === '/cbt-tools' || clean === '/self-help-tools' || clean === '/therapy-tools' || clean === '/mindfulness-tools') {
-                    return { url: '/portal/tools/wellness-lab.html' + search, verify: false };
-                }
-                if (clean === '/attachment-style-test') {
-                    return { url: '/attachment-style/' + search, verify: false };
-                }
-                if (clean === '/stress-level-check') {
-                    return { url: '/stress-check/' + search, verify: false };
-                }
-                if (clean === '/past-life-test') {
-                    return { url: '/portal/tools/past-life-story-studio.html' + search, verify: false };
-                }
-                if (clean === '/raise-myself') {
-                    return { url: '/future-self/' + search, verify: false };
-                }
-                if (clean === '/privacy-policy' || clean === '/privacy' || clean === '/legal' || clean === '/impressum' || clean === '/imprint') {
-                    return { url: '/portal/privacy-policy.html', verify: false };
-                }
-                if (clean === '/terms' || clean === '/terms-of-service' || clean === '/tos') {
-                    return { url: '/portal/terms.html', verify: false };
-                }
-                if (clean === '/about' || clean === '/about-us' || clean === '/team' || clean === '/contact' || clean === '/contact-us' || clean === '/help' || clean === '/support') {
-                    return { url: '/portal/about.html', verify: false };
+                for (var page in ALIASES) {
+                    if ((' ' + ALIASES[page] + ' ').indexOf(' ' + clean.slice(1) + ' ') !== -1) return { url: page + search, verify: false };
                 }
                 if (/^\/quiz\/programacion/i.test(clean)) {
                     return { url: '/iq-test/?lang=es', verify: false };
