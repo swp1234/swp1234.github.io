@@ -31,6 +31,33 @@
     "loveTitle": "Test del Lenguaje del Amor",
     "loveDesc": "Cómo expreso y siento el afecto"
   },
+  "fields": {
+    "title": "Explorar por tema",
+    "stress": "Estrés y sentidos",
+    "stressCheck": "Comprobador de Nivel de Estrés",
+    "stressResponse": "Test de Respuesta al Estrés",
+    "shadowWork": "Quiz de Trabajo de Sombra",
+    "focus": "Concentración y descanso",
+    "whiteNoise": "Reproductor Ruido Blanco",
+    "pomodoroTimer": "Temporizador Pomodoro",
+    "routinePlanner": "Planificador de Rutina Matutina",
+    "personality": "Personalidad",
+    "animalPersonality": "Test de Personalidad Animal",
+    "colorPersonality": "Test de Color de Personalidad",
+    "kpopPosition": "Test de Posición K-POP",
+    "relationship": "Relaciones y emociones",
+    "attachmentStyle": "Estilo de Apego",
+    "eqTest": "Test de Inteligencia Emocional",
+    "mbtiLove": "Test de Amor MBTI",
+    "brain": "Mente y puzles",
+    "iqTest": "Prueba de IQ Rápida",
+    "colorBlindness": "Test de Sensibilidad al Color",
+    "puzzle2048": "Analizador de tablero 2048",
+    "culture": "Cultura y diversión",
+    "zodiacMatch": "Compatibilidad Zodiacal",
+    "bloodType": "Análisis de Tipo de Sangre",
+    "dailyTarot": "Lectura Diaria de Tarot"
+  },
   "signal": {
     "label": "Lectura",
     "title": "Guía para reiniciar la fatiga mental y dopamina"

@@ -31,6 +31,33 @@
     "loveTitle": "लव लैंग्वेज टेस्ट",
     "loveDesc": "मैं अपना स्नेह कैसे जताता हूँ"
   },
+  "fields": {
+    "title": "विषय के अनुसार देखें",
+    "stress": "तनाव और इंद्रियाँ",
+    "stressCheck": "स्ट्रेस स्तर जांच",
+    "stressResponse": "तनाव प्रतिक्रिया टेस्ट",
+    "shadowWork": "शैडो वर्क क्विज़",
+    "focus": "फ़ोकस और आराम",
+    "whiteNoise": "व्हाइट नॉइज़ प्लेयर",
+    "pomodoroTimer": "पोमोडोरो टाइमर",
+    "routinePlanner": "सुबह की दिनचर्या योजनाकार",
+    "personality": "व्यक्तित्व",
+    "animalPersonality": "पशु व्यक्तित्व परीक्षण",
+    "colorPersonality": "रंग व्यक्तित्व परीक्षण",
+    "kpopPosition": "K-POP पोजीशन टेस्ट",
+    "relationship": "रिश्ते और भावनाएँ",
+    "attachmentStyle": "अटैचमेंट स्टाइल",
+    "eqTest": "EQ भावनात्मक बुद्धि टेस्ट",
+    "mbtiLove": "MBTI लव मैच",
+    "brain": "दिमाग और पहेलियाँ",
+    "iqTest": "तेज़ IQ टेस्ट",
+    "colorBlindness": "रंग संवेदनशीलता परीक्षण",
+    "puzzle2048": "2048 बोर्ड विश्लेषक",
+    "culture": "संस्कृति और मज़ा",
+    "zodiacMatch": "राशि अनुकूलता",
+    "bloodType": "रक्त प्रकार व्यक्तित्व विश्लेषण",
+    "dailyTarot": "दैनिक टैरो रीडिंग"
+  },
   "signal": {
     "label": "पठन सामग्री",
     "title": "डोपामाइन ओवरलोड और ब्रेन फ़टीग रीसेट गाइड"

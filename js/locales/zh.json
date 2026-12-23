@@ -31,6 +31,33 @@
     "loveTitle": "爱的语言测试",
     "loveDesc": "我表达与感受爱意的方式"
   },
+  "fields": {
+    "title": "按主题浏览",
+    "stress": "压力与感官",
+    "stressCheck": "压力水平检查",
+    "stressResponse": "压力反应测试",
+    "shadowWork": "阴影工作测验",
+    "focus": "专注与休息",
+    "whiteNoise": "白噪音播放器",
+    "pomodoroTimer": "番茄工作法计时器",
+    "routinePlanner": "早晨日常规划器",
+    "personality": "性格",
+    "animalPersonality": "内心动物测试",
+    "colorPersonality": "性格色彩测试",
+    "kpopPosition": "K-POP 位置测试",
+    "relationship": "关系与情绪",
+    "attachmentStyle": "依恋类型",
+    "eqTest": "EQ情商测试",
+    "mbtiLove": "MBTI 恋爱配对",
+    "brain": "益智与谜题",
+    "iqTest": "快速智商测试",
+    "colorBlindness": "色觉测试",
+    "puzzle2048": "2048 棋盘分析器",
+    "culture": "文化与趣味",
+    "zodiacMatch": "星座配对",
+    "bloodType": "血型性格分析",
+    "dailyTarot": "每日塔罗占卜"
+  },
   "signal": {
     "label": "精选阅读",
     "title": "多巴胺过载与大脑疲劳重置指南"

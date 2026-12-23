@@ -31,6 +31,33 @@
     "loveTitle": "Sevgi Dili Testi",
     "loveDesc": "Sevgimi gösterme biçimim"
   },
+  "fields": {
+    "title": "Konuya göre keşfedin",
+    "stress": "Stres ve duyular",
+    "stressCheck": "Stres Seviyesi Kontrolü",
+    "stressResponse": "Stres Tepkisi Testi",
+    "shadowWork": "Gölge Çalışması Testi",
+    "focus": "Odak ve dinlenme",
+    "whiteNoise": "Beyaz Gürültü Oynatıcı",
+    "pomodoroTimer": "Pomodoro Zamanlayıcı",
+    "routinePlanner": "Sabah Rutini Planlayıcısı",
+    "personality": "Kişilik",
+    "animalPersonality": "Hayvan Kişilik Testi",
+    "colorPersonality": "Renk Kişilik Testi",
+    "kpopPosition": "K-POP Pozisyon Testi",
+    "relationship": "İlişkiler ve duygular",
+    "attachmentStyle": "Bağlanma Stili",
+    "eqTest": "EQ Duygusal Zeka Testi",
+    "mbtiLove": "MBTI Aşk Testi",
+    "brain": "Zekâ ve bulmaca",
+    "iqTest": "Hızlı IQ Testi",
+    "colorBlindness": "Renk Hassasiyeti Testi",
+    "puzzle2048": "2048 Tahta Analizörü",
+    "culture": "Kültür ve eğlence",
+    "zodiacMatch": "Burç Uyumu",
+    "bloodType": "Kan Grubu Kişilik Analizi",
+    "dailyTarot": "Günlük Tarot Okuması"
+  },
   "signal": {
     "label": "Okuma",
     "title": "Dopamin Aşırı Yükü ve Beyin Yorgunluğu Rehberi"

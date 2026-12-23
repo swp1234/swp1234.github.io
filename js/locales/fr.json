@@ -31,6 +31,33 @@
     "loveTitle": "Test Langage de l’Amour",
     "loveDesc": "Ma façon d’exprimer mon affection"
   },
+  "fields": {
+    "title": "Explorer par thème",
+    "stress": "Stress et sens",
+    "stressCheck": "Vérificateur de Niveau de Stress",
+    "stressResponse": "Test de Réponse au Stress",
+    "shadowWork": "Quiz de Travail de l'Ombre",
+    "focus": "Concentration et repos",
+    "whiteNoise": "Lecteur Bruit Blanc",
+    "pomodoroTimer": "Minuteur Pomodoro",
+    "routinePlanner": "Planificateur de Routine Matinale",
+    "personality": "Personnalité",
+    "animalPersonality": "Test de Personnalité Animale",
+    "colorPersonality": "Test de Couleur de Personnalité",
+    "kpopPosition": "Test Position K-POP",
+    "relationship": "Relations et émotions",
+    "attachmentStyle": "Style d'Attachement",
+    "eqTest": "Test de QE",
+    "mbtiLove": "Test Amour MBTI",
+    "brain": "Cerveau et casse-têtes",
+    "iqTest": "Test de QI Rapide",
+    "colorBlindness": "Test de Sensibilité aux Couleurs",
+    "puzzle2048": "Analyseur de grille 2048",
+    "culture": "Culture et divertissement",
+    "zodiacMatch": "Compatibilité Astrologique",
+    "bloodType": "Analyse de Personnalité des Groupes Sanguins",
+    "dailyTarot": "Lecture de Tarot Quotidienne"
+  },
   "signal": {
     "label": "Lecture",
     "title": "Guide pour apaiser surcharge dopaminergique et fatigue mentale"

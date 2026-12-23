@@ -31,6 +31,33 @@
     "loveTitle": "愛の言語テスト",
     "loveDesc": "わたしが愛情を伝えるスタイル"
   },
+  "fields": {
+    "title": "テーマから選ぶ",
+    "stress": "ストレスと感覚",
+    "stressCheck": "ストレスレベルチェック",
+    "stressResponse": "ストレス反応テスト",
+    "shadowWork": "シャドウワーククイズ",
+    "focus": "集中と休息",
+    "whiteNoise": "ホワイトノイズプレーヤー",
+    "pomodoroTimer": "ポモドーロタイマー",
+    "routinePlanner": "モーニングルーチンプランナー",
+    "personality": "性格",
+    "animalPersonality": "内なる動物診断",
+    "colorPersonality": "性格カラー診断",
+    "kpopPosition": "K-POP ポジションテスト",
+    "relationship": "人間関係と感情",
+    "attachmentStyle": "愛着スタイル",
+    "eqTest": "EQ感情読解チャレンジ",
+    "mbtiLove": "MBTI 恋愛相性テスト",
+    "brain": "脳トレとパズル",
+    "iqTest": "クイック IQテスト",
+    "colorBlindness": "色覚テスト",
+    "puzzle2048": "2048 盤面分析コーチ",
+    "culture": "文化とお楽しみ",
+    "zodiacMatch": "星座相性診断",
+    "bloodType": "血液型性格分析",
+    "dailyTarot": "今日のタロット占い"
+  },
   "signal": {
     "label": "読みもの",
     "title": "ドーパミン過負荷と脳疲労リセットガイド"

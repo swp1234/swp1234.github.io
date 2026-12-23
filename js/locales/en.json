@@ -31,6 +31,33 @@
     "loveTitle": "Love Language Test",
     "loveDesc": "How I express and receive care"
   },
+  "fields": {
+    "title": "Explore by topic",
+    "stress": "Stress and senses",
+    "stressCheck": "Stress Level Check",
+    "stressResponse": "Stress Response Test",
+    "shadowWork": "Shadow Work Quiz",
+    "focus": "Focus and rest",
+    "whiteNoise": "White Noise Player",
+    "pomodoroTimer": "Pomodoro Timer",
+    "routinePlanner": "Morning Routine Planner",
+    "personality": "Personality",
+    "animalPersonality": "Animal Personality Test",
+    "colorPersonality": "Color Personality Test",
+    "kpopPosition": "K-POP Position Test",
+    "relationship": "Relationships and emotions",
+    "attachmentStyle": "Attachment Style",
+    "eqTest": "EQ Emotion Reading Challenge",
+    "mbtiLove": "MBTI Love Match",
+    "brain": "Brain and puzzles",
+    "iqTest": "Quick IQ Test",
+    "colorBlindness": "Color Sensitivity Test",
+    "puzzle2048": "2048 Board Analyzer",
+    "culture": "Culture and fun",
+    "zodiacMatch": "Zodiac Compatibility",
+    "bloodType": "Blood Type Personality Analysis",
+    "dailyTarot": "Daily Tarot Reading"
+  },
   "signal": {
     "label": "Reading",
     "title": "Dopamine Overload & Brain Fatigue Reset Guide"

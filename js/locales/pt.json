@@ -31,6 +31,33 @@
     "loveTitle": "Teste Linguagem do Amor",
     "loveDesc": "Como eu expresso e recebo carinho"
   },
+  "fields": {
+    "title": "Explorar por tema",
+    "stress": "Estresse e sentidos",
+    "stressCheck": "Verificador de Nível de Estresse",
+    "stressResponse": "Teste de Resposta ao Estresse",
+    "shadowWork": "Quiz de Trabalho de Sombra",
+    "focus": "Foco e descanso",
+    "whiteNoise": "Player de Ruído Branco",
+    "pomodoroTimer": "Cronômetro Pomodoro",
+    "routinePlanner": "Planejador de Rotina Matinal",
+    "personality": "Personalidade",
+    "animalPersonality": "Teste de Personalidade Animal",
+    "colorPersonality": "Teste de Cor da Personalidade",
+    "kpopPosition": "Teste de Posição K-POP",
+    "relationship": "Relações e emoções",
+    "attachmentStyle": "Estilo de Apego",
+    "eqTest": "Teste de Inteligência Emocional",
+    "mbtiLove": "Teste de Amor MBTI",
+    "brain": "Mente e quebra-cabeças",
+    "iqTest": "Teste de IQ Rápido",
+    "colorBlindness": "Teste de Sensibilidade de Cor",
+    "puzzle2048": "Analisador de tabuleiro 2048",
+    "culture": "Cultura e diversão",
+    "zodiacMatch": "Compatibilidade Zodiacal",
+    "bloodType": "Análise de Tipo de Sangue",
+    "dailyTarot": "Leitura Diária de Tarô"
+  },
   "signal": {
     "label": "Leitura",
     "title": "Guia de reset da fadiga cerebral e dopamina"

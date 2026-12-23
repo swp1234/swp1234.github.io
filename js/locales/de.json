@@ -31,6 +31,33 @@
     "loveTitle": "Sprache der Liebe Test",
     "loveDesc": "Wie ich Zuneigung zeige und erlebe"
   },
+  "fields": {
+    "title": "Nach Thema entdecken",
+    "stress": "Stress und Sinne",
+    "stressCheck": "Stressabbau-Check",
+    "stressResponse": "Stressreaktion-Test",
+    "shadowWork": "Schattenarbeit-Quiz",
+    "focus": "Fokus und Erholung",
+    "whiteNoise": "Weißes-Rauschen-Player",
+    "pomodoroTimer": "Pomodoro-Timer",
+    "routinePlanner": "Morgenroutine-Planer",
+    "personality": "Persönlichkeit",
+    "animalPersonality": "Tier-Persönlichkeitstest",
+    "colorPersonality": "Farb-Persönlichkeitstest",
+    "kpopPosition": "K-POP Positionstest",
+    "relationship": "Beziehungen und Gefühle",
+    "attachmentStyle": "Bindungsstil",
+    "eqTest": "EQ Emotionale Intelligenz Test",
+    "mbtiLove": "MBTI Liebes-Match",
+    "brain": "Gehirn und Rätsel",
+    "iqTest": "Schneller IQ-Test",
+    "colorBlindness": "Farbempfindlichkeitstest",
+    "puzzle2048": "2048-Brettanalyse",
+    "culture": "Kultur und Spaß",
+    "zodiacMatch": "Sternzeichen-Kompatibilität",
+    "bloodType": "Blutgruppen-Persönlichkeitsanalyse",
+    "dailyTarot": "Tägliche Tarot-Lesung"
+  },
   "signal": {
     "label": "Lesetipp",
     "title": "Ratgeber: Dopamin-Überlastung & Mentale Erschöpfung"

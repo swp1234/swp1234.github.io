@@ -610,6 +610,50 @@
             padding-bottom: 2px;
         }
 
+        /* ===== SIX FIELDS ===== */
+        .fields {
+            margin-top: 52px;
+        }
+
+        .field-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+            gap: 20px;
+        }
+
+        .field-card {
+            padding: 22px 26px 14px;
+            border-radius: var(--radius-card);
+            background: var(--card-bg);
+        }
+
+        .field-name {
+            margin: 0 0 6px;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .field-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .field-link {
+            display: flex;
+            align-items: center;
+            min-height: 44px;
+            color: #3D3950;
+            font-size: 15.5px;
+            text-decoration: none;
+        }
+
+        .field-link:hover {
+            color: var(--ink);
+            text-decoration: underline;
+        }
+
         /* ===== READING GUIDE BAND ===== */
         .reading-band {
             margin-top: 52px;
@@ -1032,6 +1076,62 @@
                 </div>
             </section>
 
+            <section class="fields" id="fields" aria-labelledby="fields-heading">
+                <div class="section-head">
+                    <h2 class="section-title" id="fields-heading" data-i18n="fields.title">Explore by topic</h2>
+                </div>
+                <div class="field-grid">
+                    <div class="field-card" style="--card-bg:#E8E2F7">
+                        <h3 class="field-name" data-i18n="fields.stress">Stress and senses</h3>
+                        <ul class="field-list">
+                            <li><a href="/stress-check/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_stress" data-app="stress-check"><span data-i18n="fields.stressCheck">Stress Level Check</span></a></li>
+                            <li><a href="/stress-response/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_stress" data-app="stress-response"><span data-i18n="fields.stressResponse">Stress Response Test</span></a></li>
+                            <li><a href="/shadow-work/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_stress" data-app="shadow-work"><span data-i18n="fields.shadowWork">Shadow Work Quiz</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="field-card" style="--card-bg:#D6EEE2">
+                        <h3 class="field-name" data-i18n="fields.focus">Focus and rest</h3>
+                        <ul class="field-list">
+                            <li><a href="/white-noise/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_focus" data-app="white-noise"><span data-i18n="fields.whiteNoise">White Noise Player</span></a></li>
+                            <li><a href="/pomodoro-timer/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_focus" data-app="pomodoro-timer"><span data-i18n="fields.pomodoroTimer">Pomodoro Timer</span></a></li>
+                            <li><a href="/routine-planner/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_focus" data-app="routine-planner"><span data-i18n="fields.routinePlanner">Morning Routine Planner</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="field-card" style="--card-bg:#FFF0B8">
+                        <h3 class="field-name" data-i18n="fields.personality">Personality</h3>
+                        <ul class="field-list">
+                            <li><a href="/animal-personality/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_personality" data-app="animal-personality"><span data-i18n="fields.animalPersonality">Animal Personality Test</span></a></li>
+                            <li><a href="/color-personality/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_personality" data-app="color-personality"><span data-i18n="fields.colorPersonality">Color Personality Test</span></a></li>
+                            <li><a href="/kpop-position/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_personality" data-app="kpop-position"><span data-i18n="fields.kpopPosition">K-POP Position Test</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="field-card" style="--card-bg:#FBDDE3">
+                        <h3 class="field-name" data-i18n="fields.relationship">Relationships and emotions</h3>
+                        <ul class="field-list">
+                            <li><a href="/attachment-style/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_relationship" data-app="attachment-style"><span data-i18n="fields.attachmentStyle">Attachment Style</span></a></li>
+                            <li><a href="/eq-test/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_relationship" data-app="eq-test"><span data-i18n="fields.eqTest">EQ Emotion Reading Challenge</span></a></li>
+                            <li><a href="/mbti-love/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_relationship" data-app="mbti-love"><span data-i18n="fields.mbtiLove">MBTI Love Match</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="field-card" style="--card-bg:#DCE9FF">
+                        <h3 class="field-name" data-i18n="fields.brain">Brain and puzzles</h3>
+                        <ul class="field-list">
+                            <li><a href="/iq-test/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_brain" data-app="iq-test"><span data-i18n="fields.iqTest">Quick IQ Test</span></a></li>
+                            <li><a href="/color-blindness/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_brain" data-app="color-blindness"><span data-i18n="fields.colorBlindness">Color Sensitivity Test</span></a></li>
+                            <li><a href="/puzzle-2048/coach.html" class="field-link" data-root-event="root_cta_click" data-root-surface="field_brain" data-app="puzzle-2048"><span data-i18n="fields.puzzle2048">2048 Board Analyzer</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="field-card" style="--card-bg:#F2E8D0">
+                        <h3 class="field-name" data-i18n="fields.culture">Culture and fun</h3>
+                        <ul class="field-list">
+                            <li><a href="/zodiac-match/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_culture" data-app="zodiac-match"><span data-i18n="fields.zodiacMatch">Zodiac Compatibility</span></a></li>
+                            <li><a href="/blood-type/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_culture" data-app="blood-type"><span data-i18n="fields.bloodType">Blood Type Personality Analysis</span></a></li>
+                            <li><a href="/daily-tarot/" class="field-link" data-root-event="root_cta_click" data-root-surface="field_culture" data-app="daily-tarot"><span data-i18n="fields.dailyTarot">Daily Tarot Reading</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
             <section class="reading-band" id="reading-band" aria-labelledby="reading-label">
                 <a href="/portal/blog/ko/dopamine-detox-guide-reset-brain.html" class="culture-signal-link" id="culture-signal-link" tabindex="0" data-root-event="root_trend_click" data-root-surface="culture_signal" data-app="dopamine-detox-guide">
                     <span class="reading-copy">
@@ -1054,7 +1154,7 @@
     </div>
 
     <!-- i18n Support -->
-    <script src="js/i18n.js?v=20261217-redesign-d"></script>
+    <script src="js/i18n.js?v=20261224-fields"></script>
 
     <!-- i18n initialization and focused navigation -->
     <script>
@@ -1108,7 +1208,7 @@
 
     function updateLocalizedLinks() {
         var lang = getActiveLinkLang();
-        document.querySelectorAll('#brand-link, .nav-link, #cta-link, #hero-primary-cta, #section-more-link, .start-card, #culture-signal-link, .footer-links a').forEach(function(link) {
+        document.querySelectorAll('#brand-link, .nav-link, #cta-link, #hero-primary-cta, #section-more-link, .start-card, .field-link, #culture-signal-link, .footer-links a').forEach(function(link) {
             localizeLinkElement(link, lang);
         });
         var langCodeEl = document.querySelector('#lang-toggle .lang-code');

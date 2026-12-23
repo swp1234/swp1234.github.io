@@ -31,6 +31,33 @@
     "loveTitle": "Tes Bahasa Cinta",
     "loveDesc": "Caraku mengekspresikan rasa sayang"
   },
+  "fields": {
+    "title": "Jelajahi menurut topik",
+    "stress": "Stres dan indra",
+    "stressCheck": "Pemeriksa Tingkat Stres",
+    "stressResponse": "Tes Respons Stres",
+    "shadowWork": "Kuis Shadow Work",
+    "focus": "Fokus dan istirahat",
+    "whiteNoise": "Pemutar White Noise",
+    "pomodoroTimer": "Timer Pomodoro",
+    "routinePlanner": "Perencana Rutinitas Pagi",
+    "personality": "Kepribadian",
+    "animalPersonality": "Tes Kepribadian Hewan",
+    "colorPersonality": "Tes Warna Kepribadian",
+    "kpopPosition": "Tes Posisi K-POP",
+    "relationship": "Hubungan dan emosi",
+    "attachmentStyle": "Gaya Kelekatan",
+    "eqTest": "Tes EQ Kecerdasan Emosional",
+    "mbtiLove": "Tes Cinta MBTI",
+    "brain": "Otak dan teka-teki",
+    "iqTest": "Tes IQ Cepat",
+    "colorBlindness": "Tes Sensitivitas Warna",
+    "puzzle2048": "Penganalisis papan 2048",
+    "culture": "Budaya dan hiburan",
+    "zodiacMatch": "Kecocokan Zodiak",
+    "bloodType": "Analisis Kepribadian Tipe Darah",
+    "dailyTarot": "Bacaan Tarot Harian"
+  },
   "signal": {
     "label": "Bacaan",
     "title": "Panduan Reset Kelelahan Otak & Dopamin"
