@@ -38,13 +38,13 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [2048 퍼즐](https://dopabrain.com/puzzle-2048/): 타일 합치기 숫자 게임
 - [2048 보드 분석 코치](https://dopabrain.com/puzzle-2048/coach.html): 현재 보드의 네 방향을 시뮬레이션하고 다음 수 비교
 - [색각 테스트](https://dopabrain.com/color-blindness/): 다른 색 찾기 게임
-- [Word Guess](https://dopabrain.com/word-guess/): 5글자 영어 단어 맞추기
-- [Minesweeper 지뢰찾기](https://dopabrain.com/minesweeper/): 클래식 퍼즐 게임
-- [반응속도 테스트](https://dopabrain.com/reaction-test/): 신경 반응 속도 측정
+- [영어 단어 맞히기](https://dopabrain.com/word-guess/): 여섯 번 안에 맞히는 5글자 영어 단어
+- [지뢰찾기](https://dopabrain.com/minesweeper/): 숨은 지뢰를 피해 칸을 여는 퍼즐
+- [반응속도 테스트](https://dopabrain.com/reaction-test/): 화면이 바뀌는 순간을 누르는 다섯 번의 반응속도 측정
 - [정신 연령 스타일 챌린지](https://dopabrain.com/mental-age/): 7개 미니게임과 투명한 평균 점수
 - [타이핑 속도 테스트](https://dopabrain.com/typing-speed/): WPM 측정 게임
-- [Snake Classic](https://dopabrain.com/snake-game/): 클래식 뱀 게임 현대적 리메이크
-- [개발자 퀴즈](https://dopabrain.com/dev-quiz/): 코딩/IT 전문 퀴즈
+- [스네이크 클래식](https://dopabrain.com/snake-game/): 벽 모드와 무한 모드로 즐기는 뱀 게임
+- [개발자 퀴즈](https://dopabrain.com/dev-quiz/): 코딩 문제 10개로 하는 짧은 연습
 - [별자리 궁합](https://dopabrain.com/zodiac-match/): 나와 상대의 별자리 궁합
 - [혈액형 성격 분석](https://dopabrain.com/blood-type/): 혈액형 속설과 연구 결과 비교
 - [전생 직업 테스트](https://dopabrain.com/past-life/): 나의 전생은 무엇이었을까?
@@ -64,7 +64,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [5-4-3-2-1 감각 그라운딩 페이서](https://dopabrain.com/portal/tools/grounding-exercise.html): 불안이 급상승할 때 오감 앵커링과 호흡 페이서로 지금 여기로 안전하게 돌아옵니다
 - [인지 부하·정신 대역폭 계산기](https://dopabrain.com/portal/tools/cognitive-load-calculator.html): 열려 있는 일·문맥 전환·결정 피로를 수치화해 오늘 당장 덜어낼 항목을 고릅니다
 - [가중치 의사결정 매트릭스](https://dopabrain.com/portal/tools/decision-matrix.html): 복잡한 선택지를 핵심 기준별 가중치로 비교해 결정 마비를 깔끔하게 끝냅니다
-- [번아웃 vs 스트레스 감별 진단](https://dopabrain.com/portal/tools/burnout-stress-differential.html): 일시적 스트레스와 만성 번아웃을 정밀 구분하고 맞춤 회복 로드맵을 받으세요
+- [번아웃과 스트레스 구분하기](https://dopabrain.com/portal/tools/burnout-stress-differential.html): 잠깐의 과부하인지 오래 쌓인 소진인지 살펴보고 회복 계획 세우기
 - [60초 데일리 마음 체크인](https://dopabrain.com/portal/tools/daily-mind-checkin.html): 에너지·긴장·브레인포그를 60초 만에 점검하고 맞춤 도구와 7일 스트릭을 확인하세요
 - [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html): 베개 위 꼬리무는 걱정을 내일 10시 선반에 주차하고 90초 인지 셔플로 수면 스위치를 켜세요
 - [오늘의 두뇌 게임 서킷](https://dopabrain.com/portal/tools/brain-game-workout.html): 집중 영역과 시간에 맞춘 일일 게임 플레이리스트
@@ -75,7 +75,6 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [2026 인기 무료 두뇌 테스트 TOP 5 | 뇌유형 알아보기 · 좌뇌 우뇌 검사](https://dopabrain.com/portal/blog/brain-test-2026.html)
 - [감정 관리 & 자기 이해 완벽 가이드 2026 | 감정 온도계로 나를 알아보기](https://dopabrain.com/portal/blog/emotion-management-guide.html)
 - [HSP(고감수성자) 완벽 가이드 2026 | 나도 HSP일까?](https://dopabrain.com/portal/blog/hsp-guide.html)
-- [2026년 두뇌 훈련 앱 추천 TOP 10 - 뇌 타입 테스트부터 색상 기억력까지](https://dopabrain.com/portal/blog/ko/2026-brain-training-top-10.html)
 - [오라 리딩 테스트: 나의 에너지 색상은? 8가지 오라 완벽 가이드](https://dopabrain.com/portal/blog/ko/aura-reading-energy-test.html)
 - [혈액형별 성격 총정리: A, B, O, AB형 완벽 가이드](https://dopabrain.com/portal/blog/ko/blood-type-personality-guide.html)
 - [칼 융의 그림자 자아란? 무의식을 이해하는 완벽 가이드](https://dopabrain.com/portal/blog/ko/carl-jung-shadow-self-explained.html)
@@ -94,7 +93,6 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [지뢰찾기 공략법: 초보자부터 고급자까지 완벽 가이드](https://dopabrain.com/portal/blog/ko/minesweeper-strategy-guide.html)
 - [수동 공격적 행동 12가지 신호: 뜻, 예시, 대처법](https://dopabrain.com/portal/blog/ko/passive-aggressive-behavior-guide.html)
 - [감각 과부하 & HSP: 압도를 이해하고 대처하는 방법 (2026)](https://dopabrain.com/portal/blog/ko/sensory-overload-hsp-coping.html)
-- [짧은 두뇌 휴식을 위한 무료 온라인 미니 게임 베스트 10](https://dopabrain.com/portal/blog/ko/top-10-free-mini-games-brain-breaks.html)
 - [4F 트라우마 반응 완벽 가이드: 투쟁, 도주, 동결, 순응](https://dopabrain.com/portal/blog/ko/trauma-response-4f-fight-flight-freeze-fawn.html)
 - [별자리 궁합 완벽 가이드: 12별자리 연애/우정/직장 궁합](https://dopabrain.com/portal/blog/ko/zodiac-match.html)
 - [2026 로또 당첨 확률 높이는 전략 | 과학적 번호 선택 가이드](https://dopabrain.com/portal/blog/lotto-strategy.html)
@@ -137,7 +135,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Color Sensitivity Test](https://dopabrain.com/color-blindness/?lang=en): Find the different color
 - [Word Guess](https://dopabrain.com/word-guess/?lang=en): Daily 5-letter word puzzle
 - [Minesweeper](https://dopabrain.com/minesweeper/?lang=en): Classic puzzle game
-- [Reaction Speed Test](https://dopabrain.com/reaction-test/?lang=en): Measure your nerve response time
+- [Reaction Speed Test](https://dopabrain.com/reaction-test/?lang=en): Tap when the screen changes, five times
 - [Mental Age-Style Challenge](https://dopabrain.com/mental-age/?lang=en): Seven mini-games with a transparent average score
 - [Typing Speed Test](https://dopabrain.com/typing-speed/?lang=en): WPM measurement game
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=en): Modern remake of classic snake game
@@ -170,7 +168,6 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 - [What Animal Are You? Free Personality Test 2026 - 12 Archetypes Revealed](https://dopabrain.com/portal/blog/en/animal-personality-test-guide.html)
 - [Avoidant Attachment: What It Means, What It Does Not, and One Practice](https://dopabrain.com/portal/blog/en/avoidant-attachment-healing-guide.html)
-- [10 Best Free Browser Games in 2026 (No Download Needed)](https://dopabrain.com/portal/blog/en/best-browser-games-2026.html)
 - [Blood Type Personality Test — Your A/B/AB/O Traits](https://dopabrain.com/portal/blog/en/blood-type-personality-guide.html)
 - [How to Set Boundaries: The Complete Guide to Protecting Your Energy (2026)](https://dopabrain.com/portal/blog/en/boundaries-setting-complete-guide.html)
 - [Carl Jung's Shadow: Meaning, Limits, and One Reflection Practice](https://dopabrain.com/portal/blog/en/carl-jung-shadow-self-explained.html)
@@ -245,7 +242,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [色觉测试](https://dopabrain.com/color-blindness/?lang=zh): 找不同颜色
 - [Word Guess](https://dopabrain.com/word-guess/?lang=zh): 每日5字母单词拼图
 - [扫雷游戏](https://dopabrain.com/minesweeper/?lang=zh): 经典益智游戏
-- [反应速度测试](https://dopabrain.com/reaction-test/?lang=zh): 测量你的神经反应速度
+- [反应速度测试](https://dopabrain.com/reaction-test/?lang=zh): 屏幕变化时立即点击，共五次
 - [心理年龄风格挑战](https://dopabrain.com/mental-age/?lang=zh): 7个小游戏和透明的平均分
 - [打字速度测试](https://dopabrain.com/typing-speed/?lang=zh): WPM测量游戏
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=zh): 经典贪吃蛇游戏现代重制版
@@ -276,12 +273,10 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [前世故事工作室](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=zh): 创作并收藏五幕虚构时代故事
 - [健康边界话术生成器](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=zh): 针对职场、家庭、亲密关系生成温和坚定的无愧疚拒绝模板
 
-- [2026年最佳免费脑力训练游戏推荐 | 记忆卡牌、颜色记忆、贪吃蛇](https://dopabrain.com/portal/blog/zh/2026-zuijia-naoli-youxi.html)
 - [2048游戏攻略：高分技巧与策略完全指南](https://dopabrain.com/portal/blog/zh/2048-strategy-guide.html)
 - [依恋风格测验指南：焦虑型、回避型、安全型还是混乱型？](https://dopabrain.com/portal/blog/zh/attachment-style-quiz-guide.html)
 - [回避型依恋恋爱指南：为什么害怕亲密以及如何疗愈](https://dopabrain.com/portal/blog/zh/avoidant-attachment-dating-guide.html)
 - [血型性格分析：A型、B型、O型、AB型完全指南](https://dopabrain.com/portal/blog/zh/blood-type-personality-analysis.html)
-- [免费浏览器小游戏：按 3、10、20 分钟选择](https://dopabrain.com/portal/blog/zh/browser-games.html)
 - [15种常见认知扭曲：识别与思维记录](https://dopabrain.com/portal/blog/zh/cognitive-distortions-list.html)
 - [复杂性PTSD（C-PTSD）：症状、成因与康复指南 2026](https://dopabrain.com/portal/blog/zh/complex-ptsd-symptoms-recovery.html)
 - [决策疲劳：为什么大脑会累，以及如何解决？ (2026)](https://dopabrain.com/portal/blog/zh/decision-fatigue-signs-solutions.html)
@@ -359,7 +354,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [रंग संवेदनशीलता परीक्षण](https://dopabrain.com/color-blindness/?lang=hi): अलग रंग खोजें
 - [Word Guess](https://dopabrain.com/word-guess/?lang=hi): दैनिक 5-अक्षर शब्द पहेली
 - [माइनस्वीपर](https://dopabrain.com/minesweeper/?lang=hi): क्लासिक पहेली गेम
-- [प्रतिक्रिया गति परीक्षण](https://dopabrain.com/reaction-test/?lang=hi): अपनी तंत्रिका प्रतिक्रिया गति मापें
+- [प्रतिक्रिया गति परीक्षण](https://dopabrain.com/reaction-test/?lang=hi): स्क्रीन बदलते ही टैप करें, पाँच बार
 - [मानसिक-उम्र शैली चुनौती](https://dopabrain.com/mental-age/?lang=hi): सात मिनी-गेम और पारदर्शी औसत स्कोर।
 - [टाइपिंग स्पीड टेस्ट](https://dopabrain.com/typing-speed/?lang=hi): WPM माप गेम
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=hi): क्लासिक सांप खेल का आधुनिक रीमेक
@@ -428,7 +423,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Тест цветового зрения](https://dopabrain.com/color-blindness/?lang=ru): Найди другой цвет
 - [Word Guess](https://dopabrain.com/word-guess/?lang=ru): Ежедневный 5-буквенный словесный пазл
 - [Сапёर](https://dopabrain.com/minesweeper/?lang=ru): Классическая головоломка
-- [Тест скорости реакции](https://dopabrain.com/reaction-test/?lang=ru): Измерьте скорость нервной реакции
+- [Тест скорости реакции](https://dopabrain.com/reaction-test/?lang=ru): Нажимайте, когда экран меняется, пять раз
 - [Задание в стиле ментального возраста](https://dopabrain.com/mental-age/?lang=ru): Семь мини-игр и прозрачный средний балл
 - [Тест скорости печати](https://dopabrain.com/typing-speed/?lang=ru): Игра измерения WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=ru): Современный ремейк классической игры
@@ -500,7 +495,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [色覚テスト](https://dopabrain.com/color-blindness/?lang=ja): 違う色を見つけよう
 - [Word Guess](https://dopabrain.com/word-guess/?lang=ja): 毎日の5文字単語パズル
 - [マインスウィーパー](https://dopabrain.com/minesweeper/?lang=ja): クラシックパズルゲーム
-- [反応速度テスト](https://dopabrain.com/reaction-test/?lang=ja): 神経反応速度を測定
+- [反応速度テスト](https://dopabrain.com/reaction-test/?lang=ja): 画面が変わった瞬間に押す5回の反応速度測定
 - [精神年齢スタイル・チャレンジ](https://dopabrain.com/mental-age/?lang=ja): 7つのミニゲームと透明な平均スコア
 - [タイピング速度テスト](https://dopabrain.com/typing-speed/?lang=ja): WPM測定ゲーム
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=ja): クラシックヘビゲームの現代的リメイク
@@ -586,7 +581,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Test de Sensibilidad al Color](https://dopabrain.com/color-blindness/?lang=es): Encuentra el color diferente
 - [Word Guess](https://dopabrain.com/word-guess/?lang=es): Puzle diario de palabras de 5 letras
 - [Buscaminas](https://dopabrain.com/minesweeper/?lang=es): Juego de puzzle clásico
-- [Test de Velocidad de Reacción](https://dopabrain.com/reaction-test/?lang=es): Mide tu velocidad de reacción
+- [Test de Velocidad de Reacción](https://dopabrain.com/reaction-test/?lang=es): Toca cuando cambie la pantalla, cinco veces
 - [Reto de estilo edad mental](https://dopabrain.com/mental-age/?lang=es): Siete minijuegos con un promedio transparente
 - [Prueba de Velocidad de Escritura](https://dopabrain.com/typing-speed/?lang=es): Juego de medición WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=es): Juego de serpiente clásico remasterizado
@@ -633,7 +628,6 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Cómo Mejorar la Autoestima: 10 Estrategias Respaldadas por la Ciencia](https://dopabrain.com/portal/blog/es/self-esteem-building-guide.html)
 - [50 Preguntas de Diario de Trabajo de Sombra para un Profundo Autodescubrimiento](https://dopabrain.com/portal/blog/es/shadow-work-journal-prompts.html)
 - [Test de Animal Espiritual: Descubre tu Animal Guardián | Guía Completa](https://dopabrain.com/portal/blog/es/test-animal-espiritual-guia.html)
-- [Test de Estrés Online Gratuito - Descubre tu Nivel de Estrés](https://dopabrain.com/portal/blog/es/test-estres-online.html)
 - [Test de Posición K-pop: ¿Cuál sería tu rol en un grupo de K-pop? | Guía Completa](https://dopabrain.com/portal/blog/es/test-posicion-kpop-guia.html)
 - [Test de Tipo de Cerebro - ¿Eres Lógico o Creativo?](https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html)
 - [Test de velocidad de escritura: mide WPM y precisión](https://dopabrain.com/portal/blog/es/test-velocidad-escritura-guia.html)
@@ -675,7 +669,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Teste de Sensibilidade de Cor](https://dopabrain.com/color-blindness/?lang=pt): Encontre a cor diferente
 - [Word Guess](https://dopabrain.com/word-guess/?lang=pt): Quebra-cabeça diário de 5 letras
 - [Minesweeper](https://dopabrain.com/minesweeper/?lang=pt): Jogo de puzzle clássico
-- [Teste de Velocidade de Reação](https://dopabrain.com/reaction-test/?lang=pt): Meça sua velocidade de reação
+- [Teste de Velocidade de Reação](https://dopabrain.com/reaction-test/?lang=pt): Toque quando a tela mudar, cinco vezes
 - [Desafio estilo idade mental](https://dopabrain.com/mental-age/?lang=pt): Sete minijogos com uma média transparente
 - [Teste de Velocidade de Digitação](https://dopabrain.com/typing-speed/?lang=pt): Jogo de medição WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=pt): Reedição moderna do clássico jogo de cobra
@@ -709,7 +703,6 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Guia de Detox de Dopamina: Como Resetar o Sistema de Recompensa do Seu Cérebro (2026)](https://dopabrain.com/portal/blog/pt/dopamine-detox-guide-reset-brain.html)
 - [7 Técnicas de Regulação Emocional Comprovadas pela Ciência](https://dopabrain.com/portal/blog/pt/emotional-regulation-techniques.html)
 - [Teste de Leitura de Aura 2026: Descubra Sua Cor Espiritual](https://dopabrain.com/portal/blog/pt/guia-leitura-aura.html)
-- [Melhores Jogos de Navegador Grátis 2026](https://dopabrain.com/portal/blog/pt/jogos-navegador-2026.html)
 - [Guia do Teste de Idade Mental: O que a Pontuação Significa (2026)](https://dopabrain.com/portal/blog/pt/mental-age-test-brain-quiz-guide.html)
 - [Regulação do Sistema Nervoso: 10 Técnicas para Acalmar a Resposta ao Estresse](https://dopabrain.com/portal/blog/pt/nervous-system-regulation-techniques.html)
 - [Disforia de Sensibilidade à Rejeição (DSR): Sinais, Conexão com TDAH e Estratégias de Enfrentamento](https://dopabrain.com/portal/blog/pt/rejection-sensitivity-dysphoria.html)
@@ -753,7 +746,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Tes Sensitivitas Warna](https://dopabrain.com/color-blindness/?lang=id): Temukan warna berbeda
 - [Word Guess](https://dopabrain.com/word-guess/?lang=id): Puzzle kata 5 huruf harian
 - [Minesweeper](https://dopabrain.com/minesweeper/?lang=id): Game puzzle klasik
-- [Tes Kecepatan Reaksi](https://dopabrain.com/reaction-test/?lang=id): Ukur kecepatan reaksi saraf Anda
+- [Tes Kecepatan Reaksi](https://dopabrain.com/reaction-test/?lang=id): Ketuk saat layar berubah, lima kali
 - [Tantangan bergaya usia mental](https://dopabrain.com/mental-age/?lang=id): Tujuh gim mini dengan skor rata-rata transparan
 - [Tes Kecepatan Mengetik](https://dopabrain.com/typing-speed/?lang=id): Game pengukuran WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=id): Remake modern dari permainan ular klasik
@@ -829,7 +822,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Renk Hassasiyeti Testi](https://dopabrain.com/color-blindness/?lang=tr): Farklı rengi bul
 - [Word Guess](https://dopabrain.com/word-guess/?lang=tr): Günlük 5 harfli kelime bulmacası
 - [Mayın Tarlası](https://dopabrain.com/minesweeper/?lang=tr): Klasik bulmaca oyunu
-- [Tepki Hızı Testi](https://dopabrain.com/reaction-test/?lang=tr): Sinir tepki hızınızı ölçün
+- [Tepki Hızı Testi](https://dopabrain.com/reaction-test/?lang=tr): Ekran değişince dokun, beş kez
 - [Zihinsel yaş tarzı mücadele](https://dopabrain.com/mental-age/?lang=tr): Şeffaf ortalamalı yedi mini oyun
 - [Yazma Hızı Testi](https://dopabrain.com/typing-speed/?lang=tr): WPM ölçüm oyunu
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=tr): Klasik yılan oyununun modern yeniden yapısı
@@ -898,7 +891,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Farbempfindlichkeitstest](https://dopabrain.com/color-blindness/?lang=de): Finde die andere Farbe
 - [Word Guess](https://dopabrain.com/word-guess/?lang=de): Tägliches 5-Buchstaben-Wortpuzzle
 - [Minensuchspiel](https://dopabrain.com/minesweeper/?lang=de): Klassisches Puzzlespiel
-- [Reaktionsgeschwindigkeitstest](https://dopabrain.com/reaction-test/?lang=de): Messen Sie Ihre Reaktionszeit
+- [Reaktionsgeschwindigkeitstest](https://dopabrain.com/reaction-test/?lang=de): Tippe, wenn sich der Bildschirm ändert, fünfmal
 - [Mental-Age-Rätsel](https://dopabrain.com/mental-age/?lang=de): Sieben Mini-Spiele mit transparentem Durchschnittswert
 - [Schreibgeschwindigkeitstest](https://dopabrain.com/typing-speed/?lang=de): WPM-Messspiel
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=de): Modernes Remake des klassischen Schlangenspiels
@@ -945,7 +938,6 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Rejection Sensitivity Dysphoria (RSD): Anzeichen, ADHS-Verbindung & Bewältigungsstrategien](https://dopabrain.com/portal/blog/de/rejection-sensitivity-dysphoria.html)
 - [Was ist Ihr Krafttier? Wissenschaftlich fundierter Persönlichkeitstest](https://dopabrain.com/portal/blog/de/spirit-animal-personality-quiz.html)
 - [Was deine Lieblingsfarbe über deine Persönlichkeit aussagt: Der vollständige Psychologie-Leitfaden](https://dopabrain.com/portal/blog/de/what-your-favorite-color-says-about-you.html)
-- [Zukunftsprognose-Test: Wie wirst du in 10 Jahren sein?](https://dopabrain.com/portal/blog/de/zukunftsprognose-ai-test.html)
 
 ## Français
 
@@ -983,7 +975,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Test de Sensibilité aux Couleurs](https://dopabrain.com/color-blindness/?lang=fr): Trouvez la couleur différente
 - [Word Guess](https://dopabrain.com/word-guess/?lang=fr): Puzzle quotidien de mots de 5 lettres
 - [Démineur](https://dopabrain.com/minesweeper/?lang=fr): Jeu de puzzle classique
-- [Test de Vitesse de Réaction](https://dopabrain.com/reaction-test/?lang=fr): Mesurez votre temps de réaction
+- [Test de Vitesse de Réaction](https://dopabrain.com/reaction-test/?lang=fr): Touchez quand l’écran change, cinq fois
 - [Défi de style âge mental](https://dopabrain.com/mental-age/?lang=fr): Sept mini-jeux avec une moyenne transparente
 - [Test de Vitesse de Saisie](https://dopabrain.com/typing-speed/?lang=fr): Jeu de mesure WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=fr): Remake moderne du jeu de serpent classique
@@ -1024,7 +1016,6 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Quiz développeur : 10 questions de programmation](https://dopabrain.com/portal/blog/fr/guide-quiz-developpeur.html)
 - [5 Types de Blessures de l'Enfant Intérieur & Comment Elles Façonnent Votre Vie d'Adulte](https://dopabrain.com/portal/blog/fr/inner-child-wounds-types.html)
 - [Les 10 meilleurs jeux d'entraînement cérébral gratuits en 2026](https://dopabrain.com/portal/blog/fr/jeux-entrainement-cerveau-2026.html)
-- [Jeux Navigateur Gratuit 2026 - Jouez en Ligne Sans Installer](https://dopabrain.com/portal/blog/fr/jeux-navigateur-2026.html)
 - [Stratégie Démineur : 2 règles pour trouver une case sûre](https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html)
 - [Red Flag Test : Repérer les signaux d'alarme dans les relations (Quiz gratuit 2026)](https://dopabrain.com/portal/blog/fr/red-flag-test-relationship-warning-signs.html)
 - [Rejection Sensitivity Dysphoria (RSD) : Signes, lien avec le TDAH & stratégies d'adaptation](https://dopabrain.com/portal/blog/fr/rejection-sensitivity-dysphoria.html)
