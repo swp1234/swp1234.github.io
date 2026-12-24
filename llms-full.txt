@@ -78,6 +78,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [HSP(고감수성자) 완벽 가이드 2026 | 나도 HSP일까?](https://dopabrain.com/portal/blog/hsp-guide.html)
 - [두뇌 훈련 게임 추천 10가지 | 설치 없이 무료로](https://dopabrain.com/portal/blog/ko/2026-brain-training-top-10.html)
 - [팰월드 서버 접속 안 될 때: 접속 실패·목록에 안 보임 해결 순서](https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html)
+- [팰월드 세이브 백업·복구와 전용 서버로 옮기는 방법 (1.1 기준)](https://dopabrain.com/portal/blog/ko/palworld-save-backup-transfer-guide.html)
 - [오라 리딩 테스트: 나의 에너지 색상은? 8가지 오라 완벽 가이드](https://dopabrain.com/portal/blog/ko/aura-reading-energy-test.html)
 - [혈액형별 성격 총정리: A, B, O, AB형 완벽 가이드](https://dopabrain.com/portal/blog/ko/blood-type-personality-guide.html)
 - [칼 융의 그림자 자아란? 무의식을 이해하는 완벽 가이드](https://dopabrain.com/portal/blog/ko/carl-jung-shadow-self-explained.html)
