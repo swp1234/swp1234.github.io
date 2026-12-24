@@ -100,7 +100,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [수동 공격적 행동 12가지 신호: 뜻, 예시, 대처법](https://dopabrain.com/portal/blog/ko/passive-aggressive-behavior-guide.html)
 - [감각 과부하 & HSP: 압도를 이해하고 대처하는 방법 (2026)](https://dopabrain.com/portal/blog/ko/sensory-overload-hsp-coping.html)
 - [4F 트라우마 반응 완벽 가이드: 투쟁, 도주, 동결, 순응](https://dopabrain.com/portal/blog/ko/trauma-response-4f-fight-flight-freeze-fawn.html)
-- [별자리 궁합 완벽 가이드: 12별자리 연애/우정/직장 궁합](https://dopabrain.com/portal/blog/ko/zodiac-match.html)
+- [별자리 궁합표: 생일로 바로 보는 12별자리 궁합](https://dopabrain.com/portal/blog/ko/zodiac-match.html)
 - [2026 로또 당첨 확률 높이는 전략 | 과학적 번호 선택 가이드](https://dopabrain.com/portal/blog/lotto-strategy.html)
 - [MBTI 궁합표 16유형: 연애 궁합 바로 보기](https://dopabrain.com/portal/blog/mbti-compatibility.html)
 - [무료 심리테스트 추천: 지금 목적에 맞는 5가지 선택](https://dopabrain.com/portal/blog/psychology-test-best.html)
@@ -324,7 +324,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [压力测试｜免费在线心理压力自测（15题，约3分钟）](https://dopabrain.com/portal/blog/zh/stress-test.html)
 - [创伤反应类型测试：战斗、逃跑、冻结、讨好](https://dopabrain.com/portal/blog/zh/trauma-response-test-guide.html)
 - [你最喜欢的颜色可能反映什么？颜色心理学指南](https://dopabrain.com/portal/blog/zh/what-your-favorite-color-says-about-you.html)
-- [十二星座配对准吗？传统元素、研究证据与关系对话](https://dopabrain.com/portal/blog/zh/zodiac-compatibility-guide.html)
+- [星座配对表：输入两人生日，查询十二星座配对](https://dopabrain.com/portal/blog/zh/zodiac-compatibility-guide.html)
 
 ## हिन्दी
 
