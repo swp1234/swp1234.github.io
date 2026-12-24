@@ -464,7 +464,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Конструктор фраз личных границ](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=ru): Создавайте спокойные и вежливые отказы без чувства вины для работы, семьи и отношений
 
 - [Полное дофаминовое меню: 4-этапная нейроперезагрузка от синдрома попкорн-мозга и СДВГ-выгорания](https://dopabrain.com/portal/blog/ru/dopamine-menu-adhd-brain-reset-guide.html)
-- [Генератор лотерейных номеров: как выбирать числа](https://dopabrain.com/portal/blog/ru/lottery-number-guide.html)
+- [Генератор случайных чисел для лотереи 6 из 45: шансы и мифы](https://dopabrain.com/portal/blog/ru/lottery-number-guide.html)
 - [Какой вы тип Overthinking? Бесплатный тест на чрезмерное мышление](https://dopabrain.com/portal/blog/ru/overthinker-test-guide.html)
 - [Тест теневой работы: Откройте свой теневой архетип](https://dopabrain.com/portal/blog/ru/shadow-work-quiz-guide.html)
 
