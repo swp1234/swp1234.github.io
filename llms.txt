@@ -14,35 +14,35 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [5-Minute Sensory Reset Card](https://dopabrain.com/hsp-test/reset.html?lang=en): A timed pocket plan for lowering intense input
 - [Sensory Load Map](https://dopabrain.com/hsp-test/map.html?lang=en): Compare recurring input and build an environment request card
 - [Stress Response Test](https://dopabrain.com/stress-response/?lang=en): Fight, Flight, Freeze, or Fawn?
-- [Shadow Work Quiz](https://dopabrain.com/shadow-work/?lang=en): Meet Your Hidden Self
+- [Shadow Self Test](https://dopabrain.com/shadow-work/?lang=en): 8 everyday situations
 
 ## Focus and rest
 
 - [Digital Detox Timer](https://dopabrain.com/detox-timer/?lang=en): Screen time manager
 - [White Noise Player](https://dopabrain.com/white-noise/?lang=en): Focus & sleep sounds
-- [Pomodoro Timer](https://dopabrain.com/pomodoro-timer/?lang=en): Productivity boost timer
+- [Pomodoro Timer](https://dopabrain.com/pomodoro-timer/?lang=en): Pick one task and focus until the turtle arrives
 - [Morning Routine Planner](https://dopabrain.com/routine-planner/?lang=en): Morning routine & productivity app
 - [Habit Tracker](https://dopabrain.com/habit-tracker/?lang=en): Build better habits daily
 
 ## Personality
 
-- [Color Personality Test](https://dopabrain.com/color-personality/?lang=en): Discover your personality color
+- [Color Test](https://dopabrain.com/color-personality/?lang=en): Pick 7 times and see your palette
 - [Brain Type Test](https://dopabrain.com/brain-type/?lang=en): What is your brain type?
 - [Animal Personality Test](https://dopabrain.com/animal-personality/?lang=en): Find your inner animal
 - [10 Years From Now](https://dopabrain.com/future-self/?lang=en): Discover your future archetype
-- [K-POP Position Test](https://dopabrain.com/kpop-position/?lang=en): What's your idol position?
-- [Emotional Age Test](https://dopabrain.com/emotional-age/?lang=en): How old are your emotions?
+- [K-POP Position Test](https://dopabrain.com/kpop-position/?lang=en): Twelve situations, one idol position
+- [Emotional Age Test](https://dopabrain.com/emotional-age/?lang=en): Ten everyday situations, one tap each
 
 ## Relationships and emotions
 
-- [Attachment Style](https://dopabrain.com/attachment-style/?lang=en): Attachment style test
+- [Attachment Style Test](https://dopabrain.com/attachment-style/?lang=en): Reply to a partner’s texts and see your style
 - [Love Language Test](https://dopabrain.com/love-language/?lang=en): What's your love style?
-- [MBTI Love Match](https://dopabrain.com/mbti-love/?lang=en): What's your love style?
+- [MBTI Love Style Test](https://dopabrain.com/mbti-love/?lang=en): 12 everyday choices
 - [MBTI Couple Conversation Deck](https://dopabrain.com/mbti-love/deck.html?lang=en): 12 conversation cards to draw together
-- [EQ Emotion Reading Challenge](https://dopabrain.com/eq-test/?lang=en): Test your emotional intelligence
-- [Toxic Trait](https://dopabrain.com/toxic-trait/?lang=en): Find your toxic trait
-- [Emotion Iceberg Test](https://dopabrain.com/emotion-iceberg/?lang=en): Discover your hidden emotions
-- [MBTI City Test](https://dopabrain.com/mbti-city/?lang=en): Which city matches your MBTI?
+- [EQ Test](https://dopabrain.com/eq-test/?lang=en): 10 emotion reading scenes
+- [Toxic Trait Test](https://dopabrain.com/toxic-trait/?lang=en): What your texts say about you
+- [Emotion Iceberg Test](https://dopabrain.com/emotion-iceberg/?lang=en): What you show and what you feel
+- [MBTI City Test](https://dopabrain.com/mbti-city/?lang=en): Which city matches you?
 
 ## Brain and puzzles
 
@@ -50,25 +50,25 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [2048 Puzzle](https://dopabrain.com/puzzle-2048/?lang=en): Number tile merging game
 - [2048 Board Analyzer](https://dopabrain.com/puzzle-2048/coach.html?lang=en): Compare every legal next move
 - [Color Sensitivity Test](https://dopabrain.com/color-blindness/?lang=en): Find the different color
-- [Word Guess](https://dopabrain.com/word-guess/?lang=en): Daily 5-letter word puzzle
+- [Word Guess](https://dopabrain.com/word-guess/?lang=en): 4 to 6 letters, six tries, with meaning hints
 - [Minesweeper](https://dopabrain.com/minesweeper/?lang=en): Classic puzzle game
-- [Reaction Speed Test](https://dopabrain.com/reaction-test/?lang=en): Tap when the screen changes, five times
-- [Mental Age-Style Challenge](https://dopabrain.com/mental-age/?lang=en): Seven mini-games with a transparent average score
-- [Typing Speed Test](https://dopabrain.com/typing-speed/?lang=en): WPM measurement game
-- [Snake Classic](https://dopabrain.com/snake-game/?lang=en): Modern remake of classic snake game
+- [Reaction Time Test](https://dopabrain.com/reaction-test/?lang=en): Tap when the screen changes, five times
+- [Mental Age Style Test](https://dopabrain.com/mental-age/?lang=en): 7 brain mini-games with a score for each
+- [Typing Speed Test](https://dopabrain.com/typing-speed/?lang=en): Type a passage and see your speed and accuracy
+- [Snake Game](https://dopabrain.com/snake-game/?lang=en): Eat, grow and play with or without walls
 - [Developer Quiz](https://dopabrain.com/dev-quiz/?lang=en): Coding & IT quiz
 - [Lagling](https://dopabrain.com/lagling/?lang=en): Sweep a thought, then stomp the worries
 
 ## Culture and fun
 
-- [Zodiac Compatibility](https://dopabrain.com/zodiac-match/?lang=en): Check your zodiac match
-- [Blood Type Personality Analysis](https://dopabrain.com/blood-type/?lang=en): Blood type folklore next to what studies found
-- [Past Life Job Test](https://dopabrain.com/past-life/?lang=en): What was your past life?
+- [Zodiac Compatibility Test](https://dopabrain.com/zodiac-match/?lang=en): Pick two signs and compare them
+- [Blood Type Personality](https://dopabrain.com/blood-type/?lang=en): Blood type folklore next to what studies found
+- [Past Life Test](https://dopabrain.com/past-life/?lang=en): A just-for-fun story from 6 choices
 - [Biorhythm Calculator](https://dopabrain.com/biorhythm/?lang=en): Biorhythm graph from your birthdate
-- [Soul Age Test](https://dopabrain.com/soul-age/?lang=en): How old is your soul?
-- [Random Number Picker 6/45](https://dopabrain.com/lottery/?lang=en): Six random numbers from 1 to 45, no prediction
+- [Soul Age Test](https://dopabrain.com/soul-age/?lang=en): Twelve questions, with the answers that decided it
+- [Lottery Number Generator 6/45](https://dopabrain.com/lottery/?lang=en): Six random numbers from 1 to 45, no prediction
 - [Daily Tarot Reading](https://dopabrain.com/daily-tarot/?lang=en): A three-card draw from the 22 Major Arcana
-- [Aura Reading](https://dopabrain.com/aura-reading/?lang=en): Pick ten scenes and get a colour palette
+- [Aura Color Test](https://dopabrain.com/aura-reading/?lang=en): Pick ten scenes and get a colour palette
 
 ## Tools
 
@@ -84,7 +84,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Palworld Field Guide](https://dopabrain.com/portal/tools/palworld-field-guide.html?lang=en): 24 tactics & session planner
 - [Dopamine Detox Protocol Planner](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html?lang=en): Design a realistic low-stimulation reset window to recover focus from endless scrolling
 - [Emotion Regulation Action Planner](https://dopabrain.com/portal/tools/emotion-regulation-planner.html?lang=en): Build a private now–next–later action card
-- [5-4-3-2-1 Sensory Grounding Pacer](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=en): Guided sensory anchoring and physiological sigh breathing to calm acute spikes fast
+- [5-4-3-2-1 Sensory Grounding Pacer](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=en): Name what you see, touch, hear, smell and taste, one step at a time
 - [Cognitive Load & Bandwidth Calculator](https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=en): Quantify open mental loops, context switches & decision fatigue to trim overload today
 - [Weighted Decision Matrix Builder](https://dopabrain.com/portal/tools/decision-matrix.html?lang=en): Compare complex choices by weighted priorities to end analysis paralysis cleanly
 - [Burnout vs. Stress Differential Audit](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=en): Distinguish acute overload from chronic burnout exhaustion and unlock a recovery roadmap
