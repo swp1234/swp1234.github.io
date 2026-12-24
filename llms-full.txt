@@ -105,6 +105,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [2026 로또 당첨 확률 높이는 전략 | 과학적 번호 선택 가이드](https://dopabrain.com/portal/blog/lotto-strategy.html)
 - [MBTI 궁합표 16유형: 연애 궁합 바로 보기](https://dopabrain.com/portal/blog/mbti-compatibility.html)
 - [무료 심리테스트 모음 23가지: 성격, 연애, 스트레스](https://dopabrain.com/portal/blog/psychology-test-best.html)
+- [기억력 테스트 무료: 숫자, 그림, 단어 단기 기억력 게임](https://dopabrain.com/portal/blog/ko/memory-test.html)
+- [집중력 테스트 무료: 1부터 25까지 숫자 찾기 (슐테 표)](https://dopabrain.com/portal/blog/ko/focus-test-number-grid.html)
+- [수면 시간 계산기: 일어날 시각으로 잘 시각 찾기](https://dopabrain.com/portal/blog/ko/sleep-calculator.html)
 
 ## English
 
@@ -184,7 +187,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [10 Most Common Dreams and What They Actually Mean (Psychology Explained)](https://dopabrain.com/portal/blog/en/common-dreams-meaning-guide.html)
 - [The Comparison Trap: Why Social Media Makes It Worse and 8 Escapes](https://dopabrain.com/portal/blog/en/comparison-trap-social-media-guide.html)
 - [How to Stop Doomscrolling: a 60-Second Exit You Can Do Now](https://dopabrain.com/portal/blog/en/doom-scrolling-mental-health-effects.html)
-- [Dopamine Detox: A Practical 7-Day Plan](https://dopabrain.com/portal/blog/en/dopamine-detox-practical-guide.html)
+- [Dopamine Detox Plan: Build Your Own 7 Days](https://dopabrain.com/portal/blog/en/dopamine-detox-practical-guide.html)
 - [What's Your Dopamine Type? Free Brain Reward System Test](https://dopabrain.com/portal/blog/en/dopamine-type-guide.html)
 - [The Emotion Iceberg: What Your Hidden Feelings Reveal About You](https://dopabrain.com/portal/blog/en/emotion-iceberg-hidden-feelings-test.html)
 - [Emotional Flooding & Overwhelm: 10 Signs, 7 Regulation Skills](https://dopabrain.com/portal/blog/en/emotional-flooding-overwhelm-guide.html)
@@ -328,6 +331,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [创伤反应测试（4F）：战斗、逃跑、冻结、讨好，8题看结果](https://dopabrain.com/portal/blog/zh/trauma-response-test-guide.html)
 - [喜欢的颜色代表什么性格？10种颜色测试（红、蓝、黑、紫）](https://dopabrain.com/portal/blog/zh/what-your-favorite-color-says-about-you.html)
 - [星座配对表：输入两人生日，查询十二星座配对](https://dopabrain.com/portal/blog/zh/zodiac-compatibility-guide.html)
+- [记忆力测试（免费在线）：数字、图片、词语小游戏](https://dopabrain.com/portal/blog/zh/memory-test.html)
+- [舒尔特方格在线测试（免费）：3×3到6×6专注力训练](https://dopabrain.com/portal/blog/zh/schulte-grid-test.html)
+- [睡眠时间计算器（在线）：算几点睡、睡了几个小时](https://dopabrain.com/portal/blog/zh/sleep-calculator.html)
 
 ## हिन्दी
 
@@ -561,6 +567,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [ストレス反応の種類をチェック：体・心・行動の6つのサイン](https://dopabrain.com/portal/blog/ja/stress-response-guide.html)
 - [トラウマ反応テスト（4F）：闘争・逃走・凍結・迎合の8問診断](https://dopabrain.com/portal/blog/ja/trauma-response-test-guide.html)
 - [星座の相性表：誕生日でわかる12星座の相性診断（無料）](https://dopabrain.com/portal/blog/ja/zodiac-compatibility-guide.html)
+- [記憶力テスト（無料）：数字・絵・言葉ですぐできる](https://dopabrain.com/portal/blog/ja/memory-test.html)
+- [集中力テスト（無料）：1から25まで数字を探す](https://dopabrain.com/portal/blog/ja/focus-test-number-grid.html)
+- [睡眠時間の計算：何時に寝ればいい？90分周期の目安も](https://dopabrain.com/portal/blog/ja/sleep-calculator.html)
 
 ## Español
 
@@ -643,9 +652,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Test de edad mental: ¿qué edad tiene tu mente?](https://dopabrain.com/portal/blog/es/mental-age-test-brain-quiz-guide.html)
 - [Abuso Narcisista: 15 Señales, Efectos y Guía de Recuperación](https://dopabrain.com/portal/blog/es/narcissistic-abuse-signs-recovery.html)
 - [Calmar el sistema nervioso: plan rápido y respiración](https://dopabrain.com/portal/blog/es/nervous-system-regulation-techniques.html)
-- [Los 7 Mejores Tests de Personalidad Gratis 2026 - MBTI, HSP, Amor y Más](https://dopabrain.com/portal/blog/es/personality-tests.html)
+- [10 tests de personalidad gratis: ¿cuál es para ti?](https://dopabrain.com/portal/blog/es/personality-tests.html)
 - [Cómo Mejorar la Autoestima: 10 Estrategias Respaldadas por la Ciencia](https://dopabrain.com/portal/blog/es/self-esteem-building-guide.html)
-- [50 Preguntas de Diario de Trabajo de Sombra para un Profundo Autodescubrimiento](https://dopabrain.com/portal/blog/es/shadow-work-journal-prompts.html)
+- [40 preguntas de trabajo de sombra: saca una al azar](https://dopabrain.com/portal/blog/es/shadow-work-journal-prompts.html)
 - [¿Qué animal eres? Test de 9 preguntas y 12 significados](https://dopabrain.com/portal/blog/es/test-animal-espiritual-guia.html)
 - [Test de Posición K-pop: ¿Cuál sería tu rol en un grupo de K-pop? | Guía Completa](https://dopabrain.com/portal/blog/es/test-posicion-kpop-guia.html)
 - [Test de Tipo de Cerebro - ¿Eres Lógico o Creativo?](https://dopabrain.com/portal/blog/es/test-tipo-cerebro.html)
@@ -807,7 +816,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Tes EQ Gratis: 10 Skenario Kecerdasan Emosional](https://dopabrain.com/portal/blog/id/eq-test-emotional-intelligence-quiz.html)
 - [EQ vs IQ: Mana yang Lebih Penting? Sains di Balik Keduanya](https://dopabrain.com/portal/blog/id/eq-vs-iq-which-matters-more.html)
 - [Kocok Arisan Online: Undi Nama atau Nomor Secara Acak](https://dopabrain.com/portal/blog/id/lottery-number-guide.html)
-- [Rejection Sensitivity Dysphoria (RSD): Tanda, Koneksi ADHD & Strategi Mengatasi](https://dopabrain.com/portal/blog/id/rejection-sensitivity-dysphoria.html)
+- [RSD: Kenapa Penolakan Terasa Sesakit Ini? 6 Langkah Dulu](https://dopabrain.com/portal/blog/id/rejection-sensitivity-dysphoria.html)
 
 ## Türkçe
 
@@ -965,7 +974,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [10 kostenlose Persönlichkeitstests: Welcher passt zu Ihnen?](https://dopabrain.com/portal/blog/de/personality-tests.html)
 - [Rejection Sensitivity Dysphoria (RSD): Hilfe für den ersten Moment](https://dopabrain.com/portal/blog/de/rejection-sensitivity-dysphoria.html)
 - [Was ist Ihr Krafttier? Wissenschaftlich fundierter Persönlichkeitstest](https://dopabrain.com/portal/blog/de/spirit-animal-personality-quiz.html)
-- [Was deine Lieblingsfarbe über deine Persönlichkeit aussagt: Der vollständige Psychologie-Leitfaden](https://dopabrain.com/portal/blog/de/what-your-favorite-color-says-about-you.html)
+- [Farbtest Persönlichkeit: Sind Sie Rot, Gelb, Grün oder Blau?](https://dopabrain.com/portal/blog/de/what-your-favorite-color-says-about-you.html)
 
 ## Français
 
@@ -1049,7 +1058,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Démineur : solveur gratuit et 4 motifs à connaître](https://dopabrain.com/portal/blog/fr/minesweeper-strategy.html)
 - [Red flag ou pas ? Test de 10 situations de couple](https://dopabrain.com/portal/blog/fr/red-flag-test-relationship-warning-signs.html)
 - [Rejection Sensitivity Dysphoria (RSD) : Signes, lien avec le TDAH & stratégies d'adaptation](https://dopabrain.com/portal/blog/fr/rejection-sensitivity-dysphoria.html)
-- [Quel est votre type de réponse au stress ? Combat, Fuite, Gel ou Apaisement](https://dopabrain.com/portal/blog/fr/stress-response-guide.html)
+- [Combat, fuite, figement ou apaisement ? Le test en 8 questions](https://dopabrain.com/portal/blog/fr/stress-response-guide.html)
 - [Quel animal êtes-vous ? Quiz en 9 questions](https://dopabrain.com/portal/blog/fr/test-personnalite-animal.html)
 - [Test du cerveau : quel est votre style de pensée ?](https://dopabrain.com/portal/blog/fr/test-type-cerveau.html)
 - [10 Tests de Personnalité Gratuits en Ligne 2026 - Sans Inscription](https://dopabrain.com/portal/blog/fr/tests-personnalite-gratuits-2026.html)
