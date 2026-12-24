@@ -770,7 +770,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Rencana Reset Stres 7 Hari](https://dopabrain.com/stress-check/plan.html?lang=id): Rencana tindakan pribadi dan personal
 - [Pembuat Skrip Batas & Permintaan](https://dopabrain.com/stress-check/script.html?lang=id): Temukan kata yang jelas untuk percakapan sulit
 - [Pustaka Frasa Batasan](https://dopabrain.com/stress-check/library.html?lang=id): Salin dan edit frasa jelas untuk percakapan sulit
-- [Tes Sensitivitas HSP](https://dopabrain.com/hsp-test/?lang=id): Apakah kamu sangat sensitif?
+- [Tes Sensitivitas HSP](https://dopabrain.com/hsp-test/?lang=id): Sangat sensitif atau tidak?
 - [Kartu Reset Sensorik 5 Menit](https://dopabrain.com/hsp-test/reset.html?lang=id): Rencana singkat untuk mengurangi input intens
 - [Peta Beban Sensorik](https://dopabrain.com/hsp-test/map.html?lang=id): Bandingkan input berulang dan buat kartu permintaan lingkungan
 - [Tes Respons Stres](https://dopabrain.com/stress-response/?lang=id): Apa tipe respons stresmu?
@@ -825,7 +825,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Panduan Lapangan Palworld](https://dopabrain.com/portal/tools/palworld-field-guide.html?lang=id): 24 taktik dan rencana sesi
 - [Perencana Protokol Detoks Dopamin](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html?lang=id): Rancang jeda stimulasi rendah yang realistis untuk memulihkan fokus dari scroll tanpa henti
 - [Perencana Regulasi Emosi](https://dopabrain.com/portal/tools/emotion-regulation-planner.html?lang=id): Kartu pribadi sekarang–berikutnya–nanti
-- [Grounding Sensorik 5-4-3-2-1](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=id): Sebutkan satu per satu yang kamu lihat, sentuh, dengar, cium, dan rasakan
+- [Grounding Sensorik 5-4-3-2-1](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=id): Sebutkan satu per satu: yang terlihat, tersentuh, terdengar, tercium, dan terasa
 - [Kalkulator Beban Kognitif & Fokus](https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=id): Ukur tanggungan terbuka dan kelelahan keputusan agar pikiran langsung terasa lebih ringan
 - [Matriks Keputusan Berbobot](https://dopabrain.com/portal/tools/decision-matrix.html?lang=id): Bandingkan pilihan rumit berdasarkan bobot prioritas untuk mengakhiri kebingungan secara tegas
 - [Audit Diferensial Burnout vs. Stres](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=id): Bedakan beban kerja akut dari kelelahan burnout kronis beserta peta jalan pemulihan
@@ -919,11 +919,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Deutsch
 
-- [Stressabbau-Check](https://dopabrain.com/stress-check/?lang=de): Miss deinen Stresslevel
+- [Stressabbau-Check](https://dopabrain.com/stress-check/?lang=de): Wie hoch ist der Stress gerade?
 - [7-Tage-Plan gegen Stress](https://dopabrain.com/stress-check/plan.html?lang=de): Ein privater, persönlicher Aktionsplan
 - [Generator für Grenzen & Bitten](https://dopabrain.com/stress-check/script.html?lang=de): Klare Worte für ein schwieriges Gespräch
 - [Bibliothek für klare Grenzen](https://dopabrain.com/stress-check/library.html?lang=de): Klare Formulierungen für schwierige Gespräche kopieren und anpassen
-- [HSP-Sensibilitätstest](https://dopabrain.com/hsp-test/?lang=de): Bist du hochsensibel?
+- [HSP-Sensibilitätstest](https://dopabrain.com/hsp-test/?lang=de): Hochsensibel oder nicht?
 - [5-Minuten-Karte bei Reizüberflutung](https://dopabrain.com/hsp-test/reset.html?lang=de): Kurzer Zeitplan zum Senken starker Reize
 - [Sensorische Belastungskarte](https://dopabrain.com/hsp-test/map.html?lang=de): Wiederkehrende Reize vergleichen und eine Umgebungskarte erstellen
 - [Stressreaktions-Test](https://dopabrain.com/stress-response/?lang=de): Kampf, Flucht, Erstarren oder Anpassen?
@@ -935,12 +935,12 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Gewohnheits-Tracker](https://dopabrain.com/habit-tracker/?lang=de): Halte deine täglichen Gewohnheiten fest
 - [Farbtest](https://dopabrain.com/color-personality/?lang=de): 7-mal wählen und deine Palette sehen
 - [Gehirn-Typ-Test](https://dopabrain.com/brain-type/?lang=de): Welcher Gehirntyp bist du?
-- [Tier-Persönlichkeitstest](https://dopabrain.com/animal-personality/?lang=de): Finde dein inneres Tier
-- [In 10 Jahren](https://dopabrain.com/future-self/?lang=de): Entdecke dein zukünftiges Selbst
+- [Tier-Persönlichkeitstest](https://dopabrain.com/animal-personality/?lang=de): Welches Tier passt am besten?
+- [In 10 Jahren](https://dopabrain.com/future-self/?lang=de): Ein Blick auf das Ich von morgen
 - [K-POP Rollen-Test](https://dopabrain.com/kpop-position/?lang=de): Zwölf Situationen, deine Idol-Position
 - [Wie alt bist du emotional?](https://dopabrain.com/emotional-age/?lang=de): Zehn Alltagssituationen, je ein Tipp
 - [Bindungstyp-Test](https://dopabrain.com/attachment-style/?lang=de): Antworte auf Nachrichten und sieh deinen Stil
-- [Liebessprachen-Test](https://dopabrain.com/love-language/?lang=de): Was ist dein Liebesstil?
+- [Liebessprachen-Test](https://dopabrain.com/love-language/?lang=de): Fünf Arten, Liebe zu zeigen
 - [MBTI-Liebestest](https://dopabrain.com/mbti-love/?lang=de): Dein Liebesstil und der Vergleich zu zweit
 - [MBTI-Gesprächskarten für Paare](https://dopabrain.com/mbti-love/deck.html?lang=de): 12 Karten für ein gemeinsames Gespräch
 - [EQ-Test](https://dopabrain.com/eq-test/?lang=de): 10 Szenen zum Gefühlelesen
@@ -969,7 +969,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Aura-Farben-Test](https://dopabrain.com/aura-reading/?lang=de): Zehn Szenen wählen, Farbpalette erhalten
 - [Mandala-Chart erstellen](https://dopabrain.com/portal/tools/de/mandala-chart.html): Ein großes Ziel in 64 kleine Schritte teilen und jede Woche drei davon tun
 - [Sitzplan für die Klasse](https://dopabrain.com/portal/tools/de/seating-chart.html): Plätze mit Regeln auslosen und den Sitzplan drucken
-- [Enneagramm-Test](https://dopabrain.com/portal/tools/de/enneagram-test.html): Dein Typ und dein Flügel in 27 Fragen
+- [Enneagramm-Test](https://dopabrain.com/portal/tools/de/enneagram-test.html): Typ und Flügel in 27 Fragen
 - [K-pop-Gruppen-Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=de): Gruppenname, Künstlernamen und Positionen mit einem Tipp
 - [Palworld-Servereinstellungen](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=de): INI-Generator und Leitfaden
 - [Palworld-Server-Fehlerdiagnose](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=de): Verbindung, Spielstand, Mods und Lag
@@ -978,12 +978,12 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Palworld-Feldhandbuch](https://dopabrain.com/portal/tools/palworld-field-guide.html?lang=de): 24 Taktiken und Sitzungsplan
 - [Dopamin-Detox-Protokoll-Planer](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html?lang=de): Plane ein realistisches Reiz-Fasten-Fenster, um Fokus nach Dauer-Scrollen zurückzugewinnen
 - [Planer zur Emotionsregulation](https://dopabrain.com/portal/tools/emotion-regulation-planner.html?lang=de): Private Jetzt–Danach–Später-Karte
-- [5-4-3-2-1 Sensorisches Grounding](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=de): Nenne Schritt für Schritt, was du siehst, fühlst, hörst, riechst und schmeckst
+- [5-4-3-2-1 Sensorisches Grounding](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=de): Schritt für Schritt benennen: sehen, fühlen, hören, riechen, schmecken
 - [Cognitive-Load- & Bandbreiten-Rechner](https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=de): Messe offene mentale Schleifen und Kontextwechsel, um deinen Kopf heute sofort zu entlasten
 - [Gewichtete Entscheidungsmatrix](https://dopabrain.com/portal/tools/decision-matrix.html?lang=de): Vergleiche komplexe Optionen nach Prioritäten und beende endloses Grübeln klar
 - [Burnout vs. Stress Differenzial-Audit](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=de): Unterscheide akute Überlastung von chronischer Burnout-Erschöpfung mit Erholungs-Fahrplan
 - [60-Sekunden-Mind-Check-in](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=de): Bewerte Energie, Anspannung & Brain Fog in 60s für eine persönliche Tool-Empfehlung + 7-Tage-Serie
-- [Gedanken-Ablage vorm Schlafen & Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=de): Schreibe Sorgen für morgen 10 Uhr auf und stelle dir 90 Sekunden lang Dinge vor, die nichts miteinander zu tun haben
+- [Gedanken-Ablage vorm Schlafen & Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=de): Sorgen auf morgen 10 Uhr legen und 90 Sekunden lang an Dinge ohne Zusammenhang denken
 - [Täglicher Denkspiel-Parcours](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=de): 5–15-Minuten-Spielliste mit lokaler Serie
 - [Früheres-Leben-Geschichtenstudio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=de): Erstelle fiktive Geschichten in fünf Szenen
 - [Gesunde-Grenzen-Skript-Builder](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=de): Erstelle ruhige, schuldfreie Abgrenzungs-Sätze für Job, Familie, Freunde und Partnerschaft
