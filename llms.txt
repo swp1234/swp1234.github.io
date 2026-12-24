@@ -57,6 +57,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Typing Speed Test](https://dopabrain.com/typing-speed/?lang=en): WPM measurement game
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=en): Modern remake of classic snake game
 - [Developer Quiz](https://dopabrain.com/dev-quiz/?lang=en): Coding & IT quiz
+- [Lagling](https://dopabrain.com/lagling/?lang=en): Sweep a thought, then stomp the worries
 
 ## Culture and fun
 

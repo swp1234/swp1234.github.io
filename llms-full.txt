@@ -45,6 +45,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [타이핑 속도 테스트](https://dopabrain.com/typing-speed/): WPM 측정 게임
 - [스네이크 클래식](https://dopabrain.com/snake-game/): 벽 모드와 무한 모드로 즐기는 뱀 게임
 - [개발자 퀴즈](https://dopabrain.com/dev-quiz/): 코딩 문제 10개로 하는 짧은 연습
+- [Lagling](https://dopabrain.com/lagling/): 생각이 먼저 가고 몸이 뒤따라 밟는 게임
 - [별자리 궁합](https://dopabrain.com/zodiac-match/): 나와 상대의 별자리 궁합
 - [혈액형 성격 분석](https://dopabrain.com/blood-type/): 혈액형 속설과 연구 결과 비교
 - [전생 직업 테스트](https://dopabrain.com/past-life/): 나의 전생은 무엇이었을까?
@@ -142,6 +143,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Typing Speed Test](https://dopabrain.com/typing-speed/?lang=en): WPM measurement game
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=en): Modern remake of classic snake game
 - [Developer Quiz](https://dopabrain.com/dev-quiz/?lang=en): Coding & IT quiz
+- [Lagling](https://dopabrain.com/lagling/?lang=en): Sweep a thought, then stomp the worries
 - [Zodiac Compatibility](https://dopabrain.com/zodiac-match/?lang=en): Check your zodiac match
 - [Blood Type Personality Analysis](https://dopabrain.com/blood-type/?lang=en): Blood type folklore next to what studies found
 - [Past Life Job Test](https://dopabrain.com/past-life/?lang=en): What was your past life?
@@ -249,6 +251,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [打字速度测试](https://dopabrain.com/typing-speed/?lang=zh): WPM测量游戏
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=zh): 经典贪吃蛇游戏现代重制版
 - [开发者测验](https://dopabrain.com/dev-quiz/?lang=zh): 编程/IT专业测验
+- [Lagling](https://dopabrain.com/lagling/?lang=zh): 想法先走、身体后到的踩烦恼游戏
 - [星座配对](https://dopabrain.com/zodiac-match/?lang=zh): 检查你的星座配对
 - [血型性格分析](https://dopabrain.com/blood-type/?lang=zh): 血型传说与研究结果对照
 - [前世职业测试](https://dopabrain.com/past-life/?lang=zh): 你的前世是什么？
@@ -361,6 +364,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [टाइपिंग स्पीड टेस्ट](https://dopabrain.com/typing-speed/?lang=hi): WPM माप गेम
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=hi): क्लासिक सांप खेल का आधुनिक रीमेक
 - [डेवलपर क्विज़](https://dopabrain.com/dev-quiz/?lang=hi): कोडिंग और IT क्विज़
+- [Lagling](https://dopabrain.com/lagling/?lang=hi): सोच आगे, शरीर पीछे: चिंताएँ कुचलने का खेल
 - [राशि अनुकूलता](https://dopabrain.com/zodiac-match/?lang=hi): अपनी राशि का मिलान जांचें
 - [रक्त प्रकार व्यक्तित्व विश्लेषण](https://dopabrain.com/blood-type/?lang=hi): ब्लड ग्रुप की मान्यताएँ और शोध के नतीजे
 - [पूर्वजन्म परीक्षण](https://dopabrain.com/past-life/?lang=hi): आपका पूर्वजन्म क्या था?
@@ -430,6 +434,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Тест скорости печати](https://dopabrain.com/typing-speed/?lang=ru): Игра измерения WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=ru): Современный ремейк классической игры
 - [Квиз разработчика](https://dopabrain.com/dev-quiz/?lang=ru): Тест по программированию
+- [Lagling](https://dopabrain.com/lagling/?lang=ru): Мысль ловит тревоги, тело их топчет
 - [Совместимость зодиаков](https://dopabrain.com/zodiac-match/?lang=ru): Проверьте совместимость знаков
 - [Анализ типа крови](https://dopabrain.com/blood-type/?lang=ru): Поверья о группе крови и данные исследований
 - [Тест прошлой жизни](https://dopabrain.com/past-life/?lang=ru): Кем вы были в прошлой жизни?
@@ -502,6 +507,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [タイピング速度テスト](https://dopabrain.com/typing-speed/?lang=ja): WPM測定ゲーム
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=ja): クラシックヘビゲームの現代的リメイク
 - [開発者クイズ](https://dopabrain.com/dev-quiz/?lang=ja): コーディング & ITクイズ
+- [Lagling](https://dopabrain.com/lagling/?lang=ja): 考えが先、体はあとから踏むゲーム
 - [星座相性診断](https://dopabrain.com/zodiac-match/?lang=ja): あなたの星座の相性をチェック
 - [血液型性格分析](https://dopabrain.com/blood-type/?lang=ja): 血液型の俗説と研究結果を比べる
 - [前世の職業テスト](https://dopabrain.com/past-life/?lang=ja): あなたの前世は何だった？
@@ -588,6 +594,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Prueba de Velocidad de Escritura](https://dopabrain.com/typing-speed/?lang=es): Juego de medición WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=es): Juego de serpiente clásico remasterizado
 - [Quiz para Desarrolladores](https://dopabrain.com/dev-quiz/?lang=es): Quiz de programación e IT
+- [Lagling](https://dopabrain.com/lagling/?lang=es): Atrapa preocupaciones y písalas después
 - [Compatibilidad Zodiacal](https://dopabrain.com/zodiac-match/?lang=es): Verifica tu compatibilidad zodiacal
 - [Análisis de Tipo de Sangre](https://dopabrain.com/blood-type/?lang=es): Creencias sobre el grupo sanguíneo frente a los estudios
 - [Test de Vida Pasada](https://dopabrain.com/past-life/?lang=es): ¿Qué fuiste en tu vida pasada?
@@ -676,6 +683,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Teste de Velocidade de Digitação](https://dopabrain.com/typing-speed/?lang=pt): Jogo de medição WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=pt): Reedição moderna do clássico jogo de cobra
 - [Quiz do Desenvolvedor](https://dopabrain.com/dev-quiz/?lang=pt): Quiz de programação e TI
+- [Lagling](https://dopabrain.com/lagling/?lang=pt): Pegue preocupações e pise nelas depois
 - [Compatibilidade Zodiacal](https://dopabrain.com/zodiac-match/?lang=pt): Verifique sua compatibilidade
 - [Análise de Tipo de Sangue](https://dopabrain.com/blood-type/?lang=pt): Crenças sobre tipo sanguíneo e o que dizem os estudos
 - [Teste de Vida Passada](https://dopabrain.com/past-life/?lang=pt): O que você foi na vida passada?
@@ -753,6 +761,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Tes Kecepatan Mengetik](https://dopabrain.com/typing-speed/?lang=id): Game pengukuran WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=id): Remake modern dari permainan ular klasik
 - [Kuis Developer](https://dopabrain.com/dev-quiz/?lang=id): Kuis coding & IT
+- [Lagling](https://dopabrain.com/lagling/?lang=id): Tangkap kekhawatiran, lalu injak
 - [Kecocokan Zodiak](https://dopabrain.com/zodiac-match/?lang=id): Periksa kecocokan zodiak Anda
 - [Analisis Kepribadian Tipe Darah](https://dopabrain.com/blood-type/?lang=id): Mitos golongan darah dan hasil penelitian
 - [Tes Kehidupan Lampau](https://dopabrain.com/past-life/?lang=id): Apa pekerjaan masa lalumu?
@@ -829,6 +838,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Yazma Hızı Testi](https://dopabrain.com/typing-speed/?lang=tr): WPM ölçüm oyunu
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=tr): Klasik yılan oyununun modern yeniden yapısı
 - [Geliştirici Quizi](https://dopabrain.com/dev-quiz/?lang=tr): Kodlama ve BT quizi
+- [Lagling](https://dopabrain.com/lagling/?lang=tr): Endişeleri yakala, sonra ez
 - [Burç Uyumu](https://dopabrain.com/zodiac-match/?lang=tr): Burç uyumunuzu kontrol edin
 - [Kan Grubu Kişilik Analizi](https://dopabrain.com/blood-type/?lang=tr): Kan grubu inanışları ve araştırma sonuçları
 - [Geçmiş Yaşam Testi](https://dopabrain.com/past-life/?lang=tr): Geçmiş yaşamınızda neydiniz?
@@ -898,6 +908,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Schreibgeschwindigkeitstest](https://dopabrain.com/typing-speed/?lang=de): WPM-Messspiel
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=de): Modernes Remake des klassischen Schlangenspiels
 - [Entwickler-Quiz](https://dopabrain.com/dev-quiz/?lang=de): Programmier- & IT-Quiz
+- [Lagling](https://dopabrain.com/lagling/?lang=de): Sorgen fangen, kurz danach plattstampfen
 - [Sternzeichen-Kompatibilität](https://dopabrain.com/zodiac-match/?lang=de): Prüfe deine Sternzeichen-Kompatibilität
 - [Blutgruppen-Persönlichkeitsanalyse](https://dopabrain.com/blood-type/?lang=de): Blutgruppen-Folklore neben Studienergebnissen
 - [Früheres-Leben-Test](https://dopabrain.com/past-life/?lang=de): Was warst du in einem früheren Leben?
@@ -982,6 +993,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Test de Vitesse de Saisie](https://dopabrain.com/typing-speed/?lang=fr): Jeu de mesure WPM
 - [Snake Classic](https://dopabrain.com/snake-game/?lang=fr): Remake moderne du jeu de serpent classique
 - [Quiz Développeur](https://dopabrain.com/dev-quiz/?lang=fr): Quiz programmation et IT
+- [Lagling](https://dopabrain.com/lagling/?lang=fr): Attrape les soucis, puis écrase-les
 - [Compatibilité Astrologique](https://dopabrain.com/zodiac-match/?lang=fr): Vérifiez votre compatibilité zodiacale
 - [Analyse de Personnalité des Groupes Sanguins](https://dopabrain.com/blood-type/?lang=fr): Croyances sur les groupes sanguins face aux études
 - [Test de Vie Antérieure](https://dopabrain.com/past-life/?lang=fr): Qu'étiez-vous dans une vie passée ?
