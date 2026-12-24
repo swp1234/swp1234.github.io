@@ -244,7 +244,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [习惯追踪器](https://dopabrain.com/habit-tracker/?lang=zh): 记录你每天的习惯
 - [颜色测试](https://dopabrain.com/color-personality/?lang=zh): 选7次，看看你的配色
 - [脑型测试](https://dopabrain.com/brain-type/?lang=zh): 你的大脑类型是什么？
-- [内心动物测试](https://dopabrain.com/animal-personality/?lang=zh): 找到你的内在动物
+- [动物性格测试](https://dopabrain.com/animal-personality/?lang=zh): 找到你的内在动物
 - [10年后的你](https://dopabrain.com/future-self/?lang=zh): 发现你的未来自我
 - [K-POP 担当测试](https://dopabrain.com/kpop-position/?lang=zh): 12个情境，看看你适合什么担当
 - [情绪年龄测试](https://dopabrain.com/emotional-age/?lang=zh): 10个日常情境，每题点一下
@@ -363,7 +363,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [आदत ट्रैकर](https://dopabrain.com/habit-tracker/?lang=hi): अपनी दैनिक आदतें ट्रैक करें
 - [रंग टेस्ट](https://dopabrain.com/color-personality/?lang=hi): 7 बार चुनें और अपना पैलेट देखें
 - [ब्रेन टाइप टेस्ट](https://dopabrain.com/brain-type/?lang=hi): आपका मस्तिष्क प्रकार क्या है?
-- [पशु व्यक्तित्व परीक्षण](https://dopabrain.com/animal-personality/?lang=hi): अपना आंतरिक जानवर खोजें
+- [पशु व्यक्तित्व टेस्ट](https://dopabrain.com/animal-personality/?lang=hi): अपना आंतरिक जानवर खोजें
 - [10 साल बाद](https://dopabrain.com/future-self/?lang=hi): अपने भविष्य की खोज करें
 - [K-POP पोज़िशन टेस्ट](https://dopabrain.com/kpop-position/?lang=hi): 12 स्थितियाँ, आपकी आइडल पोज़िशन
 - [आपकी भावनात्मक उम्र क्या है?](https://dopabrain.com/emotional-age/?lang=hi): रोज़मर्रा की 10 स्थितियाँ, हर एक पर एक टैप
@@ -438,7 +438,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Тест типа мозга](https://dopabrain.com/brain-type/?lang=ru): Какой у вас тип мозга?
 - [Тест: какое вы животное?](https://dopabrain.com/animal-personality/?lang=ru): Узнайте, какое животное вам ближе
 - [10 лет спустя](https://dopabrain.com/future-self/?lang=ru): Откройте свой архетип будущего
-- [Тест: Твоя позиция в K-POP группе](https://dopabrain.com/kpop-position/?lang=ru): 12 ситуаций и ваша роль в группе
+- [Тест: ваша позиция в K-POP-группе](https://dopabrain.com/kpop-position/?lang=ru): 12 ситуаций и ваша роль в группе
 - [Какой у вас эмоциональный возраст?](https://dopabrain.com/emotional-age/?lang=ru): 10 повседневных ситуаций, по одному нажатию
 - [Тест на тип привязанности](https://dopabrain.com/attachment-style/?lang=ru): Ответьте на сообщения партнёра и узнайте свой тип
 - [Тест на язык любви](https://dopabrain.com/love-language/?lang=ru): Какой у вас стиль любви?
@@ -512,7 +512,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [習慣トラッカー](https://dopabrain.com/habit-tracker/?lang=ja): 毎日の習慣を追跡する
 - [カラー診断](https://dopabrain.com/color-personality/?lang=ja): 7回選んでわかる私の配色
 - [脳型診断テスト](https://dopabrain.com/brain-type/?lang=ja): あなたの脳型は?
-- [内なる動物診断](https://dopabrain.com/animal-personality/?lang=ja): あなたの内なる動物を見つけよう
+- [動物性格診断](https://dopabrain.com/animal-personality/?lang=ja): あなたの内なる動物を見つけよう
 - [10年後のあなた](https://dopabrain.com/future-self/?lang=ja): 未来の自分を発見する
 - [K-POP ポジション診断](https://dopabrain.com/kpop-position/?lang=ja): 12の場面でわかるあなたのポジション
 - [感情年齢テスト](https://dopabrain.com/emotional-age/?lang=ja): 日常の10場面、1回ずつ押すだけ
