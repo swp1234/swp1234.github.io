@@ -72,7 +72,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Tools
 
-- [K-pop Group Role Roster](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=en): Plan strengths and position coverage for a 3–12 member group
+- [K-pop Group Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=en): Group name, stage names, positions and line share in one tap
 - [Palworld Server Settings](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=en): INI generator & admin guide
 - [Palworld Server Troubleshooter](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=en): Connection, save, mod & lag recovery
 - [Palworld Base Planner](https://dopabrain.com/portal/tools/palworld-base-planner.html?lang=en): Worker roles & production layout
