@@ -57,6 +57,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [만다라트 만들기](https://dopabrain.com/portal/tools/ko/mandala-chart.html): 큰 목표 하나를 64가지 할 일로 나누고 매주 세 가지씩 실천하는 계획표
 - [교실 자리 배치](https://dopabrain.com/portal/tools/ko/seating-chart.html): 조건을 지키면서 자리를 섞고 바로 인쇄하는 자리 바꾸기 도구
 - [에니어그램 테스트](https://dopabrain.com/portal/tools/ko/enneagram-test.html): 27문항으로 보는 9가지 유형과 날개
+- [퍼스널 컬러 자가 진단](https://dopabrain.com/portal/tools/ko/personal-color.html): 두 색을 번갈아 비교하며 12가지 타입 중 나와 가까운 쪽을 찾는 테스트
 - [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
 - [팰월드 서버 설정](https://dopabrain.com/portal/tools/palworld-server-settings.html): INI 생성기, 공식 파라미터·명령어·백업·모드 가이드
 - [팰월드 서버 문제 해결기](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html): 접속·세이브·설정·모드·렉 우선순위 복구 절차
@@ -166,6 +167,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Mandala Chart Maker](https://dopabrain.com/portal/tools/mandala-chart.html): Split one big goal into 64 small actions and do three of them each week
 - [Classroom Seating Chart](https://dopabrain.com/portal/tools/seating-chart.html): Shuffle seats with keep-apart rules, then print the chart
 - [Enneagram Test](https://dopabrain.com/portal/tools/enneagram-test.html): Find your type and wing with 27 questions
+- [Personal Color Test](https://dopabrain.com/portal/tools/personal-color.html): Compare two colors at a time and find your closest season out of 12 types
 - [K-pop Group Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=en): Group name, stage names, positions and line share in one tap
 - [Palworld Server Settings](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=en): INI generator & admin guide
 - [Palworld Server Troubleshooter](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=en): Connection, save, mod & lag recovery
@@ -545,6 +547,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [9×9 目標達成シート作成](https://dopabrain.com/portal/tools/ja/mandala-chart.html): 大きな目標を64の行動に分けて、毎週3つずつ進める計画表
 - [席替えツール](https://dopabrain.com/portal/tools/ja/seating-chart.html): 条件を守って席を決め、そのまま印刷できる座席表メーカー
 - [エニアグラム診断](https://dopabrain.com/portal/tools/ja/enneagram-test.html): 27問でわかる9つのタイプとウイング
+- [パーソナルカラー診断](https://dopabrain.com/portal/tools/ja/personal-color.html): 2色を見比べて、12タイプの中から自分に近い色を見つけるテスト
 - [K-POPグループメーカー](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ja): グループ名、芸名、ポジションをワンタップで
 - [Palworld サーバー設定](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=ja): INI生成・管理ガイド
 - [Palworld サーバートラブル診断](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=ja): 接続・セーブ・MOD・ラグ復旧
@@ -639,6 +642,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Crear un Mandala Chart](https://dopabrain.com/portal/tools/es/mandala-chart.html): Divide una gran meta en 64 acciones pequeñas y haz tres cada semana
 - [Plano de asientos](https://dopabrain.com/portal/tools/es/seating-chart.html): Sortea los asientos con condiciones e imprime el plano
 - [Test de Eneagrama](https://dopabrain.com/portal/tools/es/enneagram-test.html): Tu tipo y tu ala con 27 preguntas
+- [Test de colorimetría personal](https://dopabrain.com/portal/tools/es/personal-color.html): Compara dos colores cada vez y descubre cuál de los 12 tipos se acerca más a ti
 - [Generador de grupos de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=es): Nombre, miembros, posiciones y líneas con un toque
 - [Ajustes del servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=es): Generador INI y guía
 - [Diagnóstico del servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=es): Conexión, guardado, mods y lag
@@ -731,6 +735,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Criar Mandala de Metas](https://dopabrain.com/portal/tools/pt/mandala-chart.html): Divida uma grande meta em 64 ações pequenas e faça três por semana
 - [Mapa de sala](https://dopabrain.com/portal/tools/pt/seating-chart.html): Sorteie os lugares com regras e imprima o mapa
 - [Teste de Eneagrama](https://dopabrain.com/portal/tools/pt/enneagram-test.html): Seu tipo e sua asa em 27 perguntas
+- [Teste de coloração pessoal](https://dopabrain.com/portal/tools/pt/personal-color.html): Compare duas cores por vez e descubra qual dos 12 tipos combina mais com você
 - [Gerador de grupo de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=pt): Nome, integrantes, posições e linhas com um toque
 - [Configurações do servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=pt): Gerador INI e guia
 - [Diagnóstico do servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=pt): Conexão, saves, mods e lag
