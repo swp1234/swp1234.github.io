@@ -320,7 +320,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [反刍思维：为何无法停止过度思考，以及如何打破循环（2026）](https://dopabrain.com/portal/blog/zh/rumination-repetitive-thinking-stop.html)
 - [阴影工作测试：发现你的阴影原型](https://dopabrain.com/portal/blog/zh/shadow-work-quiz-guide.html)
 - [贪吃蛇游戏攻略 - 经典贪吃蛇高分技巧与策略 2026](https://dopabrain.com/portal/blog/zh/snake-game-guide.html)
-- [守护灵兽测试指南：发现你的精神动物与性格](https://dopabrain.com/portal/blog/zh/spirit-animal-personality-guide.html)
+- [动物性格测试免费版：10道题测出你是哪种动物，附结果分析](https://dopabrain.com/portal/blog/zh/spirit-animal-personality-guide.html)
 - [压力测试｜免费在线心理压力自测（15题，约3分钟）](https://dopabrain.com/portal/blog/zh/stress-test.html)
 - [创伤反应类型测试：战斗、逃跑、冻结、讨好](https://dopabrain.com/portal/blog/zh/trauma-response-test-guide.html)
 - [你最喜欢的颜色可能反映什么？颜色心理学指南](https://dopabrain.com/portal/blog/zh/what-your-favorite-color-says-about-you.html)
@@ -720,7 +720,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [10 técnicas para acalmar o sistema nervoso](https://dopabrain.com/portal/blog/pt/nervous-system-regulation-techniques.html)
 - [Disforia de Sensibilidade à Rejeição (DSR): Sinais, Conexão com TDAH e Estratégias de Enfrentamento](https://dopabrain.com/portal/blog/pt/rejection-sensitivity-dysphoria.html)
 - [Guia Completo do Jogo da Cobra 2026: Como Jogar e Pontuar Alto](https://dopabrain.com/portal/blog/pt/snake-game-guide.html)
-- [Qual Animal Você É? Teste de Personalidade Gratuito](https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html)
+- [Teste dos animais: águia, gato, lobo ou tubarão? 10 perguntas grátis](https://dopabrain.com/portal/blog/pt/teste-personalidade-animal.html)
 - [Personalidade por tipo sanguíneo: A, B, AB e O, e quem combina](https://dopabrain.com/portal/blog/pt/tipo-sanguineo-personalidade.html)
 
 ## Indonesia
