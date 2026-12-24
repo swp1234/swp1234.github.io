@@ -89,7 +89,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Weighted Decision Matrix Builder](https://dopabrain.com/portal/tools/decision-matrix.html?lang=en): Compare complex choices by weighted priorities to end analysis paralysis cleanly
 - [Burnout vs. Stress Differential Audit](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=en): Distinguish acute overload from chronic burnout exhaustion and unlock a recovery roadmap
 - [Daily 60-Second Mind Check-In](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=en): Rate energy, tension & fog to get a personalized tool prescription + local 7-day streak
-- [Bedtime Racing-Mind Worry Shelf & Sleep Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=en): Park loud bedtime thoughts onto tomorrow’s 10 AM shelf and trigger sleep with the Cognitive Shuffle
+- [Bedtime Racing-Mind Worry Shelf & Sleep Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=en): Write bedtime worries down for 10 AM tomorrow, then picture unrelated things for 90 seconds
 - [Daily Brain Game Circuit](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=en): A 5–15 minute game playlist with a local streak
 - [Past Life Story Studio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=en): Compose and collect fictional five-scene era stories
 - [Healthy Boundary Script Builder](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=en): Generate calm, guilt-free boundary scripts across work, family, friends & dating scenarios

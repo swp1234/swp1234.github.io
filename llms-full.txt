@@ -71,7 +71,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [가중치 의사결정 매트릭스](https://dopabrain.com/portal/tools/decision-matrix.html): 복잡한 선택지를 핵심 기준별 가중치로 비교해 결정 마비를 깔끔하게 끝냅니다
 - [번아웃과 스트레스 구분하기](https://dopabrain.com/portal/tools/burnout-stress-differential.html): 잠깐의 과부하인지 오래 쌓인 소진인지 살펴보고 회복 계획 세우기
 - [60초 데일리 마음 체크인](https://dopabrain.com/portal/tools/daily-mind-checkin.html): 에너지·긴장·브레인포그를 60초 만에 점검하고 맞춤 도구와 7일 스트릭을 확인하세요
-- [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html): 베개 위 꼬리무는 걱정을 내일 10시 선반에 주차하고 90초 인지 셔플로 수면 스위치를 켜세요
+- [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html): 떠오르는 걱정을 내일 10시 칸에 적어 두고, 서로 상관없는 장면을 90초 동안 떠올려 보세요
 - [오늘의 두뇌 게임 서킷](https://dopabrain.com/portal/tools/brain-game-workout.html): 집중 영역과 시간에 맞춘 일일 게임 플레이리스트
 - [전생 이야기 만들기](https://dopabrain.com/portal/tools/past-life-story-studio.html): 다섯 장면으로 만드는 가상의 시대 이야기
 - [건강한 경계선 스크립트 빌더](https://dopabrain.com/portal/tools/boundary-script-builder.html): 직장·가족·친구·연인 상황에서 죄책감 없이 정중하게 거절하는 대화문을 생성합니다
@@ -181,7 +181,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Weighted Decision Matrix Builder](https://dopabrain.com/portal/tools/decision-matrix.html?lang=en): Compare complex choices by weighted priorities to end analysis paralysis cleanly
 - [Burnout vs. Stress Differential Audit](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=en): Distinguish acute overload from chronic burnout exhaustion and unlock a recovery roadmap
 - [Daily 60-Second Mind Check-In](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=en): Rate energy, tension & fog to get a personalized tool prescription + local 7-day streak
-- [Bedtime Racing-Mind Worry Shelf & Sleep Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=en): Park loud bedtime thoughts onto tomorrow’s 10 AM shelf and trigger sleep with the Cognitive Shuffle
+- [Bedtime Racing-Mind Worry Shelf & Sleep Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=en): Write bedtime worries down for 10 AM tomorrow, then picture unrelated things for 90 seconds
 - [Daily Brain Game Circuit](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=en): A 5–15 minute game playlist with a local streak
 - [Past Life Story Studio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=en): Compose and collect fictional five-scene era stories
 - [Healthy Boundary Script Builder](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=en): Generate calm, guilt-free boundary scripts across work, family, friends & dating scenarios
@@ -292,7 +292,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [加权决策矩阵生成器](https://dopabrain.com/portal/tools/decision-matrix.html?lang=zh): 按核心权重对比备选项，快速走出反复纠结与选择困难
 - [职业倦怠与压力鉴别自查](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=zh): 区分短期高压与慢性倦怠枯竭，获取分阶段恢复指南
 - [60秒每日情绪自检](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=zh): 快速评估精力、紧张度与脑雾，获取个性化工具处方与7天本地打卡
-- [睡前思绪寄存架与90秒认知洗牌助眠器](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=zh): 把深夜胡思乱想暂存到明天上午10点，用认知洗牌法快速安静入睡
+- [睡前思绪寄存架与90秒认知洗牌助眠器](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=zh): 把睡前的担心写下来，留到明天上午10点，再用90秒想象互不相关的画面
 - [每日益智游戏循环](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=zh): 5–15分钟游戏清单与本地连续记录
 - [前世故事工作室](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=zh): 创作并收藏五幕虚构时代故事
 - [健康边界话术生成器](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=zh): 针对职场、家庭、亲密关系生成温和坚定的无愧疚拒绝模板
@@ -411,7 +411,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [वेटेड डिसीज़न मैट्रिक्स बिल्डर](https://dopabrain.com/portal/tools/decision-matrix.html?lang=hi): अपनी प्राथमिकताओं के अनुसार विकल्पों की तुलना करें और उलझन खत्म करें।
 - [बर्नआउट बनाम स्ट्रेस अंतर ऑडिट](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=hi): अल्पकालिक तनाव और दीर्घकालिक बर्नआउट में अंतर जानें व रिकवरी रोडमैप पाएं।
 - [दैनिक 60-सेकंड माइंड चेक-इन](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=hi): ऊर्जा, तनाव और ब्रेन फॉग को 60 सेकंड में जाँचें और सही टूल व 7-दिन की लोकल स्ट्रीक पाएं।
-- [सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=hi): तेज़ रात के विचारों को कल सुबह 10 बजे पर पार्क करें और शांत नींद पाएं।
+- [सोने से पहले चिंता शेल्फ़ और 90-सेकंड कॉग्निटिव शफ़ल](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=hi): सोने से पहले की चिंताएँ कल सुबह 10 बजे के लिए लिख दें, फिर 90 सेकंड तक अलग-अलग चीज़ों की कल्पना करें
 - [दैनिक ब्रेन गेम सर्किट](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=hi): स्थानीय स्ट्रीक वाली 5–15 मिनट की गेम सूची
 - [पिछले जीवन की कहानी स्टूडियो](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=hi): पाँच दृश्यों की काल्पनिक युग कहानियाँ बनाएँ
 - [हेल्दी बाउंड्री स्क्रिप्ट बिल्डर](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=hi): काम, परिवार, दोस्तों और रिश्तों के लिए शांत व अपराधबोध-मुक्त सीमा वाक्य बनाएं।
@@ -484,7 +484,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Взвешенная матрица решений](https://dopabrain.com/portal/tools/decision-matrix.html?lang=ru): Сравните сложные варианты по весу приоритетов, чтобы выйти из паралича выбора
 - [Дифференциальный аудит: выгорание vs стресс](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=ru): Отделите острый стресс от хронического выгорания и получите пошаговый план восстановления
 - [Ежедневный чек-ин за 60 секунд](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=ru): Оцените энергию, напряжение и туман в голове за 60с для подбора инструментов и 7-дневной серии
-- [Полка тревог перед сном и 90-секундный когнитивный шаффл](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=ru): Отложите ночные мысли до завтра на 10 утра и мягко переключите мозг в сон
+- [Полка тревог перед сном и 90-секундный когнитивный шаффл](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=ru): Запишите тревожные мысли на завтра, на 10 утра, и 90 секунд представляйте не связанные между собой вещи
 - [Ежедневный игровой комплекс](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=ru): Игровой список на 5–15 минут с локальной серией
 - [Студия историй о прошлой жизни](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=ru): Создавайте вымышленные истории из пяти сцен
 - [Конструктор фраз личных границ](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=ru): Создавайте спокойные и вежливые отказы без чувства вины для работы, семьи и отношений
@@ -561,7 +561,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [重み付け意思決定マトリクス](https://dopabrain.com/portal/tools/decision-matrix.html?lang=ja): 複数の選択肢を優先度スコアで比較し、迷いをスッキリ整理します
 - [バーンアウト vs ストレス鑑別](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=ja): 一時的ストレスと慢性的な燃え尽きを見極め、回復ロードマップを作成します
 - [60秒デイリー・マインドチェック](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=ja): エネルギー・緊張・脳疲労を60秒で記録し、最適なケアツールを提案します
-- [就寝前の思考棚＆90秒認知シャッフル安眠ツール](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=ja): 枕元のぐるぐる思考を明日10時の棚に預け、認知シャッフルで穏やかに入眠します
+- [就寝前の思考棚＆90秒認知シャッフル安眠ツール](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=ja): 寝る前の心配を明日10時の棚に書いておき、90秒間、関係のないものを思い浮かべます
 - [毎日の脳トレゲーム・サーキット](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=ja): ローカル記録付き5〜15分プレイリスト
 - [前世ストーリー・スタジオ](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=ja): 架空の五場面物語を作って保存
 - [バウンダリー会話スクリプト](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=ja): 職場・家族・友人に罪悪感なく穏やかに線を引くフレーズを作成します
@@ -656,7 +656,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Matriz de Decisión Ponderada](https://dopabrain.com/portal/tools/decision-matrix.html?lang=es): Compara opciones complejas por prioridades ponderadas y termina con la parálisis de análisis
 - [Diagnóstico Diferencial: Burnout vs. Estrés](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=es): Distingue sobrecarga aguda de agotamiento crónico por burnout y desbloquea tu ruta de recuperación
 - [Check-In Mental Diario (60s)](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=es): Evalúa energía, tensión y niebla mental en 60s para recibir una receta de herramientas y racha local
-- [Estante de Preocupaciones Nocturnas y Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=es): Aparca los pensamientos acelerados para mañana y activa el sueño con imágenes neutras
+- [Estante de Preocupaciones Nocturnas y Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=es): Anota las preocupaciones para mañana a las 10 e imagina cosas sin relación durante 90 segundos
 - [Circuito diario de juegos mentales](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=es): Lista de 5–15 minutos con racha local
 - [Estudio de historias de vidas pasadas](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=es): Crea relatos ficticios de cinco escenas
 - [Constructor de Guiones de Límites Sanos](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=es): Genera frases claras y sin culpa para poner límites en trabajo, familia, amistades y pareja
@@ -749,7 +749,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Matriz de Decisão Ponderada](https://dopabrain.com/portal/tools/decision-matrix.html?lang=pt): Compare escolhas complexas por critérios ponderados para sair da paralisia de análise
 - [Burnout vs. Estresse: Matriz Diferencial](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=pt): Diferencie sobrecarga temporária de burnout crônico e receba um roteiro claro de recuperação
 - [Check-In Mental Diário (60s)](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=pt): Avalie energia, tensão e névoa mental em 60s para receber ferramentas sob medida e sequência local
-- [Prateleira de Preocupações Noturnas e Embaralhamento Cognitivo](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=pt): Estacione pensamentos acelerados para amanhã e acalme a mente antes de dormir
+- [Prateleira de Preocupações Noturnas e Embaralhamento Cognitivo](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=pt): Anote as preocupações para amanhã às 10h e imagine coisas sem relação por 90 segundos
 - [Circuito diário de jogos mentais](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=pt): Lista de 5–15 minutos com sequência local
 - [Estúdio de histórias de vidas passadas](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=pt): Crie histórias fictícias em cinco cenas
 - [Construtor de Roteiros de Limites](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=pt): Gere falas calmas e sem culpa para definir limites no trabalho, família, amigos e namoro
@@ -830,7 +830,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Matriks Keputusan Berbobot](https://dopabrain.com/portal/tools/decision-matrix.html?lang=id): Bandingkan pilihan rumit berdasarkan bobot prioritas untuk mengakhiri kebingungan secara tegas
 - [Audit Diferensial Burnout vs. Stres](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=id): Bedakan beban kerja akut dari kelelahan burnout kronis beserta peta jalan pemulihan
 - [Check-In Pikiran Harian (60d)](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=id): Nilai energi, ketegangan & kabut otak dalam 60 detik untuk resep alat dan streak lokal 7 hari
-- [Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=id): Parkir pikiran ramai ke besok pagi dan aktifkan kantuk alami dengan teknik visual acak
+- [Rak Pikiran Sebelum Tidur & Cognitive Shuffle 90 Detik](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=id): Catat kekhawatiran untuk besok jam 10 pagi, lalu bayangkan hal-hal yang tidak berhubungan selama 90 detik
 - [Sirkuit Game Otak Harian](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=id): Daftar game 5–15 menit dengan streak lokal
 - [Studio Cerita Kehidupan Lampau](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=id): Buat kisah fiksi lima adegan
 - [Pembuat Skrip Batasan Sehat](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=id): Buat kalimat penolakan tenang tanpa rasa bersalah untuk kantor, keluarga, teman & pasangan
@@ -910,7 +910,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Ağırlıklı Karar Matrisi Oluşturucu](https://dopabrain.com/portal/tools/decision-matrix.html?lang=tr): Karmaşık seçenekleri öncelik ağırlıklarına göre kıyaslayıp analiz felcini net biçimde bitirin
 - [Tükenmişlik ve Stres Ayrım Denetimi](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=tr): Geçici stres ile kronik tükenmişliği ayırt edin ve aşamalı toparlanma haritası alın
 - [Günlük 60 Saniye Zihin Kontrolü](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=tr): Enerji, gerginlik ve zihin sisini 60 saniyede ölçün; özel araç önerisi ve 7 günlük yerel seri alın
-- [Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=tr): Yastıkta hızlanan düşünceleri yarına park edip bilişsel karıştırma ile uykuya geçin
+- [Uyku Öncesi Düşünce Rafı ve 90 Saniye Bilişsel Karıştırma](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=tr): Endişelerinizi yarın saat 10 için yazın, sonra 90 saniye boyunca birbiriyle ilgisiz şeyler hayal edin
 - [Günlük Zihin Oyunu Turu](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=tr): Yerel seriyle 5–15 dakikalık oyun listesi
 - [Geçmiş Yaşam Hikâye Stüdyosu](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=tr): Beş sahnelik kurgu hikâyeler oluşturun
 - [Sağlıklı Sınır Cümlesi Oluşturucu](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=tr): İş, aile, arkadaş ve ilişkiler için suçluluk duymadan nazik sınır cümleleri üretin
@@ -983,7 +983,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Gewichtete Entscheidungsmatrix](https://dopabrain.com/portal/tools/decision-matrix.html?lang=de): Vergleiche komplexe Optionen nach Prioritäten und beende endloses Grübeln klar
 - [Burnout vs. Stress Differenzial-Audit](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=de): Unterscheide akute Überlastung von chronischer Burnout-Erschöpfung mit Erholungs-Fahrplan
 - [60-Sekunden-Mind-Check-in](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=de): Bewerte Energie, Anspannung & Brain Fog in 60s für eine persönliche Tool-Empfehlung + 7-Tage-Serie
-- [Gedanken-Ablage vorm Schlafen & Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=de): Parke nächtliches Grübeln für morgen 10 Uhr und aktiviere ruhiges Einschlafen
+- [Gedanken-Ablage vorm Schlafen & Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=de): Schreibe Sorgen für morgen 10 Uhr auf und stelle dir 90 Sekunden lang Dinge vor, die nichts miteinander zu tun haben
 - [Täglicher Denkspiel-Parcours](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=de): 5–15-Minuten-Spielliste mit lokaler Serie
 - [Früheres-Leben-Geschichtenstudio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=de): Erstelle fiktive Geschichten in fünf Szenen
 - [Gesunde-Grenzen-Skript-Builder](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=de): Erstelle ruhige, schuldfreie Abgrenzungs-Sätze für Job, Familie, Freunde und Partnerschaft
@@ -1072,7 +1072,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Matrice de Décision Pondérée](https://dopabrain.com/portal/tools/decision-matrix.html?lang=fr): Comparez des choix complexes selon vos priorités pondérées pour sortir de l’indécision
 - [Différentiel Burn-out vs Stress](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=fr): Distinguez surcharge passagère et épuisement chronique pour débloquer votre feuille de route
 - [Bilan Mental Quotidien (60s)](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=fr): Évaluez énergie, tension et brouillard mental en 60s pour une prescription d’outils + série locale
-- [Étagère à Soucis du Soir & Cognitive Shuffle Sommeil](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=fr): Déposez vos pensées nocturnes pour demain 10h et apaisez votre mental en 90 secondes
+- [Étagère à Soucis du Soir & Cognitive Shuffle Sommeil](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=fr): Notez vos soucis pour demain 10 h, puis imaginez pendant 90 secondes des choses sans lien entre elles
 - [Circuit quotidien de jeux cérébraux](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=fr): Sélection de 5–15 minutes avec série locale
 - [Studio d’histoires de vies antérieures](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=fr): Créez des récits fictifs en cinq scènes
 - [Générateur de Scripts de Limites Saines](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=fr): Créez des phrases calmes et sans culpabilité pour poser vos limites au travail ou en famille
