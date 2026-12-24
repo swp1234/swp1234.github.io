@@ -55,6 +55,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [오늘의 타로 운세](https://dopabrain.com/daily-tarot/): 메이저 아르카나 22장으로 보는 3장 카드
 - [오라 리딩](https://dopabrain.com/aura-reading/): 열 가지 장면을 골라 만나는 오라 색
 - [만다라트 만들기](https://dopabrain.com/portal/tools/ko/mandala-chart.html): 큰 목표 하나를 64가지 할 일로 나누고 매주 세 가지씩 실천하는 계획표
+- [교실 자리 배치](https://dopabrain.com/portal/tools/ko/seating-chart.html): 조건을 지키면서 자리를 섞고 바로 인쇄하는 자리 바꾸기 도구
 - [에니어그램 테스트](https://dopabrain.com/portal/tools/ko/enneagram-test.html): 27문항으로 보는 9가지 유형과 날개
 - [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
 - [팰월드 서버 설정](https://dopabrain.com/portal/tools/palworld-server-settings.html): INI 생성기, 공식 파라미터·명령어·백업·모드 가이드
@@ -163,6 +164,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Daily Tarot Reading](https://dopabrain.com/daily-tarot/?lang=en): A three-card draw from the 22 Major Arcana
 - [Aura Reading](https://dopabrain.com/aura-reading/?lang=en): Pick ten scenes and get a colour palette
 - [Mandala Chart Maker](https://dopabrain.com/portal/tools/mandala-chart.html): Split one big goal into 64 small actions and do three of them each week
+- [Classroom Seating Chart](https://dopabrain.com/portal/tools/seating-chart.html): Shuffle seats with keep-apart rules, then print the chart
 - [Enneagram Test](https://dopabrain.com/portal/tools/enneagram-test.html): Find your type and wing with 27 questions
 - [K-pop Group Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=en): Group name, stage names, positions and line share in one tap
 - [Palworld Server Settings](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=en): INI generator & admin guide
@@ -273,6 +275,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [每日塔罗占卜](https://dopabrain.com/daily-tarot/?lang=zh): 从22张大阿尔卡那中抽三张
 - [灵气解读](https://dopabrain.com/aura-reading/?lang=zh): 选择十个场景，获得专属色彩
 - [曼陀罗计划表制作](https://dopabrain.com/portal/tools/zh/mandala-chart.html): 把一个大目标拆成64件小事，每周完成三件
+- [教室座位表](https://dopabrain.com/portal/tools/zh/seating-chart.html): 按条件随机排座位，排好就能打印
 - [九型人格测试](https://dopabrain.com/portal/tools/zh/enneagram-test.html): 27题看出你的类型和侧翼
 - [K-pop组合生成器](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=zh): 一键生成组合名、艺名、定位和歌词占比
 - [幻兽帕鲁服务器设置](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=zh): INI 生成器与管理指南
@@ -391,6 +394,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [दैनिक टैरो रीडिंग](https://dopabrain.com/daily-tarot/?lang=hi): 22 मेजर आर्काना में से तीन कार्ड
 - [ऑरा रीडिंग](https://dopabrain.com/aura-reading/?lang=hi): दस दृश्य चुनें और अपना रंग पाएँ
 - [मंडला चार्ट बनाएँ](https://dopabrain.com/portal/tools/hi/mandala-chart.html): एक बड़े लक्ष्य को 64 छोटे कामों में बाँटें और हर हफ़्ते तीन करें
+- [क्लास सीटिंग चार्ट](https://dopabrain.com/portal/tools/hi/seating-chart.html): नियमों के साथ सीटें मिलाएँ और चार्ट प्रिंट करें
 - [एनियाग्राम टेस्ट](https://dopabrain.com/portal/tools/hi/enneagram-test.html): 27 सवालों में अपना टाइप और विंग जानें
 - [K-pop ग्रुप जनरेटर](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=hi): ग्रुप का नाम, स्टेज नाम और पोज़िशन एक टैप में
 - [Palworld सर्वर सेटिंग](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=hi): INI जेनरेटर और एडमिन गाइड
@@ -463,6 +467,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Ежедневное Таро](https://dopabrain.com/daily-tarot/?lang=ru): Расклад из трёх карт, 22 старших аркана
 - [Чтение ауры](https://dopabrain.com/aura-reading/?lang=ru): Выберите десять сцен и получите палитру
 - [Мандала-чарт: таблица целей](https://dopabrain.com/portal/tools/ru/mandala-chart.html): Разбейте большую цель на 64 небольших дела и делайте по три в неделю
+- [Рассадка класса](https://dopabrain.com/portal/tools/ru/seating-chart.html): Рассадите класс случайно, с условиями, и распечатайте план
 - [Тест «Эннеаграмма»](https://dopabrain.com/portal/tools/ru/enneagram-test.html): Ваш тип и крыло за 27 вопросов
 - [Генератор K-pop группы](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ru): Название, сценические имена и позиции одним нажатием
 - [Настройки сервера Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=ru): Генератор INI и руководство
@@ -538,6 +543,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [今日のタロット占い](https://dopabrain.com/daily-tarot/?lang=ja): 大アルカナ22枚から3枚引き
 - [オーラリーディング](https://dopabrain.com/aura-reading/?lang=ja): 10の場面を選んで出会うオーラの色
 - [9×9 目標達成シート作成](https://dopabrain.com/portal/tools/ja/mandala-chart.html): 大きな目標を64の行動に分けて、毎週3つずつ進める計画表
+- [席替えツール](https://dopabrain.com/portal/tools/ja/seating-chart.html): 条件を守って席を決め、そのまま印刷できる座席表メーカー
 - [エニアグラム診断](https://dopabrain.com/portal/tools/ja/enneagram-test.html): 27問でわかる9つのタイプとウイング
 - [K-POPグループメーカー](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ja): グループ名、芸名、ポジションをワンタップで
 - [Palworld サーバー設定](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=ja): INI生成・管理ガイド
@@ -631,6 +637,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Lectura Diaria de Tarot](https://dopabrain.com/daily-tarot/?lang=es): Tirada de tres cartas con los 22 arcanos mayores
 - [Lectura del Aura](https://dopabrain.com/aura-reading/?lang=es): Elige diez escenas y obtén tu paleta
 - [Crear un Mandala Chart](https://dopabrain.com/portal/tools/es/mandala-chart.html): Divide una gran meta en 64 acciones pequeñas y haz tres cada semana
+- [Plano de asientos](https://dopabrain.com/portal/tools/es/seating-chart.html): Sortea los asientos con condiciones e imprime el plano
 - [Test de Eneagrama](https://dopabrain.com/portal/tools/es/enneagram-test.html): Tu tipo y tu ala con 27 preguntas
 - [Generador de grupos de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=es): Nombre, miembros, posiciones y líneas con un toque
 - [Ajustes del servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=es): Generador INI y guía
@@ -722,6 +729,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Leitura Diária de Tarô](https://dopabrain.com/daily-tarot/?lang=pt): Tiragem de três cartas dos 22 arcanos maiores
 - [Leitura de Aura](https://dopabrain.com/aura-reading/?lang=pt): Escolha dez cenas e receba sua paleta
 - [Criar Mandala de Metas](https://dopabrain.com/portal/tools/pt/mandala-chart.html): Divida uma grande meta em 64 ações pequenas e faça três por semana
+- [Mapa de sala](https://dopabrain.com/portal/tools/pt/seating-chart.html): Sorteie os lugares com regras e imprima o mapa
 - [Teste de Eneagrama](https://dopabrain.com/portal/tools/pt/enneagram-test.html): Seu tipo e sua asa em 27 perguntas
 - [Gerador de grupo de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=pt): Nome, integrantes, posições e linhas com um toque
 - [Configurações do servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=pt): Gerador INI e guia
@@ -802,6 +810,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Bacaan Tarot Harian](https://dopabrain.com/daily-tarot/?lang=id): Tiga kartu dari 22 Arkana Mayor
 - [Pembacaan Aura](https://dopabrain.com/aura-reading/?lang=id): Pilih sepuluh adegan dan dapatkan paletmu
 - [Buat Mandala Chart](https://dopabrain.com/portal/tools/id/mandala-chart.html): Pecah satu tujuan besar jadi 64 langkah kecil dan kerjakan tiga tiap minggu
+- [Denah Tempat Duduk Kelas](https://dopabrain.com/portal/tools/id/seating-chart.html): Acak tempat duduk dengan aturan, lalu cetak denahnya
 - [Tes Enneagram](https://dopabrain.com/portal/tools/id/enneagram-test.html): Tipe dan sayap kamu lewat 27 pertanyaan
 - [Generator Grup K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=id): Nama grup, nama panggung, dan posisi sekali ketuk
 - [Pengaturan Server Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=id): Generator INI dan panduan
@@ -881,6 +890,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Günlük Tarot Okuması](https://dopabrain.com/daily-tarot/?lang=tr): 22 Büyük Arkana’dan üç kart
 - [Aura Okuması](https://dopabrain.com/aura-reading/?lang=tr): On sahne seçin, renk paletinizi görün
 - [Mandala Chart Oluştur](https://dopabrain.com/portal/tools/tr/mandala-chart.html): Büyük bir hedefi 64 küçük adıma bölün ve her hafta üçünü yapın
+- [Sınıf Oturma Planı](https://dopabrain.com/portal/tools/tr/seating-chart.html): Kurallara göre oturma planı oluşturun ve yazdırın
 - [Enneagram Testi](https://dopabrain.com/portal/tools/tr/enneagram-test.html): 27 soruda tipiniz ve kanadınız
 - [K-pop Grubu Oluşturucu](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=tr): Grup adı, sahne adları ve pozisyonlar tek dokunuşla
 - [Palworld Sunucu Ayarları](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=tr): INI oluşturucu ve rehber
@@ -953,6 +963,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Tägliche Tarot-Lesung](https://dopabrain.com/daily-tarot/?lang=de): Drei Karten aus den 22 großen Arkana
 - [Aura-Lesung](https://dopabrain.com/aura-reading/?lang=de): Zehn Szenen wählen, Farbpalette erhalten
 - [Mandala-Chart erstellen](https://dopabrain.com/portal/tools/de/mandala-chart.html): Ein großes Ziel in 64 kleine Schritte teilen und jede Woche drei davon tun
+- [Sitzplan für die Klasse](https://dopabrain.com/portal/tools/de/seating-chart.html): Plätze mit Regeln auslosen und den Sitzplan drucken
 - [Enneagramm-Test](https://dopabrain.com/portal/tools/de/enneagram-test.html): Dein Typ und dein Flügel in 27 Fragen
 - [K-pop-Gruppen-Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=de): Gruppenname, Künstlernamen und Positionen mit einem Tipp
 - [Palworld-Servereinstellungen](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=de): INI-Generator und Leitfaden
@@ -1041,6 +1052,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Lecture de Tarot Quotidienne](https://dopabrain.com/daily-tarot/?lang=fr): Tirage de trois cartes parmi les 22 arcanes majeurs
 - [Lecture d'Aura](https://dopabrain.com/aura-reading/?lang=fr): Choisissez dix scènes et obtenez votre palette
 - [Créer un Mandala Chart](https://dopabrain.com/portal/tools/fr/mandala-chart.html): Découpez un grand objectif en 64 petites actions et faites-en trois par semaine
+- [Plan de classe](https://dopabrain.com/portal/tools/fr/seating-chart.html): Tirez les places au sort avec vos règles, puis imprimez
 - [Test Ennéagramme](https://dopabrain.com/portal/tools/fr/enneagram-test.html): Votre type et votre aile en 27 questions
 - [Générateur de groupe de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=fr): Nom, membres, positions et lignes en un clic
 - [Paramètres serveur Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=fr): Générateur INI et guide

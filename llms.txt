@@ -73,6 +73,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 ## Tools
 
 - [Mandala Chart Maker](https://dopabrain.com/portal/tools/mandala-chart.html): Split one big goal into 64 small actions and do three of them each week
+- [Classroom Seating Chart](https://dopabrain.com/portal/tools/seating-chart.html): Shuffle seats with keep-apart rules, then print the chart
 - [Enneagram Test](https://dopabrain.com/portal/tools/enneagram-test.html): Find your type and wing with 27 questions
 - [K-pop Group Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=en): Group name, stage names, positions and line share in one tap
 - [Palworld Server Settings](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=en): INI generator & admin guide
