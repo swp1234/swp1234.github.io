@@ -199,7 +199,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Dopamine Type Quiz: What Keeps You Hooked? 10 Questions](https://dopabrain.com/portal/blog/en/dopamine-type-guide.html)
 - [Emotion Iceberg: Find What’s Under Your Anger](https://dopabrain.com/portal/blog/en/emotion-iceberg-hidden-feelings-test.html)
 - [Emotional Flooding & Overwhelm: 10 Signs, 7 Regulation Skills](https://dopabrain.com/portal/blog/en/emotional-flooding-overwhelm-guide.html)
-- [Emotion Coaching for Parents: Gottman’s 5 Steps](https://dopabrain.com/portal/blog/en/emotional-intelligence-parenting-guide.html)
+- [What to Say When Your Child Is Upset: 8-Question Practice](https://dopabrain.com/portal/blog/en/emotional-intelligence-parenting-guide.html)
 - [Free EQ Test: Discover Your Emotional Intelligence Score](https://dopabrain.com/portal/blog/en/eq-test-emotional-intelligence-quiz.html)
 - [Letter to Your Future Self: Write One in 2 Minutes](https://dopabrain.com/portal/blog/en/future-self-prediction-quiz.html)
 - [HSP Coping Strategies: Make Your Overload Plan + 15 Tips](https://dopabrain.com/portal/blog/en/hsp-coping-strategies-highly-sensitive.html)
@@ -220,9 +220,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Shadow Work Quiz: Find Your Hidden Side (Free)](https://dopabrain.com/portal/blog/en/shadow-work-quiz-guide.html)
 - [Sleep Chronotype Quiz: Lion, Bear, Wolf or Dolphin?](https://dopabrain.com/portal/blog/en/sleep-science.html)
 - [Stress Relief That Fits: Get a 3-Step Plan for Right Now](https://dopabrain.com/portal/blog/en/stress-management-techniques-guide.html)
-- [Toxic Family Dynamics: 10 Patterns and How to Navigate Them](https://dopabrain.com/portal/blog/en/toxic-family-dynamics-guide.html)
+- [Toxic Family? Make a Boundary Script You Can Say Out Loud](https://dopabrain.com/portal/blog/en/toxic-family-dynamics-guide.html)
 - [Fight, Flight, Freeze or Fawn? 8-Question Quiz and Guide](https://dopabrain.com/portal/blog/en/trauma-response-4f-fight-flight-freeze-fawn.html)
-- [Validation Seeking: 10 Signs & 6 Ways to Build Inner Security](https://dopabrain.com/portal/blog/en/validation-seeking-behavior-guide.html)
+- [Do You Seek Validation? 8 Questions Show What You Look For](https://dopabrain.com/portal/blog/en/validation-seeking-behavior-guide.html)
 - [How to Be Vulnerable: What to Say, Word for Word](https://dopabrain.com/portal/blog/en/vulnerability-courage-connection-guide.html)
 - [What Your Favorite Color Says About Your Personality: The Complete Psychology Guide](https://dopabrain.com/portal/blog/en/what-your-favorite-color-says-about-you.html)
 
@@ -489,7 +489,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Студия историй о прошлой жизни](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=ru): Создавайте вымышленные истории из пяти сцен
 - [Конструктор фраз личных границ](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=ru): Создавайте спокойные и вежливые отказы без чувства вины для работы, семьи и отношений
 
-- [Полное дофаминовое меню: 4-этапная нейроперезагрузка от синдрома попкорн-мозга и СДВГ-выгорания](https://dopabrain.com/portal/blog/ru/dopamine-menu-adhd-brain-reset-guide.html)
+- [Дофаминовое меню: вытяните идею вместо ленты](https://dopabrain.com/portal/blog/ru/dopamine-menu-adhd-brain-reset-guide.html)
 - [Генератор случайных чисел для лотереи 6 из 45: шансы и мифы](https://dopabrain.com/portal/blog/ru/lottery-number-guide.html)
 - [Какой вы тип Overthinking? Бесплатный тест на чрезмерное мышление](https://dopabrain.com/portal/blog/ru/overthinker-test-guide.html)
 - [Тест теневой работы: Откройте свой теневой архетип](https://dopabrain.com/portal/blog/ru/shadow-work-quiz-guide.html)
@@ -674,7 +674,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [¿Abuso narcisista o una discusión? 8 frases para saberlo](https://dopabrain.com/portal/blog/es/narcissistic-abuse-signs-recovery.html)
 - [Calmar el sistema nervioso: plan rápido y respiración](https://dopabrain.com/portal/blog/es/nervous-system-regulation-techniques.html)
 - [10 tests de personalidad gratis: ¿cuál es para ti?](https://dopabrain.com/portal/blog/es/personality-tests.html)
-- [Cómo Mejorar la Autoestima: 10 Estrategias Respaldadas por la Ciencia](https://dopabrain.com/portal/blog/es/self-esteem-building-guide.html)
+- [Cómo subir la autoestima: cambia la frase que te dices](https://dopabrain.com/portal/blog/es/self-esteem-building-guide.html)
 - [40 preguntas de trabajo de sombra: saca una al azar](https://dopabrain.com/portal/blog/es/shadow-work-journal-prompts.html)
 - [¿Qué animal eres? Test de 9 preguntas y 12 significados](https://dopabrain.com/portal/blog/es/test-animal-espiritual-guia.html)
 - [Test de Posición K-pop: ¿Cuál sería tu rol en un grupo de K-pop? | Guía Completa](https://dopabrain.com/portal/blog/es/test-posicion-kpop-guia.html)
@@ -988,9 +988,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Früheres-Leben-Geschichtenstudio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=de): Erstelle fiktive Geschichten in fünf Szenen
 - [Gesunde-Grenzen-Skript-Builder](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=de): Erstelle ruhige, schuldfreie Abgrenzungs-Sätze für Job, Familie, Freunde und Partnerschaft
 
-- [Verlassenheitsprobleme: Anzeichen, Ursachen & Wie man heilt](https://dopabrain.com/portal/blog/de/abandonment-issues-attachment-healing.html)
-- [ADHS-Hyperfokus beenden: der Lesezeichen-Trick](https://dopabrain.com/portal/blog/de/adhd-hyperfocus-exit-transition-guide.html)
-- [Brain Fog am Nachmittag lösen: 5 Alltagsursachen & 15-Minuten-Reset (2026)](https://dopabrain.com/portal/blog/de/afternoon-brain-fog-clarity-guide.html)
+- [Verlassensangst: Was tun, wenn keine Antwort kommt?](https://dopabrain.com/portal/blog/de/abandonment-issues-attachment-healing.html)
+- [Hyperfokus beenden: in 5 Minuten sanft herauskommen](https://dopabrain.com/portal/blog/de/adhd-hyperfocus-exit-transition-guide.html)
+- [Nachmittagstief? 5 Fragen zeigen, was jetzt hilft](https://dopabrain.com/portal/blog/de/afternoon-brain-fog-clarity-guide.html)
 - [Blutgruppe und Persönlichkeit: A, B, AB, 0 und wer zusammenpasst](https://dopabrain.com/portal/blog/de/blutgruppen-persoenlichkeit.html)
 - [Doomscrolling stoppen: in 60 Sekunden raus aus dem Feed](https://dopabrain.com/portal/blog/de/doom-scrolling-mental-health-effects.html)
 - [Emotionaler Flashback: Soforthilfe in 6 Schritten](https://dopabrain.com/portal/blog/de/emotional-flashbacks-cptsd.html)
