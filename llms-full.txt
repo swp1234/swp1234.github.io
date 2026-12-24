@@ -538,7 +538,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [バウンダリー会話スクリプト](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=ja): 職場・家族・友人に罪悪感なく穏やかに線を引くフレーズを作成します
 
 - [2048攻略｜コーナー戦略でハイスコアを狙うコツ｜無料](https://dopabrain.com/portal/blog/ja/2048-puzzle-strategy-guide.html)
-- [無料バイオリズム計算機 2026 - 身体・感情・知性の周期を分析](https://dopabrain.com/portal/blog/ja/biorhythm-keisanki.html)
+- [バイオリズムの計算方法：手計算、Excelの式、無料の計算機](https://dopabrain.com/portal/blog/ja/biorhythm-keisanki.html)
 - [思考スタイルテスト：10の選択と採点ルール](https://dopabrain.com/portal/blog/ja/brain-type-test.html)
 - [解離：症状・タイプ・グラウンディング技法完全ガイド](https://dopabrain.com/portal/blog/ja/dissociation-symptoms-grounding.html)
 - [ドーパミンデトックスのやり方：24時間・7日・30日](https://dopabrain.com/portal/blog/ja/dopamine-detox-guide-reset-brain.html)
