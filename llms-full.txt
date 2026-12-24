@@ -192,13 +192,13 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [How to Set Boundaries: Get the Exact Words to Say](https://dopabrain.com/portal/blog/en/boundaries-setting-complete-guide.html)
 - [Carl Jung’s Shadow Self, Explained With a 2-Minute Exercise](https://dopabrain.com/portal/blog/en/carl-jung-shadow-self-explained.html)
 - [Color Personality Test: Which Color Are You? 12 Questions](https://dopabrain.com/portal/blog/en/color-personality-test-guide.html)
-- [10 Most Common Dreams and What They Actually Mean (Psychology Explained)](https://dopabrain.com/portal/blog/en/common-dreams-meaning-guide.html)
+- [What Does My Dream Mean? 10 Common Dreams and a Dream Note](https://dopabrain.com/portal/blog/en/common-dreams-meaning-guide.html)
 - [Stop Comparing Yourself to Others: Turn Envy Into a Plan](https://dopabrain.com/portal/blog/en/comparison-trap-social-media-guide.html)
 - [How to Stop Doomscrolling: a 60-Second Exit You Can Do Now](https://dopabrain.com/portal/blog/en/doom-scrolling-mental-health-effects.html)
 - [Dopamine Detox Plan: Build Your Own 7 Days](https://dopabrain.com/portal/blog/en/dopamine-detox-practical-guide.html)
 - [Dopamine Type Quiz: What Keeps You Hooked? 10 Questions](https://dopabrain.com/portal/blog/en/dopamine-type-guide.html)
 - [Emotion Iceberg: Find What’s Under Your Anger](https://dopabrain.com/portal/blog/en/emotion-iceberg-hidden-feelings-test.html)
-- [Emotional Flooding & Overwhelm: 10 Signs, 7 Regulation Skills](https://dopabrain.com/portal/blog/en/emotional-flooding-overwhelm-guide.html)
+- [Emotional Flooding: 6 Steps When You’re Overwhelmed](https://dopabrain.com/portal/blog/en/emotional-flooding-overwhelm-guide.html)
 - [What to Say When Your Child Is Upset: 8-Question Practice](https://dopabrain.com/portal/blog/en/emotional-intelligence-parenting-guide.html)
 - [EQ Test: 8 Everyday Moments With Answers Explained](https://dopabrain.com/portal/blog/en/eq-test-emotional-intelligence-quiz.html)
 - [Letter to Your Future Self: Write One in 2 Minutes](https://dopabrain.com/portal/blog/en/future-self-prediction-quiz.html)
@@ -208,14 +208,14 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Inner Child Test: Which of the 5 Wounds Fits You?](https://dopabrain.com/portal/blog/en/inner-child-wounds-types.html)
 - [K-Pop Position Test for You and Your Friends](https://dopabrain.com/portal/blog/en/kpop-position-test-which-kpop-role.html)
 - [K-Pop Positions Explained: Chart of Every Role + Quiz](https://dopabrain.com/portal/blog/en/kpop-positions-explained-guide.html)
-- [Best Careers for Your MBTI Type: Complete Career Guide for All 16 Types](https://dopabrain.com/portal/blog/en/mbti-career-guide.html)
+- [MBTI Career Match: Choose 4 Letters, See Work That Fits](https://dopabrain.com/portal/blog/en/mbti-career-guide.html)
 - [MBTI Compatibility: Match Any Two Types, With Chart](https://dopabrain.com/portal/blog/en/mbti-compatibility-guide.html)
 - [Mental Age Test: How Old Is Your Mind? (1 Minute)](https://dopabrain.com/portal/blog/en/mental-age-test-brain-quiz-guide.html)
 - [Nervous Breakdown: What to Do in the Next Hour](https://dopabrain.com/portal/blog/en/nervous-breakdown-signs-recovery.html)
 - [2048 Tips & Strategy Guide - Beat Your High Score (Free)](https://dopabrain.com/portal/blog/en/number-puzzle-2048-tips.html)
 - [Past Life Calculator by Date of Birth (Free)](https://dopabrain.com/portal/blog/en/past-life-calculator-birthday.html)
 - [Daily Routine Planner: Get Your Schedule in 30 Seconds](https://dopabrain.com/portal/blog/en/routine-planner-guide.html)
-- [10 Science-Backed Ways to Build Self-Esteem](https://dopabrain.com/portal/blog/en/self-esteem-building-guide.html)
+- [How to Build Self-Esteem: Answer Your Inner Critic](https://dopabrain.com/portal/blog/en/self-esteem-building-guide.html)
 - [40 Shadow Work Journal Prompts: Draw One at a Time](https://dopabrain.com/portal/blog/en/shadow-work-journal-prompts.html)
 - [Shadow Work Quiz: Find Your Hidden Side (Free)](https://dopabrain.com/portal/blog/en/shadow-work-quiz-guide.html)
 - [Sleep Chronotype Quiz: Lion, Bear, Wolf or Dolphin?](https://dopabrain.com/portal/blog/en/sleep-science.html)
@@ -224,7 +224,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Fight, Flight, Freeze or Fawn? 8-Question Quiz and Guide](https://dopabrain.com/portal/blog/en/trauma-response-4f-fight-flight-freeze-fawn.html)
 - [Do You Seek Validation? 8 Questions Show What You Look For](https://dopabrain.com/portal/blog/en/validation-seeking-behavior-guide.html)
 - [How to Be Vulnerable: What to Say, Word for Word](https://dopabrain.com/portal/blog/en/vulnerability-courage-connection-guide.html)
-- [What Your Favorite Color Says About Your Personality: The Complete Psychology Guide](https://dopabrain.com/portal/blog/en/what-your-favorite-color-says-about-you.html)
+- [What Does Your Favorite Color Say About You? Pick One](https://dopabrain.com/portal/blog/en/what-your-favorite-color-says-about-you.html)
 
 ## 中文
 
@@ -666,7 +666,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Detox de dopamina: arma tu plan y qué dice la ciencia](https://dopabrain.com/portal/blog/es/dopamine-detox-guide-reset-brain.html)
 - [Iceberg emocional: descubre qué hay debajo de tu enfado](https://dopabrain.com/portal/blog/es/emotion-iceberg-emociones-ocultas.html)
 - [Regulación emocional: respira 1 minuto y elige una tarjeta](https://dopabrain.com/portal/blog/es/emotional-regulation-techniques.html)
-- [EQ vs IQ: ¿Qué importa más? La ciencia detrás de ambos](https://dopabrain.com/portal/blog/es/eq-vs-iq-which-matters-more.html)
+- [EQ o CI: ¿qué ayuda más? 8 situaciones para probar](https://dopabrain.com/portal/blog/es/eq-vs-iq-which-matters-more.html)
 - [Compatibilidad MBTI: elige dos tipos y mira la tabla](https://dopabrain.com/portal/blog/es/guia-compatibilidad-mbti.html)
 - [PAS: crea tu plan contra la sobrecarga y 15 estrategias](https://dopabrain.com/portal/blog/es/hsp-coping-strategies-highly-sensitive.html)
 - [Tarot diario gratis: carta del día, 3 cartas, sí o no](https://dopabrain.com/portal/blog/es/lectura-tarot-diario-guia.html)
@@ -840,7 +840,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Flashback Emosional: 6 Langkah Menenangkan Diri Sekarang](https://dopabrain.com/portal/blog/id/emotional-flashbacks-cptsd.html)
 - [Regulasi Emosi: Napas 1 Menit dan 12 Kartu Penenang](https://dopabrain.com/portal/blog/id/emotional-regulation-techniques.html)
 - [Tes EQ: 8 Situasi Sehari-hari dan Penjelasannya](https://dopabrain.com/portal/blog/id/eq-test-emotional-intelligence-quiz.html)
-- [EQ vs IQ: Mana yang Lebih Penting? Sains di Balik Keduanya](https://dopabrain.com/portal/blog/id/eq-vs-iq-which-matters-more.html)
+- [EQ atau IQ: Mana yang Lebih Membantu? 8 Situasi](https://dopabrain.com/portal/blog/id/eq-vs-iq-which-matters-more.html)
 - [Kocok Arisan Online: Undi Nama atau Nomor Secara Acak](https://dopabrain.com/portal/blog/id/lottery-number-guide.html)
 - [RSD: Kenapa Penolakan Terasa Sesakit Ini? 6 Langkah Dulu](https://dopabrain.com/portal/blog/id/rejection-sensitivity-dysphoria.html)
 
@@ -915,7 +915,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Geçmiş Yaşam Hikâye Stüdyosu](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=tr): Beş sahnelik kurgu hikâyeler oluşturun
 - [Sağlıklı Sınır Cümlesi Oluşturucu](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=tr): İş, aile, arkadaş ve ilişkiler için suçluluk duymadan nazik sınır cümleleri üretin
 
-- [15 Bilişsel Çarpıtma: Eksiksiz Liste ve Onlara Nasıl Meydan Okunur (BDT Rehberi)](https://dopabrain.com/portal/blog/tr/cognitive-distortions-list.html)
+- [15 bilişsel çarpıtma: liste, örnekler ve test](https://dopabrain.com/portal/blog/tr/cognitive-distortions-list.html)
 
 ## Deutsch
 
@@ -995,7 +995,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Doomscrolling stoppen: in 60 Sekunden raus aus dem Feed](https://dopabrain.com/portal/blog/de/doom-scrolling-mental-health-effects.html)
 - [Emotionaler Flashback: Soforthilfe in 6 Schritten](https://dopabrain.com/portal/blog/de/emotional-flashbacks-cptsd.html)
 - [Emotionsregulation: 1 Minute atmen und 12 Skill-Karten](https://dopabrain.com/portal/blog/de/emotional-regulation-techniques.html)
-- [Emotionale Trigger verstehen und ruhiger reagieren](https://dopabrain.com/portal/blog/de/emotional-triggers-understanding.html)
+- [Emotionale Trigger erkennen: Notiz in einer Minute](https://dopabrain.com/portal/blog/de/emotional-triggers-understanding.html)
 - [Gaslighting oder nur ein Streit? 8 Sätze im Test](https://dopabrain.com/portal/blog/de/gaslighting-signs-recovery-guide.html)
 - [Gehirntyp-Test: Wie denken Sie? 10 Fragen, sofort Ergebnis](https://dopabrain.com/portal/blog/de/gehirn-typ-test.html)
 - [Gehirnjogging kostenlos: 5 Übungen und 9 Spiele ohne Anmeldung](https://dopabrain.com/portal/blog/de/gehirnjogging-kostenlos-online.html)
@@ -1078,7 +1078,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Générateur de Scripts de Limites Saines](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=fr): Créez des phrases calmes et sans culpabilité pour poser vos limites au travail ou en famille
 
 - [Style d’attachement : test gratuit en 8 questions](https://dopabrain.com/portal/blog/fr/attachment-style-test-quiz.html)
-- [Analyse de Personnalité par Groupe Sanguin : Guide Complet A, B, O, AB](https://dopabrain.com/portal/blog/fr/blood-type-personality.html)
+- [Groupe sanguin : personnalité, couple et enfants](https://dopabrain.com/portal/blog/fr/blood-type-personality.html)
 - [15 distorsions cognitives : liste, exemples et quiz](https://dopabrain.com/portal/blog/fr/cognitive-distortions-list.html)
 - [Dissociation : symptômes et exercice 5-4-3-2-1 guidé](https://dopabrain.com/portal/blog/fr/dissociation-symptoms-grounding.html)
 - [Quel est votre type de dopamine ? Test en 10 questions](https://dopabrain.com/portal/blog/fr/dopamine-type-guide.html)
