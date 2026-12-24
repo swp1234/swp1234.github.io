@@ -1,5 +1,5 @@
 // 루트 도메인 - Service Worker
-const CACHE_NAME = 'root-domain-v40-home-redesign-d';
+const CACHE_NAME = 'root-domain-v41-home-redesign-d';
 const urlsToCache = [
     './',
     './index.html',
