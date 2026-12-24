@@ -341,6 +341,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [喜欢的颜色代表什么性格？10种颜色测试（红、蓝、黑、紫）](https://dopabrain.com/portal/blog/zh/what-your-favorite-color-says-about-you.html)
 - [星座配对表：输入两人生日，查询十二星座配对](https://dopabrain.com/portal/blog/zh/zodiac-compatibility-guide.html)
 - [记忆力测试（免费在线）：数字、图片、词语小游戏](https://dopabrain.com/portal/blog/zh/memory-test.html)
+- [2026年免费在线小游戏推荐：8款浏览器就能玩，无需下载](https://dopabrain.com/portal/blog/zh/browser-games.html)
 - [舒尔特方格在线测试（免费）：3×3到6×6专注力训练](https://dopabrain.com/portal/blog/zh/schulte-grid-test.html)
 - [睡眠时间计算器（在线）：算几点睡、睡了几个小时](https://dopabrain.com/portal/blog/zh/sleep-calculator.html)
 - [手速测试器10秒（CPS在线测试）：手机电脑都能用](https://dopabrain.com/portal/blog/zh/click-speed-test.html)
