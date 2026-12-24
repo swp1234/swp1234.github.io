@@ -54,6 +54,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [로또 번호 뽑기](https://dopabrain.com/lottery/): 1~45 중 무작위 6개. 당첨 예측이 아닙니다
 - [오늘의 타로 운세](https://dopabrain.com/daily-tarot/): 메이저 아르카나 22장으로 보는 3장 카드
 - [오라 리딩](https://dopabrain.com/aura-reading/): 열 가지 장면을 골라 만나는 오라 색
+- [만다라트 만들기](https://dopabrain.com/portal/tools/ko/mandala-chart.html): 큰 목표 하나를 64가지 할 일로 나누고 매주 세 가지씩 실천하는 계획표
 - [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
 - [팰월드 서버 설정](https://dopabrain.com/portal/tools/palworld-server-settings.html): INI 생성기, 공식 파라미터·명령어·백업·모드 가이드
 - [팰월드 서버 문제 해결기](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html): 접속·세이브·설정·모드·렉 우선순위 복구 절차
@@ -155,6 +156,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Random Number Picker 6/45](https://dopabrain.com/lottery/?lang=en): Six random numbers from 1 to 45, no prediction
 - [Daily Tarot Reading](https://dopabrain.com/daily-tarot/?lang=en): A three-card draw from the 22 Major Arcana
 - [Aura Reading](https://dopabrain.com/aura-reading/?lang=en): Pick ten scenes and get a colour palette
+- [Mandala Chart Maker](https://dopabrain.com/portal/tools/mandala-chart.html): Split one big goal into 64 small actions and do three of them each week
 - [K-pop Group Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=en): Group name, stage names, positions and line share in one tap
 - [Palworld Server Settings](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=en): INI generator & admin guide
 - [Palworld Server Troubleshooter](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=en): Connection, save, mod & lag recovery
@@ -263,6 +265,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [6/45随机选号](https://dopabrain.com/lottery/?lang=zh): 从1到45随机选6个数，不做预测
 - [每日塔罗占卜](https://dopabrain.com/daily-tarot/?lang=zh): 从22张大阿尔卡那中抽三张
 - [灵气解读](https://dopabrain.com/aura-reading/?lang=zh): 选择十个场景，获得专属色彩
+- [曼陀罗计划表制作](https://dopabrain.com/portal/tools/zh/mandala-chart.html): 把一个大目标拆成64件小事，每周完成三件
 - [K-pop组合生成器](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=zh): 一键生成组合名、艺名、定位和歌词占比
 - [幻兽帕鲁服务器设置](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=zh): INI 生成器与管理指南
 - [幻兽帕鲁服务器故障排除](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=zh): 连接、存档、模组与延迟恢复
@@ -376,6 +379,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [6/45 रैंडम नंबर पिकर](https://dopabrain.com/lottery/?lang=hi): 1 से 45 में छह रैंडम नंबर, कोई भविष्यवाणी नहीं
 - [दैनिक टैरो रीडिंग](https://dopabrain.com/daily-tarot/?lang=hi): 22 मेजर आर्काना में से तीन कार्ड
 - [ऑरा रीडिंग](https://dopabrain.com/aura-reading/?lang=hi): दस दृश्य चुनें और अपना रंग पाएँ
+- [मंडला चार्ट बनाएँ](https://dopabrain.com/portal/tools/hi/mandala-chart.html): एक बड़े लक्ष्य को 64 छोटे कामों में बाँटें और हर हफ़्ते तीन करें
 - [K-pop ग्रुप जनरेटर](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=hi): ग्रुप का नाम, स्टेज नाम और पोज़िशन एक टैप में
 - [Palworld सर्वर सेटिंग](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=hi): INI जेनरेटर और एडमिन गाइड
 - [Palworld सर्वर समस्या निवारक](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=hi): कनेक्शन, सेव, मॉड और लैग
@@ -446,6 +450,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Случайные числа 6/45](https://dopabrain.com/lottery/?lang=ru): Шесть случайных чисел от 1 до 45, без прогнозов
 - [Ежедневное Таро](https://dopabrain.com/daily-tarot/?lang=ru): Расклад из трёх карт, 22 старших аркана
 - [Чтение ауры](https://dopabrain.com/aura-reading/?lang=ru): Выберите десять сцен и получите палитру
+- [Мандала-чарт: таблица целей](https://dopabrain.com/portal/tools/ru/mandala-chart.html): Разбейте большую цель на 64 небольших дела и делайте по три в неделю
 - [Генератор K-pop группы](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ru): Название, сценические имена и позиции одним нажатием
 - [Настройки сервера Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=ru): Генератор INI и руководство
 - [Диагностика сервера Palworld](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=ru): Подключение, сохранения, моды и лаги
@@ -519,6 +524,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [6/45 ランダム数字](https://dopabrain.com/lottery/?lang=ja): 1〜45から6個を無作為に選択。予想ではありません
 - [今日のタロット占い](https://dopabrain.com/daily-tarot/?lang=ja): 大アルカナ22枚から3枚引き
 - [オーラリーディング](https://dopabrain.com/aura-reading/?lang=ja): 10の場面を選んで出会うオーラの色
+- [9×9 目標達成シート作成](https://dopabrain.com/portal/tools/ja/mandala-chart.html): 大きな目標を64の行動に分けて、毎週3つずつ進める計画表
 - [K-POPグループメーカー](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ja): グループ名、芸名、ポジションをワンタップで
 - [Palworld サーバー設定](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=ja): INI生成・管理ガイド
 - [Palworld サーバートラブル診断](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=ja): 接続・セーブ・MOD・ラグ復旧
@@ -606,6 +612,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Números al azar 6/45](https://dopabrain.com/lottery/?lang=es): Seis números al azar del 1 al 45, sin predicción
 - [Lectura Diaria de Tarot](https://dopabrain.com/daily-tarot/?lang=es): Tirada de tres cartas con los 22 arcanos mayores
 - [Lectura del Aura](https://dopabrain.com/aura-reading/?lang=es): Elige diez escenas y obtén tu paleta
+- [Crear un Mandala Chart](https://dopabrain.com/portal/tools/es/mandala-chart.html): Divide una gran meta en 64 acciones pequeñas y haz tres cada semana
 - [Generador de grupos de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=es): Nombre, miembros, posiciones y líneas con un toque
 - [Ajustes del servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=es): Generador INI y guía
 - [Diagnóstico del servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=es): Conexión, guardado, mods y lag
@@ -695,6 +702,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Números aleatórios 6/45](https://dopabrain.com/lottery/?lang=pt): Seis números aleatórios de 1 a 45, sem previsão
 - [Leitura Diária de Tarô](https://dopabrain.com/daily-tarot/?lang=pt): Tiragem de três cartas dos 22 arcanos maiores
 - [Leitura de Aura](https://dopabrain.com/aura-reading/?lang=pt): Escolha dez cenas e receba sua paleta
+- [Criar Mandala de Metas](https://dopabrain.com/portal/tools/pt/mandala-chart.html): Divida uma grande meta em 64 ações pequenas e faça três por semana
 - [Gerador de grupo de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=pt): Nome, integrantes, posições e linhas com um toque
 - [Configurações do servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=pt): Gerador INI e guia
 - [Diagnóstico do servidor Palworld](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=pt): Conexão, saves, mods e lag
@@ -773,6 +781,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Pemilih angka acak 6/45](https://dopabrain.com/lottery/?lang=id): Enam angka acak dari 1 sampai 45, bukan prediksi
 - [Bacaan Tarot Harian](https://dopabrain.com/daily-tarot/?lang=id): Tiga kartu dari 22 Arkana Mayor
 - [Pembacaan Aura](https://dopabrain.com/aura-reading/?lang=id): Pilih sepuluh adegan dan dapatkan paletmu
+- [Buat Mandala Chart](https://dopabrain.com/portal/tools/id/mandala-chart.html): Pecah satu tujuan besar jadi 64 langkah kecil dan kerjakan tiga tiap minggu
 - [Generator Grup K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=id): Nama grup, nama panggung, dan posisi sekali ketuk
 - [Pengaturan Server Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=id): Generator INI dan panduan
 - [Pemecah Masalah Server Palworld](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=id): Koneksi, save, mod, dan lag
@@ -850,6 +859,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [6/45 rastgele sayı](https://dopabrain.com/lottery/?lang=tr): 1–45 arası altı rastgele sayı, tahmin değil
 - [Günlük Tarot Okuması](https://dopabrain.com/daily-tarot/?lang=tr): 22 Büyük Arkana’dan üç kart
 - [Aura Okuması](https://dopabrain.com/aura-reading/?lang=tr): On sahne seçin, renk paletinizi görün
+- [Mandala Chart Oluştur](https://dopabrain.com/portal/tools/tr/mandala-chart.html): Büyük bir hedefi 64 küçük adıma bölün ve her hafta üçünü yapın
 - [K-pop Grubu Oluşturucu](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=tr): Grup adı, sahne adları ve pozisyonlar tek dokunuşla
 - [Palworld Sunucu Ayarları](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=tr): INI oluşturucu ve rehber
 - [Palworld Sunucu Sorun Giderici](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=tr): Bağlantı, kayıt, mod ve gecikme
@@ -920,6 +930,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Zufallszahlen 6/45](https://dopabrain.com/lottery/?lang=de): Sechs Zufallszahlen von 1 bis 45, keine Vorhersage
 - [Tägliche Tarot-Lesung](https://dopabrain.com/daily-tarot/?lang=de): Drei Karten aus den 22 großen Arkana
 - [Aura-Lesung](https://dopabrain.com/aura-reading/?lang=de): Zehn Szenen wählen, Farbpalette erhalten
+- [Mandala-Chart erstellen](https://dopabrain.com/portal/tools/de/mandala-chart.html): Ein großes Ziel in 64 kleine Schritte teilen und jede Woche drei davon tun
 - [K-pop-Gruppen-Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=de): Gruppenname, Künstlernamen und Positionen mit einem Tipp
 - [Palworld-Servereinstellungen](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=de): INI-Generator und Leitfaden
 - [Palworld-Server-Fehlerdiagnose](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=de): Verbindung, Spielstand, Mods und Lag
@@ -1006,6 +1017,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Numéros aléatoires 6/45](https://dopabrain.com/lottery/?lang=fr): Six nombres au hasard de 1 à 45, sans prédiction
 - [Lecture de Tarot Quotidienne](https://dopabrain.com/daily-tarot/?lang=fr): Tirage de trois cartes parmi les 22 arcanes majeurs
 - [Lecture d'Aura](https://dopabrain.com/aura-reading/?lang=fr): Choisissez dix scènes et obtenez votre palette
+- [Créer un Mandala Chart](https://dopabrain.com/portal/tools/fr/mandala-chart.html): Découpez un grand objectif en 64 petites actions et faites-en trois par semaine
 - [Générateur de groupe de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=fr): Nom, membres, positions et lignes en un clic
 - [Paramètres serveur Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=fr): Générateur INI et guide
 - [Dépannage serveur Palworld](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=fr): Connexion, sauvegarde, mods et latence
