@@ -76,6 +76,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [감정 관리 방법: 4단계와 일상 실천법](https://dopabrain.com/portal/blog/emotion-management-guide.html)
 - [HSP(고감수성자) 완벽 가이드 2026 | 나도 HSP일까?](https://dopabrain.com/portal/blog/hsp-guide.html)
 - [두뇌 훈련 게임 추천 10가지 | 설치 없이 무료로](https://dopabrain.com/portal/blog/ko/2026-brain-training-top-10.html)
+- [팰월드 서버 접속 안 될 때: 접속 실패·목록에 안 보임 해결 순서](https://dopabrain.com/portal/blog/ko/palworld-server-connection-guide.html)
 - [오라 리딩 테스트: 나의 에너지 색상은? 8가지 오라 완벽 가이드](https://dopabrain.com/portal/blog/ko/aura-reading-energy-test.html)
 - [혈액형별 성격 총정리: A, B, O, AB형 완벽 가이드](https://dopabrain.com/portal/blog/ko/blood-type-personality-guide.html)
 - [칼 융의 그림자 자아란? 무의식을 이해하는 완벽 가이드](https://dopabrain.com/portal/blog/ko/carl-jung-shadow-self-explained.html)
@@ -274,7 +275,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [前世故事工作室](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=zh): 创作并收藏五幕虚构时代故事
 - [健康边界话术生成器](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=zh): 针对职场、家庭、亲密关系生成温和坚定的无愧疚拒绝模板
 
-- [2048游戏攻略：高分技巧与策略完全指南](https://dopabrain.com/portal/blog/zh/2048-strategy-guide.html)
+- [2048游戏攻略：角落法、滑动顺序和死局怎么救](https://dopabrain.com/portal/blog/zh/2048-strategy-guide.html)
 - [依恋风格测验指南：焦虑型、回避型、安全型还是混乱型？](https://dopabrain.com/portal/blog/zh/attachment-style-quiz-guide.html)
 - [回避型依恋恋爱指南：为什么害怕亲密以及如何疗愈](https://dopabrain.com/portal/blog/zh/avoidant-attachment-dating-guide.html)
 - [血型性格分析：A型、B型、O型、AB型完全指南](https://dopabrain.com/portal/blog/zh/blood-type-personality-analysis.html)
@@ -298,8 +299,8 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [HSP高敏感自我观察：研究边界与下一步](https://dopabrain.com/portal/blog/zh/hsp-test-guide.html)
 - [过度警觉：征兆、创伤联系及如何平静神经系统](https://dopabrain.com/portal/blog/zh/hypervigilance-trauma-signs-coping.html)
 - [内在小孩测试：发现您的内在小孩原型（免费2026）](https://dopabrain.com/portal/blog/zh/inner-child-test-quiz-guide.html)
-- [彩票号码生成器完全指南 - 智能选号策略与技巧 2026](https://dopabrain.com/portal/blog/zh/lottery-number-guide.html)
-- [适应不良的白日梦 (MD): 症状、原因及解决方法 2026](https://dopabrain.com/portal/blog/zh/maladaptive-daydreaming-signs-test.html)
+- [双色球、大乐透随机选号器：在线机选与概率说明](https://dopabrain.com/portal/blog/zh/lottery-number-guide.html)
+- [白日梦停不下来？非适应性白日梦的8个信号与自测](https://dopabrain.com/portal/blog/zh/maladaptive-daydreaming-signs-test.html)
 - [MBTI性格类型职业指南：找到最适合你的工作 2026](https://dopabrain.com/portal/blog/zh/mbti-career-guide.html)
 - [MBTI城市测试：8个旅行情景如何匹配16座城市](https://dopabrain.com/portal/blog/zh/mbti-city-chengshi-xingge.html)
 - [MBTI恋爱配对指南｜16种人格的完美匹配](https://dopabrain.com/portal/blog/zh/mbti-compatibility.html)
@@ -314,7 +315,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [阴影工作测试：发现你的阴影原型](https://dopabrain.com/portal/blog/zh/shadow-work-quiz-guide.html)
 - [贪吃蛇游戏攻略 - 经典贪吃蛇高分技巧与策略 2026](https://dopabrain.com/portal/blog/zh/snake-game-guide.html)
 - [守护灵兽测试指南：发现你的精神动物与性格](https://dopabrain.com/portal/blog/zh/spirit-animal-personality-guide.html)
-- [压力测试｜免费在线心理压力自测](https://dopabrain.com/portal/blog/zh/stress-test.html)
+- [压力测试｜免费在线心理压力自测（15题，约3分钟）](https://dopabrain.com/portal/blog/zh/stress-test.html)
 - [创伤反应类型测试：战斗、逃跑、冻结、讨好](https://dopabrain.com/portal/blog/zh/trauma-response-test-guide.html)
 - [你最喜欢的颜色可能反映什么？颜色心理学指南](https://dopabrain.com/portal/blog/zh/what-your-favorite-color-says-about-you.html)
 - [十二星座配对准吗？传统元素、研究证据与关系对话](https://dopabrain.com/portal/blog/zh/zodiac-compatibility-guide.html)
