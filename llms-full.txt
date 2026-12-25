@@ -58,6 +58,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [교실 자리 배치](https://dopabrain.com/portal/tools/ko/seating-chart.html): 조건을 지키면서 자리를 섞고 바로 인쇄하는 자리 바꾸기 도구
 - [동그란 하루 계획표](https://dopabrain.com/portal/tools/ko/day-circle.html): 방학 생활계획표를 동그랗게 그려서 인쇄하는 도구
 - [2027 연차 계산기](https://dopabrain.com/portal/tools/ko/leave-planner.html): 연차를 어디에 붙이면 가장 길게 쉬는지 찾아 주는 도구
+- [반장선거 연설문 만들기](https://dopabrain.com/portal/tools/ko/class-election.html): 중고등학교 반장, 회장 선거 공약과 연설문을 만드는 도구
 - [에니어그램 테스트](https://dopabrain.com/portal/tools/ko/enneagram-test.html): 27문항으로 보는 9가지 유형과 날개
 - [퍼스널 컬러 자가 진단](https://dopabrain.com/portal/tools/ko/personal-color.html): 두 색을 번갈아 비교하며 12가지 타입 중 나와 가까운 쪽을 찾는 테스트
 - [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
