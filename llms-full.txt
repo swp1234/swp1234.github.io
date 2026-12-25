@@ -56,6 +56,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [오라 색깔 테스트](https://dopabrain.com/aura-reading/): 열 가지 장면을 골라 만나는 오라 색
 - [만다라트 만들기](https://dopabrain.com/portal/tools/ko/mandala-chart.html): 큰 목표 하나를 64가지 할 일로 나누고 매주 세 가지씩 실천하는 계획표
 - [교실 자리 배치](https://dopabrain.com/portal/tools/ko/seating-chart.html): 조건을 지키면서 자리를 섞고 바로 인쇄하는 자리 바꾸기 도구
+- [동그란 하루 계획표](https://dopabrain.com/portal/tools/ko/day-circle.html): 방학 생활계획표를 동그랗게 그려서 인쇄하는 도구
 - [에니어그램 테스트](https://dopabrain.com/portal/tools/ko/enneagram-test.html): 27문항으로 보는 9가지 유형과 날개
 - [퍼스널 컬러 자가 진단](https://dopabrain.com/portal/tools/ko/personal-color.html): 두 색을 번갈아 비교하며 12가지 타입 중 나와 가까운 쪽을 찾는 테스트
 - [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
@@ -166,6 +167,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Aura Color Test](https://dopabrain.com/aura-reading/?lang=en): Pick ten scenes and get a colour palette
 - [Mandala Chart Maker](https://dopabrain.com/portal/tools/mandala-chart.html): Split one big goal into 64 small actions and do three of them each week
 - [Classroom Seating Chart](https://dopabrain.com/portal/tools/seating-chart.html): Shuffle seats with keep-apart rules, then print the chart
+- [Day Circle Planner](https://dopabrain.com/portal/tools/day-circle.html): Turn your day into a 24-hour circle or two clock faces and print it
 - [Enneagram Test](https://dopabrain.com/portal/tools/enneagram-test.html): Find your type and wing with 27 questions
 - [Personal Color Test](https://dopabrain.com/portal/tools/personal-color.html): Compare two colors at a time and find your closest season out of 12 types
 - [K-pop Group Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=en): Group name, stage names, positions and line share in one tap
@@ -278,6 +280,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [灵气颜色测试](https://dopabrain.com/aura-reading/?lang=zh): 选择十个场景，获得专属色彩
 - [曼陀罗计划表制作](https://dopabrain.com/portal/tools/zh/mandala-chart.html): 把一个大目标拆成64件小事，每周完成三件
 - [教室座位表](https://dopabrain.com/portal/tools/zh/seating-chart.html): 按条件随机排座位，排好就能打印
+- [24小时时间饼图](https://dopabrain.com/portal/tools/zh/day-circle.html): 把一天画成圆形作息时间表，可以打印
 - [九型人格测试](https://dopabrain.com/portal/tools/zh/enneagram-test.html): 27题看出你的类型和侧翼
 - [K-pop组合生成器](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=zh): 一键生成组合名、艺名、定位和歌词占比
 - [幻兽帕鲁服务器设置](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=zh): INI 生成器与管理指南
@@ -547,6 +550,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [オーラ診断](https://dopabrain.com/aura-reading/?lang=ja): 10の場面を選んで出会うオーラの色
 - [9×9 目標達成シート作成](https://dopabrain.com/portal/tools/ja/mandala-chart.html): 大きな目標を64の行動に分けて、毎週3つずつ進める計画表
 - [席替えツール](https://dopabrain.com/portal/tools/ja/seating-chart.html): 条件を守って席を決め、そのまま印刷できる座席表メーカー
+- [1日のスケジュール円グラフ](https://dopabrain.com/portal/tools/ja/day-circle.html): 1日の予定を円グラフや時計の形にして印刷できる
 - [エニアグラム診断](https://dopabrain.com/portal/tools/ja/enneagram-test.html): 27問でわかる9つのタイプとウイング
 - [パーソナルカラー診断](https://dopabrain.com/portal/tools/ja/personal-color.html): 2色を見比べて、12タイプの中から自分に近い色を見つけるテスト
 - [K-POPグループメーカー](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ja): グループ名、芸名、ポジションをワンタップで
