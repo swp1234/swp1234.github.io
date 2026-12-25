@@ -62,6 +62,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [에니어그램 테스트](https://dopabrain.com/portal/tools/ko/enneagram-test.html): 27문항으로 보는 9가지 유형과 날개
 - [퍼스널 컬러 자가 진단](https://dopabrain.com/portal/tools/ko/personal-color.html): 두 색을 번갈아 비교하며 12가지 타입 중 나와 가까운 쪽을 찾는 테스트
 - [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
+- [좀보이드 서버 설정 검사](https://dopabrain.com/portal/tools/ko/zomboid-server-check.html): 서버가 종료되거나 설정과 모드가 적용되지 않는 원인을 찾는 도구
 - [팰월드 서버 설정](https://dopabrain.com/portal/tools/palworld-server-settings.html): INI 생성기, 공식 파라미터·명령어·백업·모드 가이드
 - [팰월드 서버 문제 해결기](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html): 접속·세이브·설정·모드·렉 우선순위 복구 절차
 - [팰월드 거점 배치 플래너](https://dopabrain.com/portal/tools/palworld-base-planner.html): 목표·작업 팰 수·병목에 맞춘 역할과 생산 구역 배치
@@ -285,6 +286,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [24小时时间饼图](https://dopabrain.com/portal/tools/zh/day-circle.html): 把一天画成圆形作息时间表，可以打印
 - [九型人格测试](https://dopabrain.com/portal/tools/zh/enneagram-test.html): 27题看出你的类型和侧翼
 - [K-pop组合生成器](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=zh): 一键生成组合名、艺名、定位和歌词占比
+- [僵尸毁灭工程 服务器设置检查](https://dopabrain.com/portal/tools/zh/zomboid-server-check.html): 查找服务器无法启动、设置或模组不生效的原因
 - [幻兽帕鲁服务器设置](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=zh): INI 生成器与管理指南
 - [幻兽帕鲁服务器故障排除](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=zh): 连接、存档、模组与延迟恢复
 - [幻兽帕鲁据点规划器](https://dopabrain.com/portal/tools/palworld-base-planner.html?lang=zh): 工作角色与生产布局
@@ -557,6 +559,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [エニアグラム診断](https://dopabrain.com/portal/tools/ja/enneagram-test.html): 27問でわかる9つのタイプとウイング
 - [パーソナルカラー診断](https://dopabrain.com/portal/tools/ja/personal-color.html): 2色を見比べて、12タイプの中から自分に近い色を見つけるテスト
 - [K-POPグループメーカー](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ja): グループ名、芸名、ポジションをワンタップで
+- [ゾンボイド サーバー設定チェック](https://dopabrain.com/portal/tools/ja/zomboid-server-check.html): サーバーが停止する、設定やMODが反映されない原因を調べるツール
 - [Palworld サーバー設定](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=ja): INI生成・管理ガイド
 - [Palworld サーバートラブル診断](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=ja): 接続・セーブ・MOD・ラグ復旧
 - [Palworld 拠点プランナー](https://dopabrain.com/portal/tools/palworld-base-planner.html?lang=ja): 作業役割と生産レイアウト
