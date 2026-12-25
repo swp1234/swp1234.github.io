@@ -189,7 +189,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Past Life Story Studio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=en): Compose and collect fictional five-scene era stories
 - [Healthy Boundary Script Builder](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=en): Generate calm, guilt-free boundary scripts across work, family, friends & dating scenarios
 
-- [What Animal Are You? 9-Question Quiz and 12 Meanings](https://dopabrain.com/portal/blog/en/animal-personality-test-guide.html)
+- [What Animal Are You? Free Personality Test: 12 Animal Archetypes](https://dopabrain.com/portal/blog/en/animal-personality-test-guide.html)
 - [Avoidant Attachment: Ask for Space Without Disappearing](https://dopabrain.com/portal/blog/en/avoidant-attachment-healing-guide.html)
 - [Blood Type Personality Test — Your A/B/AB/O Traits](https://dopabrain.com/portal/blog/en/blood-type-personality-guide.html)
 - [How to Set Boundaries: Get the Exact Words to Say](https://dopabrain.com/portal/blog/en/boundaries-setting-complete-guide.html)
@@ -303,10 +303,10 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 - [2048游戏攻略：角落法、滑动顺序和死局怎么救](https://dopabrain.com/portal/blog/zh/2048-strategy-guide.html)
 - [依恋类型测试（免费8题）：安全型、焦虑型、回避型、混乱型](https://dopabrain.com/portal/blog/zh/attachment-style-quiz-guide.html)
-- [和回避型怎么相处：冷淡、断联怎么办，附聊天话术](https://dopabrain.com/portal/blog/zh/avoidant-attachment-dating-guide.html)
-- [血型性格与配对，附父母和孩子血型对照表](https://dopabrain.com/portal/blog/zh/blood-type-personality-analysis.html)
+- [回避型依恋恋爱指南：为什么害怕亲密、怎么相处，附聊天话术](https://dopabrain.com/portal/blog/zh/avoidant-attachment-dating-guide.html)
+- [血型性格分析：A型、B型、O型、AB型指南，附配对与父母孩子血型对照表](https://dopabrain.com/portal/blog/zh/blood-type-personality-analysis.html)
 - [15种认知扭曲清单：例子、自查和思维记录表](https://dopabrain.com/portal/blog/zh/cognitive-distortions-list.html)
-- [复杂性创伤后应激障碍（CPTSD）的表现、治疗，和PTSD的区别](https://dopabrain.com/portal/blog/zh/complex-ptsd-symptoms-recovery.html)
+- [复杂性PTSD（C-PTSD）：症状、成因与康复指南，附和PTSD的区别](https://dopabrain.com/portal/blog/zh/complex-ptsd-symptoms-recovery.html)
 - [决策疲劳与选择困难：写下选项，马上帮你选](https://dopabrain.com/portal/blog/zh/decision-fatigue-signs-solutions.html)
 - [编程测试题（免费8题）：前端、算法、Git 和面试常考题](https://dopabrain.com/portal/blog/zh/dev-quiz-guide.html)
 - [混乱型依恋的表现、8题自查，和回避型的区别](https://dopabrain.com/portal/blog/zh/disorganized-attachment-style.html)
@@ -323,7 +323,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [习惯打卡表（可打印）：在线生成每月习惯追踪表](https://dopabrain.com/portal/blog/zh/habit-tracker-guide.html)
 - [高敏感（HSP）和共情体质的区别：8题测试](https://dopabrain.com/portal/blog/zh/hsp-empath-difference-test.html)
 - [高敏感人群（HSP）测试：8项自查、特点和日常做法](https://dopabrain.com/portal/blog/zh/hsp-test-guide.html)
-- [过度警觉的10个表现：原因、怎么缓解、什么时候看医生](https://dopabrain.com/portal/blog/zh/hypervigilance-trauma-signs-coping.html)
+- [过度警觉：征兆、创伤联系及如何平静神经系统，附10项自查](https://dopabrain.com/portal/blog/zh/hypervigilance-trauma-signs-coping.html)
 - [内在小孩测试：6种受伤的表现和对自己说的话](https://dopabrain.com/portal/blog/zh/inner-child-test-quiz-guide.html)
 - [双色球、大乐透随机选号器：在线机选与概率说明](https://dopabrain.com/portal/blog/zh/lottery-number-guide.html)
 - [白日梦停不下来？非适应性白日梦的8个信号与自测](https://dopabrain.com/portal/blog/zh/maladaptive-daydreaming-signs-test.html)
@@ -339,8 +339,8 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [反刍思维怎么停止？6种情况的三步做法和7个方法](https://dopabrain.com/portal/blog/zh/rumination-repetitive-thinking-stop.html)
 - [阴影工作测试：最讨厌的人，藏着你的哪一面？附12个日记问题](https://dopabrain.com/portal/blog/zh/shadow-work-quiz-guide.html)
 - [贪吃蛇怎么玩才能高分？6种失败原因和S形走法](https://dopabrain.com/portal/blog/zh/snake-game-guide.html)
-- [动物性格测试免费版：10道题测出你是哪种动物，附结果分析](https://dopabrain.com/portal/blog/zh/spirit-animal-personality-guide.html)
-- [压力测试｜免费在线心理压力自测（15题，约3分钟）](https://dopabrain.com/portal/blog/zh/stress-test.html)
+- [守护灵兽测试指南：发现你的精神动物与性格（10道题免费测）](https://dopabrain.com/portal/blog/zh/spirit-animal-personality-guide.html)
+- [压力测试｜免费在线心理压力自测](https://dopabrain.com/portal/blog/zh/stress-test.html)
 - [创伤反应测试（4F）：战斗、逃跑、冻结、讨好，8题看结果](https://dopabrain.com/portal/blog/zh/trauma-response-test-guide.html)
 - [喜欢的颜色代表什么性格？10种颜色测试（红、蓝、黑、紫）](https://dopabrain.com/portal/blog/zh/what-your-favorite-color-says-about-you.html)
 - [星座配对表：输入两人生日，查询十二星座配对](https://dopabrain.com/portal/blog/zh/zodiac-compatibility-guide.html)
@@ -495,7 +495,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Конструктор фраз личных границ](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=ru): Создавайте спокойные и вежливые отказы без чувства вины для работы, семьи и отношений
 
 - [Дофаминовое меню: вытяните идею вместо ленты](https://dopabrain.com/portal/blog/ru/dopamine-menu-adhd-brain-reset-guide.html)
-- [Генератор случайных чисел для лотереи 6 из 45: шансы и мифы](https://dopabrain.com/portal/blog/ru/lottery-number-guide.html)
+- [Генератор лотерейных номеров 2026: числа 6 из 45, стратегии и шансы](https://dopabrain.com/portal/blog/ru/lottery-number-guide.html)
 - [Почему вы слишком много думаете? Тест из 8 вопросов](https://dopabrain.com/portal/blog/ru/overthinker-test-guide.html)
 - [Тест: какая ваша теневая сторона? 8 вопросов](https://dopabrain.com/portal/blog/ru/shadow-work-quiz-guide.html)
 
@@ -762,7 +762,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Construtor de Roteiros de Limites](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=pt): Gere falas calmas e sem culpa para definir limites no trabalho, família, amigos e namoro
 
 - [Detox de dopamina: o que é e como fazer passo a passo](https://dopabrain.com/portal/blog/pt/dopamine-detox-guide-reset-brain.html)
-- [Regulação emocional: respiração de 1 minuto e 12 cartões](https://dopabrain.com/portal/blog/pt/emotional-regulation-techniques.html)
+- [7 Técnicas de Regulação Emocional: passo a passo e 12 cartões](https://dopabrain.com/portal/blog/pt/emotional-regulation-techniques.html)
 - [Qual é a cor da sua aura? Teste rápido de 10 perguntas](https://dopabrain.com/portal/blog/pt/guia-leitura-aura.html)
 - [Teste de idade mental: quantos anos tem a sua mente?](https://dopabrain.com/portal/blog/pt/mental-age-test-brain-quiz-guide.html)
 - [Acalmar o sistema nervoso: plano rápido e respiração](https://dopabrain.com/portal/blog/pt/nervous-system-regulation-techniques.html)
