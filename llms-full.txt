@@ -69,6 +69,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [팰월드 교배 실험 노트](https://dopabrain.com/portal/tools/palworld-breeding-notebook.html): 부모 조합·목표 특성·알 진행률을 기기 안에 기록
 - [팰월드 필드 가이드](https://dopabrain.com/portal/tools/palworld-field-guide.html): 진행·포획·거점·교배·탐험·전투 실전 전술 24개
 - [도파민 디톡스 프로토콜 플래너](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html): 쇼츠·무한 스크롤 피로에서 벗어나 집중력을 되찾는 현실적인 저자극 리셋 계획표
+- [감정 바퀴](https://dopabrain.com/portal/tools/ko/emotion-wheel.html): 감정 단어 96개를 뜻과 함께 보고 지금 마음에 맞는 말을 찾는 원판
 - [감정 조절 행동 플래너](https://dopabrain.com/portal/tools/emotion-regulation-planner.html): 감정과 상황을 지금·다음·나중 행동 카드로 정리
 - [5-4-3-2-1 감각 그라운딩 페이서](https://dopabrain.com/portal/tools/grounding-exercise.html): 보고 만지고 듣는 것을 하나씩 짚으며 지금으로 돌아오기
 - [인지 부하·정신 대역폭 계산기](https://dopabrain.com/portal/tools/cognitive-load-calculator.html): 열려 있는 일·문맥 전환·결정 피로를 수치화해 오늘 당장 덜어낼 항목을 고릅니다
@@ -296,6 +297,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [幻兽帕鲁配种实验笔记](https://dopabrain.com/portal/tools/palworld-breeding-notebook.html?lang=zh): 亲本组合、目标特性与蛋进度
 - [幻兽帕鲁野外指南](https://dopabrain.com/portal/tools/palworld-field-guide.html?lang=zh): 24 项战术与游戏计划
 - [多巴胺戒断与专注重置计划](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html?lang=zh): 定制温和可执行的高刺激减量方案，摆脱刷屏疲劳恢复专注力
+- [情绪轮盘](https://dopabrain.com/portal/tools/zh/emotion-wheel.html): 96个情绪词和意思，点一点，找到此刻最贴切的说法
 - [情绪调节行动规划器](https://dopabrain.com/portal/tools/emotion-regulation-planner.html?lang=zh): 创建私密的现在–下一步–稍后行动卡
 - [5-4-3-2-1 感官着陆呼吸引导](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=zh): 一步一步提示你看、摸、听、闻、尝
 - [认知负荷与脑力带宽计算器](https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=zh): 量化未闭环事项与决策疲劳，立刻给超载的大脑减负
@@ -571,6 +573,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Palworld 配合実験ノート](https://dopabrain.com/portal/tools/palworld-breeding-notebook.html?lang=ja): 親の組み合わせ・特性・タマゴ進捗
 - [Palworld フィールドガイド](https://dopabrain.com/portal/tools/palworld-field-guide.html?lang=ja): 24の戦術とセッション計画
 - [ドーパミンデトックス設計](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html?lang=ja): スマホ過刺激から集中力を取り戻す現実的なリセット計画を作ります
+- [感情の輪](https://dopabrain.com/portal/tools/ja/emotion-wheel.html): 感情を表す言葉96語を意味つきで見て、今の気持ちに合う言葉を探す円盤
 - [感情調整アクションプランナー](https://dopabrain.com/portal/tools/emotion-regulation-planner.html?lang=ja): 非公開の「今・次・後で」行動カード
 - [5-4-3-2-1 感覚グラウンディング](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=ja): 見る・触る・聞く・嗅ぐ・味わうを1つずつ確かめる
 - [認知負荷・脳メモリ計算機](https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=ja): 未処理タスクや判断疲れを可視化し、今日手放すべき負荷を特定します
@@ -920,6 +923,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Palworld yetiştirme defteri](https://dopabrain.com/portal/tools/palworld-breeding-notebook.html?lang=tr): Ebeveynler, özellikler ve yumurta ilerlemesi
 - [Palworld Saha Rehberi](https://dopabrain.com/portal/tools/palworld-field-guide.html?lang=tr): 24 taktik ve oturum planı
 - [Dopamin Detoksu Protokol Planlayıcı](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html?lang=tr): Sonsuz kaydırmadan sonra odağı geri kazanmak için gerçekçi bir düşük uyaran sıfırlaması kurun
+- [Duygu çarkı](https://dopabrain.com/portal/tools/tr/emotion-wheel.html): 96 duygu kelimesi ve anlamı: şu an hissettiğine en uygun sözü bul
 - [Duygu Düzenleme Planlayıcısı](https://dopabrain.com/portal/tools/emotion-regulation-planner.html?lang=tr): Özel şimdi–sonra–daha sonra kartı
 - [5-4-3-2-1 Duyusal Topraklama ve Nefes](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=tr): Gördüğünüzü, dokunduğunuzu, duyduğunuzu, kokladığınızı ve tattığınızı adım adım söyleyin
 - [Bilişsel Yük ve Zihin Bant Genişliği Ölçer](https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=tr): Açık zihinsel döngüleri ve karar yorgunluğunu ölçerek bugün yükünüzü hemen hafifletin
