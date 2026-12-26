@@ -78,6 +78,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [60초 데일리 마음 체크인](https://dopabrain.com/portal/tools/daily-mind-checkin.html): 에너지·긴장·브레인포그를 60초 만에 점검하고 맞춤 도구와 7일 스트릭을 확인하세요
 - [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html): 떠오르는 걱정을 내일 10시 칸에 적어 두고, 서로 상관없는 장면을 90초 동안 떠올려 보세요
 - [숫자 퍼즐 풀이](https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html): 밀어서 맞추는 숫자 퍼즐을 그대로 입력하면 맞추는 순서를 알려 주는 도구
+- [나를 얼마나 알아?](https://dopabrain.com/portal/tools/ko/know-me.html): 7문제에 답하고 링크를 보내면 친구가 맞히고, 친구 문제도 돌아오는 퀴즈
 - [윷놀이판 만들기](https://dopabrain.com/portal/tools/ko/yut-board.html): 미션을 직접 써넣고 A4 1장, 4장, 9장 크기로 인쇄하는 윷놀이 말판 도안
 - [오늘의 두뇌 게임 서킷](https://dopabrain.com/portal/tools/brain-game-workout.html): 집중 영역과 시간에 맞춘 일일 게임 플레이리스트
 - [전생 이야기 만들기](https://dopabrain.com/portal/tools/past-life-story-studio.html): 다섯 장면으로 만드는 가상의 시대 이야기
@@ -190,6 +191,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Burnout vs. Stress Differential Audit](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=en): Distinguish acute overload from chronic burnout exhaustion and unlock a recovery roadmap
 - [Daily 60-Second Mind Check-In](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=en): Rate energy, tension & fog to get a personalized tool prescription + local 7-day streak
 - [Bedtime Racing-Mind Worry Shelf & Sleep Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=en): Write bedtime worries down for 10 AM tomorrow, then picture unrelated things for 90 seconds
+- [How well do you know me?](https://dopabrain.com/portal/tools/know-me.html): Answer 7 questions, send the link, see how many your friend gets right
 - [Yut Nori board maker](https://dopabrain.com/portal/tools/yut-board.html): Print a Yut Nori board on 1, 4 or 9 sheets, blank or with your own challenges
 - [Daily Brain Game Circuit](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=en): A 5–15 minute game playlist with a local streak
 - [Past Life Story Studio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=en): Compose and collect fictional five-scene era stories
