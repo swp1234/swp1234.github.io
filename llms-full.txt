@@ -556,6 +556,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [席替えツール](https://dopabrain.com/portal/tools/ja/seating-chart.html): 条件を守って席を決め、そのまま印刷できる座席表メーカー
 - [1日のスケジュール円グラフ](https://dopabrain.com/portal/tools/ja/day-circle.html): 1日の予定を円グラフや時計の形にして印刷できる
 - [2027年 有給プランナー](https://dopabrain.com/portal/tools/ja/leave-planner.html): 有給をどこで取ると連休がいちばん長くなるかを調べるツール
+- [円の当番表メーカー](https://dopabrain.com/portal/tools/ja/duty-wheel.html): 回して使う丸い当番表を、人数に合わせて作って印刷できる
 - [エニアグラム診断](https://dopabrain.com/portal/tools/ja/enneagram-test.html): 27問でわかる9つのタイプとウイング
 - [パーソナルカラー診断](https://dopabrain.com/portal/tools/ja/personal-color.html): 2色を見比べて、12タイプの中から自分に近い色を見つけるテスト
 - [K-POPグループメーカー](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ja): グループ名、芸名、ポジションをワンタップで
@@ -981,6 +982,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Mandala-Chart erstellen](https://dopabrain.com/portal/tools/de/mandala-chart.html): Ein großes Ziel in 64 kleine Schritte teilen und jede Woche drei davon tun
 - [Sitzplan für die Klasse](https://dopabrain.com/portal/tools/de/seating-chart.html): Plätze mit Regeln auslosen und den Sitzplan drucken
 - [Brückentage-Rechner 2027](https://dopabrain.com/portal/tools/de/leave-planner.html): Findet heraus, wo deine Urlaubstage die längste freie Zeit ergeben
+- [Putzplan-Rad](https://dopabrain.com/portal/tools/de/duty-wheel.html): Drehscheibe für Putzplan, Haushalt oder Klassendienste erstellen und ausdrucken
 - [Enneagramm-Test](https://dopabrain.com/portal/tools/de/enneagram-test.html): Typ und Flügel in 27 Fragen
 - [K-pop-Gruppen-Generator](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=de): Gruppenname, Künstlernamen und Positionen mit einem Tipp
 - [Palworld-Servereinstellungen](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=de): INI-Generator und Leitfaden
@@ -1071,6 +1073,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Créer un Mandala Chart](https://dopabrain.com/portal/tools/fr/mandala-chart.html): Découpez un grand objectif en 64 petites actions et faites-en trois par semaine
 - [Plan de classe](https://dopabrain.com/portal/tools/fr/seating-chart.html): Tirez les places au sort avec vos règles, puis imprimez
 - [Calculateur de ponts 2027](https://dopabrain.com/portal/tools/fr/leave-planner.html): Trouve où poser vos congés pour obtenir le plus de jours de repos à la suite
+- [Roue des responsabilités](https://dopabrain.com/portal/tools/fr/duty-wheel.html): Crée une roue de tâches à deux disques pour la classe, la maison ou la colocation
 - [Test Ennéagramme](https://dopabrain.com/portal/tools/fr/enneagram-test.html): Votre type et votre aile en 27 questions
 - [Générateur de groupe de K-pop](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=fr): Nom, membres, positions et lignes en un clic
 - [Paramètres serveur Palworld](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=fr): Générateur INI et guide
