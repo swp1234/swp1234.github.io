@@ -76,6 +76,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [번아웃과 스트레스 구분하기](https://dopabrain.com/portal/tools/burnout-stress-differential.html): 잠깐의 과부하인지 오래 쌓인 소진인지 살펴보고 회복 계획 세우기
 - [60초 데일리 마음 체크인](https://dopabrain.com/portal/tools/daily-mind-checkin.html): 에너지·긴장·브레인포그를 60초 만에 점검하고 맞춤 도구와 7일 스트릭을 확인하세요
 - [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html): 떠오르는 걱정을 내일 10시 칸에 적어 두고, 서로 상관없는 장면을 90초 동안 떠올려 보세요
+- [숫자 퍼즐 풀이](https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html): 밀어서 맞추는 숫자 퍼즐을 그대로 입력하면 맞추는 순서를 알려 주는 도구
 - [오늘의 두뇌 게임 서킷](https://dopabrain.com/portal/tools/brain-game-workout.html): 집중 영역과 시간에 맞춘 일일 게임 플레이리스트
 - [전생 이야기 만들기](https://dopabrain.com/portal/tools/past-life-story-studio.html): 다섯 장면으로 만드는 가상의 시대 이야기
 - [건강한 경계선 스크립트 빌더](https://dopabrain.com/portal/tools/boundary-script-builder.html): 직장·가족·친구·연인 상황에서 죄책감 없이 정중하게 거절하는 대화문을 생성합니다
@@ -300,6 +301,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [职业倦怠与压力鉴别自查](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=zh): 区分短期高压与慢性倦怠枯竭，获取分阶段恢复指南
 - [60秒每日情绪自检](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=zh): 快速评估精力、紧张度与脑雾，获取个性化工具处方与7天本地打卡
 - [睡前思绪寄存架与90秒认知洗牌助眠器](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=zh): 把睡前的担心写下来，留到明天上午10点，再用90秒想象互不相关的画面
+- [数字华容道求解器](https://dopabrain.com/portal/tools/zh/number-puzzle-solver.html): 输入手上这副数字华容道的排列，一步一步告诉你怎么还原
 - [每日益智游戏循环](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=zh): 5–15分钟游戏清单与本地连续记录
 - [前世故事工作室](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=zh): 创作并收藏五幕虚构时代故事
 - [健康边界话术生成器](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=zh): 针对职场、家庭、亲密关系生成温和坚定的无愧疚拒绝模板
