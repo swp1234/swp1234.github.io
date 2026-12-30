@@ -6,54 +6,54 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## 한국어
 
-- [스트레스 레벨 체크](https://dopabrain.com/stress-check/): 당신의 스트레스 측정하기
-- [7일 스트레스 리셋 플랜](https://dopabrain.com/stress-check/plan.html): 개인 맞춤형 7일 실천 체크리스트
-- [경계·요청 문장 빌더](https://dopabrain.com/stress-check/script.html): 어려운 대화를 위한 개인용 문장 도구
-- [경계 표현 문장 라이브러리](https://dopabrain.com/stress-check/library.html): 상황과 말투별로 찾아 복사하는 실용 문장 모음
-- [HSP 민감성 테스트](https://dopabrain.com/hsp-test/): 나는 고감수성자일까?
-- [5분 감각 과부하 리셋 카드](https://dopabrain.com/hsp-test/reset.html): 강한 자극을 줄이는 시간별 포켓 플랜
-- [감각 부하 지도와 환경 요청 카드](https://dopabrain.com/hsp-test/map.html): 반복되는 자극을 비교하고 환경 요청 문장 만들기
-- [스트레스 반응 테스트](https://dopabrain.com/stress-response/): 당신의 스트레스 반응 유형은?
-- [그림자 자아 테스트](https://dopabrain.com/shadow-work/): 일상 상황 8가지로 돌아보기
-- [디지털 디톡스 타이머](https://dopabrain.com/detox-timer/): 스마트폰 사용 관리
-- [백색소음 플레이어](https://dopabrain.com/white-noise/): 집중/수면용 배경음
-- [포모도로 타이머](https://dopabrain.com/pomodoro-timer/): 할 일 하나를 정하고 거북이와 함께 집중
-- [모닝 루틴 플래너](https://dopabrain.com/routine-planner/): 아침 루틴 관리 & 생산성 앱
-- [습관 추적기](https://dopabrain.com/habit-tracker/): 좋은 습관 만들기 추적 도구
-- [색깔 테스트](https://dopabrain.com/color-personality/): 7번 골라 보는 나의 색과 팔레트
-- [두뇌 유형 테스트](https://dopabrain.com/brain-type/): 나의 두뇌는 어떤 유형?
-- [동물 성격 테스트](https://dopabrain.com/animal-personality/): 나와 닮은 동물 찾기
-- [10년 후의 나](https://dopabrain.com/future-self/): 미래 자아 발견 테스트
-- [K-POP 포지션 테스트](https://dopabrain.com/kpop-position/): 12개 상황으로 찾는 내 아이돌 포지션
-- [감정 나이 테스트](https://dopabrain.com/emotional-age/): 일상 상황 10가지로 보는 내 감정의 나이
-- [애착 유형 테스트](https://dopabrain.com/attachment-style/): 연인의 메시지에 답장하며 알아보기
-- [사랑의 언어 테스트](https://dopabrain.com/love-language/): 나의 사랑 스타일은?
-- [MBTI 연애 테스트](https://dopabrain.com/mbti-love/): 내 연애 스타일과 연인 유형 비교
-- [MBTI 커플 대화 카드](https://dopabrain.com/mbti-love/deck.html): 둘이 함께 뽑는 12장 대화 카드
-- [EQ 테스트](https://dopabrain.com/eq-test/): 감성지수로 보는 감정 읽기 상황 10가지
-- [나의 독성 특성 테스트](https://dopabrain.com/toxic-trait/): 문자 말투로 보는 관계 습관
-- [감정 빙산 테스트](https://dopabrain.com/emotion-iceberg/): 겉모습과 속마음, 상황 10가지
-- [MBTI 도시 테스트](https://dopabrain.com/mbti-city/): 나와 어울리는 여행지 찾기
-- [빠른 IQ 테스트](https://dopabrain.com/iq-test/): 10문제로 즐기는 IQ 스타일 퍼즐
-- [2048 퍼즐](https://dopabrain.com/puzzle-2048/): 타일 합치기 숫자 게임
-- [2048 보드 분석 코치](https://dopabrain.com/puzzle-2048/coach.html): 현재 보드의 네 방향을 시뮬레이션하고 다음 수 비교
-- [색각 테스트](https://dopabrain.com/color-blindness/): 다른 색 찾기 게임
-- [영어 단어 맞히기](https://dopabrain.com/word-guess/): 4~6글자 단어를 여섯 번 안에, 막히면 뜻 힌트
-- [지뢰찾기](https://dopabrain.com/minesweeper/): 숨은 지뢰를 피해 칸을 여는 퍼즐
-- [반응속도 테스트](https://dopabrain.com/reaction-test/): 화면이 바뀌는 순간을 누르는 다섯 번의 반응속도 측정
-- [정신 연령 스타일 테스트](https://dopabrain.com/mental-age/): 두뇌 미니게임 7개와 게임별 점수
-- [타자 속도 테스트](https://dopabrain.com/typing-speed/): 문장을 따라 치며 재는 타수와 정확도
-- [뱀 게임](https://dopabrain.com/snake-game/): 벽 모드와 무한 모드로 즐기는 뱀 게임
-- [개발자 퀴즈](https://dopabrain.com/dev-quiz/): 코딩 문제 10개로 하는 짧은 연습
-- [Lagling](https://dopabrain.com/lagling/): 생각이 먼저 가고 몸이 뒤따라 밟는 게임
-- [별자리 궁합 테스트](https://dopabrain.com/zodiac-match/): 두 별자리를 골라 비교해 보기
-- [혈액형 성격](https://dopabrain.com/blood-type/): 혈액형 속설과 연구 결과 비교
-- [전생 테스트](https://dopabrain.com/past-life/): 재미로 보는 나의 전생 이야기
-- [바이오리듬 계산기](https://dopabrain.com/biorhythm/): 생년월일 기반 바이오리듬 그래프
-- [영혼 나이 테스트](https://dopabrain.com/soul-age/): 질문 12개로 보는 내 영혼의 나이
-- [로또 번호 생성기](https://dopabrain.com/lottery/): 1~45 중 무작위 6개. 당첨 예측이 아닙니다
-- [오늘의 타로](https://dopabrain.com/daily-tarot/): 메이저 아르카나 22장으로 보는 3장 카드
-- [오라 색깔 테스트](https://dopabrain.com/aura-reading/): 열 가지 장면을 골라 만나는 오라 색
+- [스트레스 테스트](https://dopabrain.com/stress-check/?lang=ko): 당신의 스트레스 측정하기
+- [7일 스트레스 리셋 플랜](https://dopabrain.com/stress-check/plan.html?lang=ko): 개인 맞춤형 7일 실천 체크리스트
+- [경계·요청 문장 빌더](https://dopabrain.com/stress-check/script.html?lang=ko): 어려운 대화를 위한 개인용 문장 도구
+- [경계 표현 문장 라이브러리](https://dopabrain.com/stress-check/library.html?lang=ko): 상황과 말투별로 찾아 복사하는 실용 문장 모음
+- [HSP 테스트](https://dopabrain.com/hsp-test/?lang=ko): 나는 고감수성자일까?
+- [5분 감각 과부하 리셋 카드](https://dopabrain.com/hsp-test/reset.html?lang=ko): 강한 자극을 줄이는 시간별 포켓 플랜
+- [감각 부하 지도와 환경 요청 카드](https://dopabrain.com/hsp-test/map.html?lang=ko): 반복되는 자극을 비교하고 환경 요청 문장 만들기
+- [스트레스 반응 테스트](https://dopabrain.com/stress-response/?lang=ko): 당신의 스트레스 반응 유형은?
+- [그림자 자아 테스트](https://dopabrain.com/shadow-work/?lang=ko): 일상 상황 8가지로 돌아보기
+- [디지털 디톡스 타이머](https://dopabrain.com/detox-timer/?lang=ko): 스마트폰 사용 관리
+- [백색소음 플레이어](https://dopabrain.com/white-noise/?lang=ko): 집중/수면용 배경음
+- [포모도로 타이머](https://dopabrain.com/pomodoro-timer/?lang=ko): 할 일 하나를 정하고 거북이와 함께 집중
+- [모닝 루틴 플래너](https://dopabrain.com/routine-planner/?lang=ko): 아침 루틴 관리 & 생산성 앱
+- [습관 추적기](https://dopabrain.com/habit-tracker/?lang=ko): 좋은 습관 만들기 추적 도구
+- [색깔 테스트](https://dopabrain.com/color-personality/?lang=ko): 7번 골라 보는 나의 색과 팔레트
+- [뇌 유형 테스트](https://dopabrain.com/brain-type/?lang=ko): 나의 두뇌는 어떤 유형?
+- [동물 성격 테스트](https://dopabrain.com/animal-personality/?lang=ko): 나와 닮은 동물 찾기
+- [미래의 나 선택 테스트](https://dopabrain.com/future-self/?lang=ko): 미래 자아 발견 테스트
+- [K-POP 포지션 테스트](https://dopabrain.com/kpop-position/?lang=ko): 12개 상황으로 찾는 내 아이돌 포지션
+- [감정 나이 테스트](https://dopabrain.com/emotional-age/?lang=ko): 일상 상황 10가지로 보는 내 감정의 나이
+- [애착 유형 테스트](https://dopabrain.com/attachment-style/?lang=ko): 연인의 메시지에 답장하며 알아보기
+- [사랑의 언어 테스트](https://dopabrain.com/love-language/?lang=ko): 나의 사랑 스타일은?
+- [MBTI 연애 테스트](https://dopabrain.com/mbti-love/?lang=ko): 내 연애 스타일과 연인 유형 비교
+- [MBTI 커플 대화 카드](https://dopabrain.com/mbti-love/deck.html?lang=ko): 둘이 함께 뽑는 12장 대화 카드
+- [EQ 테스트](https://dopabrain.com/eq-test/?lang=ko): 감성지수로 보는 감정 읽기 상황 10가지
+- [나의 독성 특성 테스트](https://dopabrain.com/toxic-trait/?lang=ko): 문자 말투로 보는 관계 습관
+- [감정 빙산 테스트](https://dopabrain.com/emotion-iceberg/?lang=ko): 겉모습과 속마음, 상황 10가지
+- [MBTI 도시 테스트](https://dopabrain.com/mbti-city/?lang=ko): 나와 어울리는 여행지 찾기
+- [빠른 IQ 테스트](https://dopabrain.com/iq-test/?lang=ko): 10문제로 즐기는 IQ 스타일 퍼즐
+- [2048 퍼즐](https://dopabrain.com/puzzle-2048/?lang=ko): 타일 합치기 숫자 게임
+- [2048 보드 분석 코치](https://dopabrain.com/puzzle-2048/coach.html?lang=ko): 현재 보드의 네 방향을 시뮬레이션하고 다음 수 비교
+- [색각 테스트](https://dopabrain.com/color-blindness/?lang=ko): 다른 색 찾기 게임
+- [영어 단어 맞히기](https://dopabrain.com/word-guess/?lang=ko): 4~6글자 단어를 여섯 번 안에, 막히면 뜻 힌트
+- [지뢰찾기](https://dopabrain.com/minesweeper/?lang=ko): 숨은 지뢰를 피해 칸을 여는 퍼즐
+- [반응속도 테스트](https://dopabrain.com/reaction-test/?lang=ko): 화면이 바뀌는 순간을 누르는 다섯 번의 반응속도 측정
+- [정신 연령 스타일 테스트](https://dopabrain.com/mental-age/?lang=ko): 두뇌 미니게임 7개와 게임별 점수
+- [타자 속도 테스트](https://dopabrain.com/typing-speed/?lang=ko): 문장을 따라 치며 재는 타수와 정확도
+- [뱀 게임](https://dopabrain.com/snake-game/?lang=ko): 벽 모드와 무한 모드로 즐기는 뱀 게임
+- [개발자 퀴즈](https://dopabrain.com/dev-quiz/?lang=ko): 코딩 문제 10개로 하는 짧은 연습
+- [Lagling](https://dopabrain.com/lagling/?lang=ko): 생각이 먼저 가고 몸이 뒤따라 밟는 게임
+- [별자리 궁합 테스트](https://dopabrain.com/zodiac-match/?lang=ko): 두 별자리를 골라 비교해 보기
+- [혈액형 성격](https://dopabrain.com/blood-type/?lang=ko): 혈액형 속설과 연구 결과 비교
+- [전생 테스트](https://dopabrain.com/past-life/?lang=ko): 재미로 보는 나의 전생 이야기
+- [바이오리듬 계산기](https://dopabrain.com/biorhythm/?lang=ko): 생년월일 기반 바이오리듬 그래프
+- [영혼 나이 테스트](https://dopabrain.com/soul-age/?lang=ko): 질문 12개로 보는 내 영혼의 나이
+- [로또 번호 생성기](https://dopabrain.com/lottery/?lang=ko): 1~45 중 무작위 6개. 당첨 예측이 아닙니다
+- [오늘의 타로](https://dopabrain.com/daily-tarot/?lang=ko): 메이저 아르카나 22장으로 보는 3장 카드
+- [오라 색깔 테스트](https://dopabrain.com/aura-reading/?lang=ko): 열 가지 장면을 골라 만나는 오라 색
 - [만다라트 만들기](https://dopabrain.com/portal/tools/ko/mandala-chart.html): 큰 목표 하나를 64가지 할 일로 나누고 매주 세 가지씩 실천하는 계획표
 - [교실 자리 배치](https://dopabrain.com/portal/tools/ko/seating-chart.html): 조건을 지키면서 자리를 섞고 바로 인쇄하는 자리 바꾸기 도구
 - [동그란 하루 계획표](https://dopabrain.com/portal/tools/ko/day-circle.html): 방학 생활계획표를 동그랗게 그려서 인쇄하는 도구
@@ -61,28 +61,28 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [반장선거 연설문 만들기](https://dopabrain.com/portal/tools/ko/class-election.html): 중고등학교 반장, 회장 선거 공약과 연설문을 만드는 도구
 - [에니어그램 테스트](https://dopabrain.com/portal/tools/ko/enneagram-test.html): 27문항으로 보는 9가지 유형과 날개
 - [퍼스널 컬러 자가 진단](https://dopabrain.com/portal/tools/ko/personal-color.html): 두 색을 번갈아 비교하며 12가지 타입 중 나와 가까운 쪽을 찾는 테스트
-- [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
+- [K-pop 그룹 만들기](https://dopabrain.com/portal/tools/kpop-role-roster.html?lang=ko): 그룹 이름, 활동명, 포지션, 파트 비율을 한 번에
 - [좀보이드 서버 설정 검사](https://dopabrain.com/portal/tools/ko/zomboid-server-check.html): 서버가 종료되거나 설정과 모드가 적용되지 않는 원인을 찾는 도구
-- [팰월드 서버 설정](https://dopabrain.com/portal/tools/palworld-server-settings.html): INI 생성기, 공식 파라미터·명령어·백업·모드 가이드
-- [팰월드 서버 문제 해결기](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html): 접속·세이브·설정·모드·렉 우선순위 복구 절차
-- [팰월드 거점 배치 플래너](https://dopabrain.com/portal/tools/palworld-base-planner.html): 목표·작업 팰 수·병목에 맞춘 역할과 생산 구역 배치
-- [팰월드 교배 실험 노트](https://dopabrain.com/portal/tools/palworld-breeding-notebook.html): 부모 조합·목표 특성·알 진행률을 기기 안에 기록
-- [팰월드 필드 가이드](https://dopabrain.com/portal/tools/palworld-field-guide.html): 진행·포획·거점·교배·탐험·전투 실전 전술 24개
-- [도파민 디톡스 프로토콜 플래너](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html): 쇼츠·무한 스크롤 피로에서 벗어나 집중력을 되찾는 현실적인 저자극 리셋 계획표
+- [팰월드 서버 설정](https://dopabrain.com/portal/tools/palworld-server-settings.html?lang=ko): INI 생성기, 공식 파라미터·명령어·백업·모드 가이드
+- [팰월드 서버 문제 해결기](https://dopabrain.com/portal/tools/palworld-server-troubleshooter.html?lang=ko): 접속·세이브·설정·모드·렉 우선순위 복구 절차
+- [팰월드 거점 배치 플래너](https://dopabrain.com/portal/tools/palworld-base-planner.html?lang=ko): 목표·작업 팰 수·병목에 맞춘 역할과 생산 구역 배치
+- [팰월드 교배 실험 노트](https://dopabrain.com/portal/tools/palworld-breeding-notebook.html?lang=ko): 부모 조합·목표 특성·알 진행률을 기기 안에 기록
+- [팰월드 필드 가이드](https://dopabrain.com/portal/tools/palworld-field-guide.html?lang=ko): 진행·포획·거점·교배·탐험·전투 실전 전술 24개
+- [도파민 디톡스 프로토콜 플래너](https://dopabrain.com/portal/tools/dopamine-detox-protocol.html?lang=ko): 쇼츠·무한 스크롤 피로에서 벗어나 집중력을 되찾는 현실적인 저자극 리셋 계획표
 - [감정 바퀴](https://dopabrain.com/portal/tools/ko/emotion-wheel.html): 감정 단어 96개를 뜻과 함께 보고 지금 마음에 맞는 말을 찾는 원판
-- [감정 조절 행동 플래너](https://dopabrain.com/portal/tools/emotion-regulation-planner.html): 감정과 상황을 지금·다음·나중 행동 카드로 정리
-- [5-4-3-2-1 감각 그라운딩 페이서](https://dopabrain.com/portal/tools/grounding-exercise.html): 보고 만지고 듣는 것을 하나씩 짚으며 지금으로 돌아오기
-- [인지 부하·정신 대역폭 계산기](https://dopabrain.com/portal/tools/cognitive-load-calculator.html): 열려 있는 일·문맥 전환·결정 피로를 수치화해 오늘 당장 덜어낼 항목을 고릅니다
-- [가중치 의사결정 매트릭스](https://dopabrain.com/portal/tools/decision-matrix.html): 복잡한 선택지를 핵심 기준별 가중치로 비교해 결정 마비를 깔끔하게 끝냅니다
-- [번아웃과 스트레스 구분하기](https://dopabrain.com/portal/tools/burnout-stress-differential.html): 잠깐의 과부하인지 오래 쌓인 소진인지 살펴보고 회복 계획 세우기
-- [60초 데일리 마음 체크인](https://dopabrain.com/portal/tools/daily-mind-checkin.html): 에너지·긴장·브레인포그를 60초 만에 점검하고 맞춤 도구와 7일 스트릭을 확인하세요
-- [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html): 떠오르는 걱정을 내일 10시 칸에 적어 두고, 서로 상관없는 장면을 90초 동안 떠올려 보세요
+- [감정 조절 행동 플래너](https://dopabrain.com/portal/tools/emotion-regulation-planner.html?lang=ko): 감정과 상황을 지금·다음·나중 행동 카드로 정리
+- [5-4-3-2-1 감각 그라운딩 페이서](https://dopabrain.com/portal/tools/grounding-exercise.html?lang=ko): 보고 만지고 듣는 것을 하나씩 짚으며 지금으로 돌아오기
+- [인지 부하·정신 대역폭 계산기](https://dopabrain.com/portal/tools/cognitive-load-calculator.html?lang=ko): 열려 있는 일·문맥 전환·결정 피로를 수치화해 오늘 당장 덜어낼 항목을 고릅니다
+- [가중치 의사결정 매트릭스](https://dopabrain.com/portal/tools/decision-matrix.html?lang=ko): 복잡한 선택지를 핵심 기준별 가중치로 비교해 결정 마비를 깔끔하게 끝냅니다
+- [번아웃과 스트레스 구분하기](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=ko): 잠깐의 과부하인지 오래 쌓인 소진인지 살펴보고 회복 계획 세우기
+- [60초 데일리 마음 체크인](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=ko): 에너지·긴장·브레인포그를 60초 만에 점검하고 맞춤 도구와 7일 스트릭을 확인하세요
+- [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=ko): 떠오르는 걱정을 내일 10시 칸에 적어 두고, 서로 상관없는 장면을 90초 동안 떠올려 보세요
 - [숫자 퍼즐 풀이](https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html): 밀어서 맞추는 숫자 퍼즐을 그대로 입력하면 맞추는 순서를 알려 주는 도구
 - [나를 얼마나 알아?](https://dopabrain.com/portal/tools/ko/know-me.html): 7문제에 답하고 링크를 보내면 친구가 맞히고, 친구 문제도 돌아오는 퀴즈
 - [윷놀이판 만들기](https://dopabrain.com/portal/tools/ko/yut-board.html): 미션을 직접 써넣고 A4 1장, 4장, 9장 크기로 인쇄하는 윷놀이 말판 도안
-- [오늘의 두뇌 게임 서킷](https://dopabrain.com/portal/tools/brain-game-workout.html): 집중 영역과 시간에 맞춘 일일 게임 플레이리스트
-- [전생 이야기 만들기](https://dopabrain.com/portal/tools/past-life-story-studio.html): 다섯 장면으로 만드는 가상의 시대 이야기
-- [건강한 경계선 스크립트 빌더](https://dopabrain.com/portal/tools/boundary-script-builder.html): 직장·가족·친구·연인 상황에서 죄책감 없이 정중하게 거절하는 대화문을 생성합니다
+- [오늘의 두뇌 게임 서킷](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=ko): 집중 영역과 시간에 맞춘 일일 게임 플레이리스트
+- [전생 이야기 만들기](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=ko): 다섯 장면으로 만드는 가상의 시대 이야기
+- [건강한 경계선 스크립트 빌더](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=ko): 직장·가족·친구·연인 상황에서 죄책감 없이 정중하게 거절하는 대화문을 생성합니다
 
 - [2048 공략: 빈칸이 없을 때, 512에서 막힐 때 푸는 법](https://dopabrain.com/portal/blog/2048-game-guide.html)
 - [좌뇌 우뇌 테스트 무료 10문항, 집중력 테스트까지](https://dopabrain.com/portal/blog/brain-test-2026.html)
@@ -124,11 +124,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## English
 
-- [Stress Level Check](https://dopabrain.com/stress-check/?lang=en): Measure your stress level
+- [Stress Test](https://dopabrain.com/stress-check/?lang=en): Measure your stress level
 - [7-Day Stress Reset Plan](https://dopabrain.com/stress-check/plan.html?lang=en): A private, personalized action plan
 - [Boundary & Request Script Builder](https://dopabrain.com/stress-check/script.html?lang=en): Find clear words for a difficult conversation
 - [Boundary Phrase Library](https://dopabrain.com/stress-check/library.html?lang=en): Copy and edit clear phrases for difficult conversations
-- [HSP Sensitivity Test](https://dopabrain.com/hsp-test/?lang=en): Are you highly sensitive?
+- [HSP Test](https://dopabrain.com/hsp-test/?lang=en): Are you highly sensitive?
 - [5-Minute Sensory Reset Card](https://dopabrain.com/hsp-test/reset.html?lang=en): A timed pocket plan for lowering intense input
 - [Sensory Load Map](https://dopabrain.com/hsp-test/map.html?lang=en): Compare recurring input and build an environment request card
 - [Stress Response Test](https://dopabrain.com/stress-response/?lang=en): Fight, Flight, Freeze, or Fawn?
@@ -141,7 +141,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Color Test](https://dopabrain.com/color-personality/?lang=en): Pick 7 times and see your palette
 - [Brain Type Test](https://dopabrain.com/brain-type/?lang=en): What is your brain type?
 - [Animal Personality Test](https://dopabrain.com/animal-personality/?lang=en): Find your inner animal
-- [10 Years From Now](https://dopabrain.com/future-self/?lang=en): Discover your future archetype
+- [Future Self Choices](https://dopabrain.com/future-self/?lang=en): Discover your future archetype
 - [K-POP Position Test](https://dopabrain.com/kpop-position/?lang=en): Twelve situations, one idol position
 - [Emotional Age Test](https://dopabrain.com/emotional-age/?lang=en): Ten everyday situations, one tap each
 - [Attachment Style Test](https://dopabrain.com/attachment-style/?lang=en): Reply to a partner’s texts and see your style
@@ -152,7 +152,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Toxic Trait Test](https://dopabrain.com/toxic-trait/?lang=en): What your texts say about you
 - [Emotion Iceberg Test](https://dopabrain.com/emotion-iceberg/?lang=en): What you show and what you feel
 - [MBTI City Test](https://dopabrain.com/mbti-city/?lang=en): Which city matches you?
-- [Quick IQ Test](https://dopabrain.com/iq-test/?lang=en): Ten IQ-style puzzles, just for fun
+- [Free IQ Test](https://dopabrain.com/iq-test/?lang=en): Ten IQ-style puzzles, just for fun
 - [2048 Puzzle](https://dopabrain.com/puzzle-2048/?lang=en): Number tile merging game
 - [2048 Board Analyzer](https://dopabrain.com/puzzle-2048/coach.html?lang=en): Compare every legal next move
 - [Color Sensitivity Test](https://dopabrain.com/color-blindness/?lang=en): Find the different color
@@ -239,11 +239,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## 中文
 
-- [压力水平检查](https://dopabrain.com/stress-check/?lang=zh): 看看你的压力水平
+- [压力测试](https://dopabrain.com/stress-check/?lang=zh): 看看你的压力水平
 - [7天压力重置计划](https://dopabrain.com/stress-check/plan.html?lang=zh): 私密的个性化行动计划
 - [界限与请求话术生成器](https://dopabrain.com/stress-check/script.html?lang=zh): 为困难对话准备清晰的话
 - [界限表达语句库](https://dopabrain.com/stress-check/library.html?lang=zh): 复制并修改适合困难对话的清晰表达
-- [HSP 敏感度测试](https://dopabrain.com/hsp-test/?lang=zh): 你是高敏感人群吗？
+- [HSP测试](https://dopabrain.com/hsp-test/?lang=zh): 你是高敏感人群吗？
 - [5分钟感官过载重置卡](https://dopabrain.com/hsp-test/reset.html?lang=zh): 减少强烈刺激的计时口袋计划
 - [感官负荷地图](https://dopabrain.com/hsp-test/map.html?lang=zh): 比较反复刺激并生成环境请求卡
 - [压力反应测试](https://dopabrain.com/stress-response/?lang=zh): 你的压力反应类型是什么？
@@ -254,9 +254,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [早晨日常规划器](https://dopabrain.com/routine-planner/?lang=zh): 早晨日常管理应用
 - [习惯追踪器](https://dopabrain.com/habit-tracker/?lang=zh): 记录你每天的习惯
 - [颜色测试](https://dopabrain.com/color-personality/?lang=zh): 选7次，看看你的配色
-- [脑型测试](https://dopabrain.com/brain-type/?lang=zh): 你的大脑类型是什么？
+- [大脑类型测试](https://dopabrain.com/brain-type/?lang=zh): 你的大脑类型是什么？
 - [动物性格测试](https://dopabrain.com/animal-personality/?lang=zh): 找到你的内在动物
-- [10年后的你](https://dopabrain.com/future-self/?lang=zh): 发现你的未来自我
+- [未来自我选择测试](https://dopabrain.com/future-self/?lang=zh): 发现你的未来自我
 - [K-POP 担当测试](https://dopabrain.com/kpop-position/?lang=zh): 12个情境，看看你适合什么担当
 - [情绪年龄测试](https://dopabrain.com/emotional-age/?lang=zh): 10个日常情境，每题点一下
 - [依恋类型测试](https://dopabrain.com/attachment-style/?lang=zh): 回复恋人的消息，看看你的类型
@@ -363,11 +363,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## हिन्दी
 
-- [स्ट्रेस स्तर जांच](https://dopabrain.com/stress-check/?lang=hi): अपने तनाव को मापें
+- [तनाव परीक्षण](https://dopabrain.com/stress-check/?lang=hi): अपने तनाव को मापें
 - [7-दिन का तनाव रीसेट प्लान](https://dopabrain.com/stress-check/plan.html?lang=hi): निजी और व्यक्तिगत कार्य योजना
 - [सीमा और अनुरोध स्क्रिप्ट बिल्डर](https://dopabrain.com/stress-check/script.html?lang=hi): कठिन बातचीत के लिए स्पष्ट शब्द पाएँ
 - [सीमा-वाक्य लाइब्रेरी](https://dopabrain.com/stress-check/library.html?lang=hi): कठिन बातचीत के लिए स्पष्ट वाक्य कॉपी और संपादित करें
-- [HSP संवेदनशीलता परीक्षण](https://dopabrain.com/hsp-test/?lang=hi): क्या आप अति संवेदनशील हैं?
+- [HSP टेस्ट](https://dopabrain.com/hsp-test/?lang=hi): क्या आप अति संवेदनशील हैं?
 - [5-मिनट सेंसरी रीसेट कार्ड](https://dopabrain.com/hsp-test/reset.html?lang=hi): तेज़ इनपुट घटाने की समयबद्ध छोटी योजना
 - [संवेदी भार मानचित्र](https://dopabrain.com/hsp-test/map.html?lang=hi): बार-बार आने वाले इनपुट की तुलना कर वातावरण अनुरोध कार्ड बनाएँ
 - [स्ट्रेस रिस्पॉन्स टेस्ट](https://dopabrain.com/stress-response/?lang=hi): आपकी तनाव प्रतिक्रिया क्या है?
@@ -378,9 +378,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [सुबह की दिनचर्या योजनाकार](https://dopabrain.com/routine-planner/?lang=hi): सुबह की दिनचर्या और उत्पादकता ऐप
 - [आदत ट्रैकर](https://dopabrain.com/habit-tracker/?lang=hi): अपनी दैनिक आदतें ट्रैक करें
 - [रंग टेस्ट](https://dopabrain.com/color-personality/?lang=hi): 7 बार चुनें और अपना पैलेट देखें
-- [ब्रेन टाइप टेस्ट](https://dopabrain.com/brain-type/?lang=hi): आपका मस्तिष्क प्रकार क्या है?
+- [मस्तिष्क प्रकार परीक्षण](https://dopabrain.com/brain-type/?lang=hi): आपका मस्तिष्क प्रकार क्या है?
 - [पशु व्यक्तित्व टेस्ट](https://dopabrain.com/animal-personality/?lang=hi): अपना आंतरिक जानवर खोजें
-- [10 साल बाद](https://dopabrain.com/future-self/?lang=hi): अपने भविष्य की खोज करें
+- [भविष्य-स्व चयन परीक्षण](https://dopabrain.com/future-self/?lang=hi): अपने भविष्य की खोज करें
 - [K-POP पोज़िशन टेस्ट](https://dopabrain.com/kpop-position/?lang=hi): 12 स्थितियाँ, आपकी आइडल पोज़िशन
 - [आपकी भावनात्मक उम्र क्या है?](https://dopabrain.com/emotional-age/?lang=hi): रोज़मर्रा की 10 स्थितियाँ, हर एक पर एक टैप
 - [अटैचमेंट स्टाइल टेस्ट](https://dopabrain.com/attachment-style/?lang=hi): पार्टनर के मैसेज का जवाब दें और अपना स्टाइल देखें
@@ -391,7 +391,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [टॉक्सिक ट्रेट टेस्ट](https://dopabrain.com/toxic-trait/?lang=hi): आपके मैसेज रिश्तों के बारे में क्या कहते हैं
 - [इमोशन आइसबर्ग टेस्ट](https://dopabrain.com/emotion-iceberg/?lang=hi): जो दिखाते हैं और जो महसूस करते हैं
 - [MBTI शहर टेस्ट](https://dopabrain.com/mbti-city/?lang=hi): कौन सा शहर आपके जैसा है?
-- [तेज़ IQ टेस्ट](https://dopabrain.com/iq-test/?lang=hi): मज़े के लिए 10 IQ-शैली पहेलियाँ
+- [त्वरित आईक्यू टेस्ट](https://dopabrain.com/iq-test/?lang=hi): मज़े के लिए 10 IQ-शैली पहेलियाँ
 - [2048 पज़ल](https://dopabrain.com/puzzle-2048/?lang=hi): संख्या टाइल मर्ज गेम
 - [2048 बोर्ड विश्लेषक](https://dopabrain.com/puzzle-2048/coach.html?lang=hi): हर वैध अगली चाल की तुलना
 - [रंग संवेदनशीलता परीक्षण](https://dopabrain.com/color-blindness/?lang=hi): अलग रंग खोजें
@@ -436,11 +436,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Русский
 
-- [Проверка уровня стресса](https://dopabrain.com/stress-check/?lang=ru): Измерьте уровень стресса
+- [Тест на стресс](https://dopabrain.com/stress-check/?lang=ru): Измерьте уровень стресса
 - [7-дневный план снижения стресса](https://dopabrain.com/stress-check/plan.html?lang=ru): Личный план практических действий
 - [Конструктор просьбы и границ](https://dopabrain.com/stress-check/script.html?lang=ru): Подберите слова для трудного разговора
 - [Библиотека фраз о границах](https://dopabrain.com/stress-check/library.html?lang=ru): Копируйте и меняйте ясные фразы для сложных разговоров
-- [Тест HSP](https://dopabrain.com/hsp-test/?lang=ru): Вы высокочувствительный человек?
+- [HSP-тест](https://dopabrain.com/hsp-test/?lang=ru): Вы высокочувствительный человек?
 - [5-минутная сенсорная карточка](https://dopabrain.com/hsp-test/reset.html?lang=ru): Короткий план снижения сильной нагрузки
 - [Карта сенсорной нагрузки](https://dopabrain.com/hsp-test/map.html?lang=ru): Сравните повторяющиеся стимулы и создайте карточку запроса
 - [Тест на реакцию на стресс](https://dopabrain.com/stress-response/?lang=ru): Какой у вас тип стрессовой реакции?
@@ -453,7 +453,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Цветовой тест](https://dopabrain.com/color-personality/?lang=ru): 7 выборов и ваша палитра
 - [Тест типа мозга](https://dopabrain.com/brain-type/?lang=ru): Какой у вас тип мозга?
 - [Тест: какое вы животное?](https://dopabrain.com/animal-personality/?lang=ru): Узнайте, какое животное вам ближе
-- [10 лет спустя](https://dopabrain.com/future-self/?lang=ru): Откройте свой архетип будущего
+- [Выбор будущего я](https://dopabrain.com/future-self/?lang=ru): Откройте свой архетип будущего
 - [Тест: ваша позиция в K-POP-группе](https://dopabrain.com/kpop-position/?lang=ru): 12 ситуаций и ваша роль в группе
 - [Какой у вас эмоциональный возраст?](https://dopabrain.com/emotional-age/?lang=ru): 10 повседневных ситуаций, по одному нажатию
 - [Тест на тип привязанности](https://dopabrain.com/attachment-style/?lang=ru): Ответьте на сообщения партнёра и узнайте свой тип
@@ -464,7 +464,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Тест на токсичные черты](https://dopabrain.com/toxic-trait/?lang=ru): Привычки в переписке
 - [Тест «Айсберг эмоций»](https://dopabrain.com/emotion-iceberg/?lang=ru): Что вы показываете и что чувствуете
 - [MBTI-тест городов](https://dopabrain.com/mbti-city/?lang=ru): Какой город вам подходит?
-- [Быстрый тест IQ](https://dopabrain.com/iq-test/?lang=ru): 10 головоломок в стиле IQ, для развлечения
+- [Быстрый IQ-тест](https://dopabrain.com/iq-test/?lang=ru): 10 головоломок в стиле IQ, для развлечения
 - [2048 Головоломка](https://dopabrain.com/puzzle-2048/?lang=ru): Игра слияния числовых плиток
 - [Анализатор доски 2048](https://dopabrain.com/puzzle-2048/coach.html?lang=ru): Сравнение всех допустимых ходов
 - [Тест цветового зрения](https://dopabrain.com/color-blindness/?lang=ru): Найдите другой цвет
@@ -512,11 +512,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## 日本語
 
-- [ストレスレベルチェック](https://dopabrain.com/stress-check/?lang=ja): あなたの ストレスレベルを測定
+- [ストレステスト](https://dopabrain.com/stress-check/?lang=ja): あなたの ストレスレベルを測定
 - [7日間ストレスリセットプラン](https://dopabrain.com/stress-check/plan.html?lang=ja): 非公開のパーソナル実践プラン
 - [境界線・お願い文ビルダー](https://dopabrain.com/stress-check/script.html?lang=ja): 難しい会話の言葉を準備する
 - [境界線フレーズ集](https://dopabrain.com/stress-check/library.html?lang=ja): 難しい会話の明確な例文をコピー・編集
-- [HSP 感受性テスト](https://dopabrain.com/hsp-test/?lang=ja): あなたは繊細さん？
+- [HSPテスト](https://dopabrain.com/hsp-test/?lang=ja): あなたは繊細さん？
 - [5分間 感覚過負荷リセットカード](https://dopabrain.com/hsp-test/reset.html?lang=ja): 強い刺激を下げる時間別ポケットプラン
 - [感覚負荷マップ](https://dopabrain.com/hsp-test/map.html?lang=ja): 繰り返す刺激を比べて環境リクエストカードを作成
 - [ストレス反応テスト](https://dopabrain.com/stress-response/?lang=ja): あなたのストレス反応タイプは？
@@ -527,9 +527,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [モーニングルーチンプランナー](https://dopabrain.com/routine-planner/?lang=ja): 朝の習慣と生産性アプリ
 - [習慣トラッカー](https://dopabrain.com/habit-tracker/?lang=ja): 毎日の習慣を追跡する
 - [カラー診断](https://dopabrain.com/color-personality/?lang=ja): 7回選んでわかる私の配色
-- [脳型診断テスト](https://dopabrain.com/brain-type/?lang=ja): あなたの脳型は?
+- [脳タイプ診断](https://dopabrain.com/brain-type/?lang=ja): あなたの脳型は?
 - [動物性格診断](https://dopabrain.com/animal-personality/?lang=ja): あなたの内なる動物を見つけよう
-- [10年後のあなた](https://dopabrain.com/future-self/?lang=ja): 未来の自分を発見する
+- [未来の自分・選択テスト](https://dopabrain.com/future-self/?lang=ja): 未来の自分を発見する
 - [K-POP ポジション診断](https://dopabrain.com/kpop-position/?lang=ja): 12の場面でわかるあなたのポジション
 - [感情年齢テスト](https://dopabrain.com/emotional-age/?lang=ja): 日常の10場面、1回ずつ押すだけ
 - [愛着スタイル診断](https://dopabrain.com/attachment-style/?lang=ja): 恋人のメッセージに返信してわかる
@@ -612,11 +612,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Español
 
-- [Comprobador de Nivel de Estrés](https://dopabrain.com/stress-check/?lang=es): Mide tu nivel de estrés
+- [Test de Estrés](https://dopabrain.com/stress-check/?lang=es): Mide tu nivel de estrés
 - [Plan de 7 Días para Reducir el Estrés](https://dopabrain.com/stress-check/plan.html?lang=es): Un plan de acción privado y personalizado
 - [Generador de Límites y Peticiones](https://dopabrain.com/stress-check/script.html?lang=es): Encuentra palabras claras para una conversación difícil
 - [Biblioteca de Frases para Límites](https://dopabrain.com/stress-check/library.html?lang=es): Copia y adapta frases claras para conversaciones difíciles
-- [Test de Sensibilidad HSP](https://dopabrain.com/hsp-test/?lang=es): ¿Eres altamente sensible?
+- [Test PAS](https://dopabrain.com/hsp-test/?lang=es): ¿Eres altamente sensible?
 - [Tarjeta de Reinicio Sensorial de 5 Minutos](https://dopabrain.com/hsp-test/reset.html?lang=es): Plan breve y cronometrado para bajar estímulos intensos
 - [Mapa de Carga Sensorial](https://dopabrain.com/hsp-test/map.html?lang=es): Compara estímulos recurrentes y crea una tarjeta de entorno
 - [Test de Respuesta al Estrés](https://dopabrain.com/stress-response/?lang=es): ¿Lucha, huida, bloqueo o complacencia?
@@ -627,9 +627,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Planificador de Rutina Matutina](https://dopabrain.com/routine-planner/?lang=es): Aplicación de rutina matutina y productividad
 - [Rastreador de Hábitos](https://dopabrain.com/habit-tracker/?lang=es): Rastrear sus hábitos diarios
 - [Test de colores](https://dopabrain.com/color-personality/?lang=es): Elige 7 veces y mira tu paleta
-- [Test de Tipo de Cerebro](https://dopabrain.com/brain-type/?lang=es): ¿Cuál es tu tipo de cerebro?
+- [Test de tipo cerebral](https://dopabrain.com/brain-type/?lang=es): ¿Cuál es tu tipo de cerebro?
 - [Test de Personalidad Animal](https://dopabrain.com/animal-personality/?lang=es): Encuentra tu animal interior
-- [10 Años en el Futuro](https://dopabrain.com/future-self/?lang=es): Descubre tu yo futuro
+- [Elecciones del Yo Futuro](https://dopabrain.com/future-self/?lang=es): Descubre tu yo futuro
 - [Test de Rol K-POP](https://dopabrain.com/kpop-position/?lang=es): Doce situaciones y tu posición de idol
 - [Edad emocional](https://dopabrain.com/emotional-age/?lang=es): Diez situaciones cotidianas, un toque en cada una
 - [Test de Estilo de Apego](https://dopabrain.com/attachment-style/?lang=es): Responde a los mensajes de tu pareja y descubre tu estilo
@@ -640,7 +640,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Test de rasgos tóxicos](https://dopabrain.com/toxic-trait/?lang=es): Lo que dicen tus mensajes
 - [Test del iceberg emocional](https://dopabrain.com/emotion-iceberg/?lang=es): Lo que muestras y lo que sientes
 - [Test MBTI de ciudades](https://dopabrain.com/mbti-city/?lang=es): ¿Qué ciudad va contigo?
-- [Prueba de IQ Rápida](https://dopabrain.com/iq-test/?lang=es): 10 puzles de estilo CI, por diversión
+- [Prueba Rápida de CI](https://dopabrain.com/iq-test/?lang=es): 10 puzles de estilo CI, por diversión
 - [Puzzle 2048](https://dopabrain.com/puzzle-2048/?lang=es): Juego de fusión de fichas numéricas
 - [Analizador de tablero 2048](https://dopabrain.com/puzzle-2048/coach.html?lang=es): Compara todos los movimientos válidos
 - [Test de Sensibilidad al Color](https://dopabrain.com/color-blindness/?lang=es): Encuentra el color diferente
@@ -705,11 +705,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Português
 
-- [Verificador de Nível de Estresse](https://dopabrain.com/stress-check/?lang=pt): Meça seu nível de estresse
+- [Teste de Estresse](https://dopabrain.com/stress-check/?lang=pt): Meça seu nível de estresse
 - [Plano de 7 Dias para Reduzir o Estresse](https://dopabrain.com/stress-check/plan.html?lang=pt): Um plano de ação privado e personalizado
 - [Gerador de Limites e Pedidos](https://dopabrain.com/stress-check/script.html?lang=pt): Encontre palavras claras para uma conversa difícil
 - [Biblioteca de Frases para Limites](https://dopabrain.com/stress-check/library.html?lang=pt): Copie e adapte frases claras para conversas difíceis
-- [Teste de Sensibilidade HSP](https://dopabrain.com/hsp-test/?lang=pt): Você é altamente sensível?
+- [Teste HSP](https://dopabrain.com/hsp-test/?lang=pt): Você é altamente sensível?
 - [Cartão de Reset Sensorial de 5 Minutos](https://dopabrain.com/hsp-test/reset.html?lang=pt): Plano curto e cronometrado para reduzir estímulos
 - [Mapa de Carga Sensorial](https://dopabrain.com/hsp-test/map.html?lang=pt): Compare estímulos recorrentes e crie um cartão de ambiente
 - [Teste de Resposta ao Estresse](https://dopabrain.com/stress-response/?lang=pt): Luta, fuga, congela ou agrada?
@@ -722,7 +722,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Teste de cores](https://dopabrain.com/color-personality/?lang=pt): Escolha 7 vezes e veja sua paleta
 - [Teste de Tipo Cerebral](https://dopabrain.com/brain-type/?lang=pt): Qual é o seu tipo de cérebro?
 - [Teste de Personalidade Animal](https://dopabrain.com/animal-personality/?lang=pt): Encontre seu animal interior
-- [10 Anos no Futuro](https://dopabrain.com/future-self/?lang=pt): Descubra seu futuro pessoal
+- [Escolhas do Eu Futuro](https://dopabrain.com/future-self/?lang=pt): Descubra seu futuro pessoal
 - [Teste de Função K-POP](https://dopabrain.com/kpop-position/?lang=pt): Doze situações e sua posição de idol
 - [Idade emocional](https://dopabrain.com/emotional-age/?lang=pt): Dez situações do dia a dia, um toque em cada
 - [Teste de Estilo de Apego](https://dopabrain.com/attachment-style/?lang=pt): Responda às mensagens do par e veja seu estilo
@@ -733,7 +733,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Teste de traços tóxicos](https://dopabrain.com/toxic-trait/?lang=pt): O que suas mensagens dizem
 - [Teste do iceberg emocional](https://dopabrain.com/emotion-iceberg/?lang=pt): O que você mostra e o que sente
 - [Teste MBTI de cidades](https://dopabrain.com/mbti-city/?lang=pt): Qual cidade combina com você?
-- [Teste de IQ Rápido](https://dopabrain.com/iq-test/?lang=pt): 10 enigmas no estilo QI, por diversão
+- [Teste Rápido de QI](https://dopabrain.com/iq-test/?lang=pt): 10 enigmas no estilo QI, por diversão
 - [Puzzle 2048](https://dopabrain.com/puzzle-2048/?lang=pt): Jogo de fusão de tiles numéricos
 - [Analisador de tabuleiro 2048](https://dopabrain.com/puzzle-2048/coach.html?lang=pt): Compare todas as jogadas válidas
 - [Teste de Sensibilidade de Cor](https://dopabrain.com/color-blindness/?lang=pt): Encontre a cor diferente
@@ -787,11 +787,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Indonesia
 
-- [Pemeriksa Tingkat Stres](https://dopabrain.com/stress-check/?lang=id): Ukur tingkat stresmu
+- [Tes Stres](https://dopabrain.com/stress-check/?lang=id): Ukur tingkat stresmu
 - [Rencana Reset Stres 7 Hari](https://dopabrain.com/stress-check/plan.html?lang=id): Rencana tindakan pribadi dan personal
 - [Pembuat Skrip Batas & Permintaan](https://dopabrain.com/stress-check/script.html?lang=id): Temukan kata yang jelas untuk percakapan sulit
 - [Pustaka Frasa Batasan](https://dopabrain.com/stress-check/library.html?lang=id): Salin dan edit frasa jelas untuk percakapan sulit
-- [Tes Sensitivitas HSP](https://dopabrain.com/hsp-test/?lang=id): Sangat sensitif atau tidak?
+- [Tes HSP](https://dopabrain.com/hsp-test/?lang=id): Sangat sensitif atau tidak?
 - [Kartu Reset Sensorik 5 Menit](https://dopabrain.com/hsp-test/reset.html?lang=id): Rencana singkat untuk mengurangi input intens
 - [Peta Beban Sensorik](https://dopabrain.com/hsp-test/map.html?lang=id): Bandingkan input berulang dan buat kartu permintaan lingkungan
 - [Tes Respons Stres](https://dopabrain.com/stress-response/?lang=id): Apa tipe respons stresmu?
@@ -804,7 +804,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Tes Warna](https://dopabrain.com/color-personality/?lang=id): Pilih 7 kali dan lihat paletmu
 - [Tes Tipe Otak](https://dopabrain.com/brain-type/?lang=id): Apa tipe otakmu?
 - [Tes Kepribadian Hewan](https://dopabrain.com/animal-personality/?lang=id): Temukan hewan yang mirip denganmu
-- [10 Tahun Kemudian](https://dopabrain.com/future-self/?lang=id): Temukan dirimu di masa depan
+- [Pilihan Diri Masa Depan](https://dopabrain.com/future-self/?lang=id): Temukan dirimu di masa depan
 - [Tes Peran K-POP](https://dopabrain.com/kpop-position/?lang=id): 12 situasi untuk menemukan posisi idolmu
 - [Tes Usia Emosi](https://dopabrain.com/emotional-age/?lang=id): 10 situasi sehari-hari, sekali ketuk
 - [Tes Gaya Kelekatan](https://dopabrain.com/attachment-style/?lang=id): Balas pesan pasangan dan lihat gayamu
@@ -867,11 +867,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Türkçe
 
-- [Stres Seviyesi Kontrolü](https://dopabrain.com/stress-check/?lang=tr): Stres seviyenizi ölçün
+- [Stres Testi](https://dopabrain.com/stress-check/?lang=tr): Stres seviyenizi ölçün
 - [7 Günlük Stres Sıfırlama Planı](https://dopabrain.com/stress-check/plan.html?lang=tr): Özel ve kişiselleştirilmiş eylem planı
 - [Sınır ve İstek Metni Oluşturucu](https://dopabrain.com/stress-check/script.html?lang=tr): Zor bir konuşma için net sözler bulun
 - [Sınır İfadeleri Kitaplığı](https://dopabrain.com/stress-check/library.html?lang=tr): Zor konuşmalar için net ifadeleri kopyalayıp düzenleyin
-- [HSP Hassasiyet Testi](https://dopabrain.com/hsp-test/?lang=tr): Yüksek hassasiyetli misiniz?
+- [HSP Testi](https://dopabrain.com/hsp-test/?lang=tr): Yüksek hassasiyetli misiniz?
 - [5 Dakikalık Duyusal Sıfırlama Kartı](https://dopabrain.com/hsp-test/reset.html?lang=tr): Yoğun uyaranı azaltmak için zamanlı kısa plan
 - [Duyusal Yük Haritası](https://dopabrain.com/hsp-test/map.html?lang=tr): Tekrarlanan uyaranları karşılaştırıp ortam talep kartı oluşturun
 - [Stres Tepkisi Testi](https://dopabrain.com/stress-response/?lang=tr): Stres tepki tipiniz ne?
@@ -884,7 +884,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Renk Testi](https://dopabrain.com/color-personality/?lang=tr): 7 seçim yapın, paletinizi görün
 - [Beyin Tipi Testi](https://dopabrain.com/brain-type/?lang=tr): Beyin tipiniz nedir?
 - [Hayvan Kişilik Testi](https://dopabrain.com/animal-personality/?lang=tr): Size benzeyen hayvanı bulun
-- [10 Yıl Sonra](https://dopabrain.com/future-self/?lang=tr): Gelecekteki halinizi keşfedin
+- [Gelecek Ben Seçimleri](https://dopabrain.com/future-self/?lang=tr): Gelecekteki halinizi keşfedin
 - [K-POP Pozisyon Testi](https://dopabrain.com/kpop-position/?lang=tr): 12 durumla idol pozisyonunuz
 - [Duygusal Yaş Testi](https://dopabrain.com/emotional-age/?lang=tr): 10 günlük durum, her birinde tek dokunuş
 - [Bağlanma Stili Testi](https://dopabrain.com/attachment-style/?lang=tr): Partnerin mesajlarını yanıtlayın, stilinizi görün
@@ -941,11 +941,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Deutsch
 
-- [Stressabbau-Check](https://dopabrain.com/stress-check/?lang=de): Wie hoch ist der Stress gerade?
+- [Stresstest](https://dopabrain.com/stress-check/?lang=de): Wie hoch ist der Stress gerade?
 - [7-Tage-Plan gegen Stress](https://dopabrain.com/stress-check/plan.html?lang=de): Ein privater, persönlicher Aktionsplan
 - [Generator für Grenzen & Bitten](https://dopabrain.com/stress-check/script.html?lang=de): Klare Worte für ein schwieriges Gespräch
 - [Bibliothek für klare Grenzen](https://dopabrain.com/stress-check/library.html?lang=de): Klare Formulierungen für schwierige Gespräche kopieren und anpassen
-- [HSP-Sensibilitätstest](https://dopabrain.com/hsp-test/?lang=de): Hochsensibel oder nicht?
+- [HSP-Test](https://dopabrain.com/hsp-test/?lang=de): Hochsensibel oder nicht?
 - [5-Minuten-Karte bei Reizüberflutung](https://dopabrain.com/hsp-test/reset.html?lang=de): Kurzer Zeitplan zum Senken starker Reize
 - [Sensorische Belastungskarte](https://dopabrain.com/hsp-test/map.html?lang=de): Wiederkehrende Reize vergleichen und eine Umgebungskarte erstellen
 - [Stressreaktions-Test](https://dopabrain.com/stress-response/?lang=de): Kampf, Flucht, Erstarren oder Anpassen?
@@ -958,7 +958,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Farbtest](https://dopabrain.com/color-personality/?lang=de): 7-mal wählen und deine Palette sehen
 - [Gehirn-Typ-Test](https://dopabrain.com/brain-type/?lang=de): Welcher Gehirntyp bist du?
 - [Tier-Persönlichkeitstest](https://dopabrain.com/animal-personality/?lang=de): Welches Tier passt am besten?
-- [In 10 Jahren](https://dopabrain.com/future-self/?lang=de): Ein Blick auf das Ich von morgen
+- [Entscheidungen des Zukunfts-Ichs](https://dopabrain.com/future-self/?lang=de): Ein Blick auf das Ich von morgen
 - [K-POP Rollen-Test](https://dopabrain.com/kpop-position/?lang=de): Zwölf Situationen, deine Idol-Position
 - [Wie alt bist du emotional?](https://dopabrain.com/emotional-age/?lang=de): Zehn Alltagssituationen, je ein Tipp
 - [Bindungstyp-Test](https://dopabrain.com/attachment-style/?lang=de): Antworte auf Nachrichten und sieh deinen Stil
@@ -1032,11 +1032,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Français
 
-- [Vérificateur de Niveau de Stress](https://dopabrain.com/stress-check/?lang=fr): Mesurez votre niveau de stress
+- [Test de Stress](https://dopabrain.com/stress-check/?lang=fr): Mesurez votre niveau de stress
 - [Programme Anti-Stress de 7 Jours](https://dopabrain.com/stress-check/plan.html?lang=fr): Un plan d’action privé et personnalisé
 - [Générateur de Limites et Demandes](https://dopabrain.com/stress-check/script.html?lang=fr): Trouvez des mots clairs pour une conversation difficile
 - [Bibliothèque de Phrases pour Poser ses Limites](https://dopabrain.com/stress-check/library.html?lang=fr): Copiez et adaptez des phrases claires pour les conversations difficiles
-- [Test de Sensibilité HSP](https://dopabrain.com/hsp-test/?lang=fr): Êtes-vous hypersensible ?
+- [Test HSP](https://dopabrain.com/hsp-test/?lang=fr): Êtes-vous hypersensible ?
 - [Carte Sensorielle de 5 Minutes](https://dopabrain.com/hsp-test/reset.html?lang=fr): Petit plan chronométré pour réduire les stimuli intenses
 - [Carte de Charge Sensorielle](https://dopabrain.com/hsp-test/map.html?lang=fr): Comparez les stimuli récurrents et créez une carte de demande
 - [Test de réaction au stress](https://dopabrain.com/stress-response/?lang=fr): Combat, fuite, gel ou soumission ?
@@ -1047,9 +1047,9 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Planificateur de Routine Matinale](https://dopabrain.com/routine-planner/?lang=fr): Application de routine matinale et productivité
 - [Suivi des Habitudes](https://dopabrain.com/habit-tracker/?lang=fr): Suivez vos habitudes quotidiennes
 - [Test des couleurs](https://dopabrain.com/color-personality/?lang=fr): 7 choix pour voir votre palette
-- [Test de Type de Cerveau](https://dopabrain.com/brain-type/?lang=fr): Quel est votre type de cerveau?
+- [Test de type cérébral](https://dopabrain.com/brain-type/?lang=fr): Quel est votre type de cerveau?
 - [Test de Personnalité Animale](https://dopabrain.com/animal-personality/?lang=fr): Trouvez votre animal intérieur
-- [10 Ans Plus Tard](https://dopabrain.com/future-self/?lang=fr): Découvrez votre futur moi
+- [Choix du Moi Futur](https://dopabrain.com/future-self/?lang=fr): Découvrez votre futur moi
 - [Test de Rôle K-POP](https://dopabrain.com/kpop-position/?lang=fr): Douze situations, votre position d’idol
 - [Votre âge émotionnel](https://dopabrain.com/emotional-age/?lang=fr): Dix situations du quotidien, un geste chacune
 - [Test de style d'attachement](https://dopabrain.com/attachment-style/?lang=fr): Répondez aux messages d’un partenaire et découvrez votre style

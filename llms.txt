@@ -6,11 +6,11 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Stress and senses
 
-- [Stress Level Check](https://dopabrain.com/stress-check/?lang=en): Measure your stress level
+- [Stress Test](https://dopabrain.com/stress-check/?lang=en): Measure your stress level
 - [7-Day Stress Reset Plan](https://dopabrain.com/stress-check/plan.html?lang=en): A private, personalized action plan
 - [Boundary & Request Script Builder](https://dopabrain.com/stress-check/script.html?lang=en): Find clear words for a difficult conversation
 - [Boundary Phrase Library](https://dopabrain.com/stress-check/library.html?lang=en): Copy and edit clear phrases for difficult conversations
-- [HSP Sensitivity Test](https://dopabrain.com/hsp-test/?lang=en): Are you highly sensitive?
+- [HSP Test](https://dopabrain.com/hsp-test/?lang=en): Are you highly sensitive?
 - [5-Minute Sensory Reset Card](https://dopabrain.com/hsp-test/reset.html?lang=en): A timed pocket plan for lowering intense input
 - [Sensory Load Map](https://dopabrain.com/hsp-test/map.html?lang=en): Compare recurring input and build an environment request card
 - [Stress Response Test](https://dopabrain.com/stress-response/?lang=en): Fight, Flight, Freeze, or Fawn?
@@ -29,7 +29,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Color Test](https://dopabrain.com/color-personality/?lang=en): Pick 7 times and see your palette
 - [Brain Type Test](https://dopabrain.com/brain-type/?lang=en): What is your brain type?
 - [Animal Personality Test](https://dopabrain.com/animal-personality/?lang=en): Find your inner animal
-- [10 Years From Now](https://dopabrain.com/future-self/?lang=en): Discover your future archetype
+- [Future Self Choices](https://dopabrain.com/future-self/?lang=en): Discover your future archetype
 - [K-POP Position Test](https://dopabrain.com/kpop-position/?lang=en): Twelve situations, one idol position
 - [Emotional Age Test](https://dopabrain.com/emotional-age/?lang=en): Ten everyday situations, one tap each
 
@@ -46,7 +46,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 
 ## Brain and puzzles
 
-- [Quick IQ Test](https://dopabrain.com/iq-test/?lang=en): Ten IQ-style puzzles, just for fun
+- [Free IQ Test](https://dopabrain.com/iq-test/?lang=en): Ten IQ-style puzzles, just for fun
 - [2048 Puzzle](https://dopabrain.com/puzzle-2048/?lang=en): Number tile merging game
 - [2048 Board Analyzer](https://dopabrain.com/puzzle-2048/coach.html?lang=en): Compare every legal next move
 - [Color Sensitivity Test](https://dopabrain.com/color-blindness/?lang=en): Find the different color
