@@ -79,6 +79,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [취침 잡생각 선반 & 90초 인지 셔플](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=ko): 떠오르는 걱정을 내일 10시 칸에 적어 두고, 서로 상관없는 장면을 90초 동안 떠올려 보세요
 - [숫자 퍼즐 풀이](https://dopabrain.com/portal/tools/ko/number-puzzle-solver.html): 밀어서 맞추는 숫자 퍼즐을 그대로 입력하면 맞추는 순서를 알려 주는 도구
 - [나를 얼마나 알아?](https://dopabrain.com/portal/tools/ko/know-me.html): 7문제에 답하고 링크를 보내면 친구가 맞히고, 친구 문제도 돌아오는 퀴즈
+- [조하리의 창 테스트](https://dopabrain.com/portal/tools/ko/johari-window.html): 나와 친구가 낱말 5개씩 골라 나만 몰랐던 내 모습을 찾는 테스트와 A4 활동지
 - [윷놀이판 만들기](https://dopabrain.com/portal/tools/ko/yut-board.html): 미션을 직접 써넣고 A4 1장, 4장, 9장 크기로 인쇄하는 윷놀이 말판 도안
 - [오늘의 두뇌 게임 서킷](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=ko): 집중 영역과 시간에 맞춘 일일 게임 플레이리스트
 - [전생 이야기 만들기](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=ko): 다섯 장면으로 만드는 가상의 시대 이야기
@@ -192,6 +193,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Daily 60-Second Mind Check-In](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=en): Rate energy, tension & fog to get a personalized tool prescription + local 7-day streak
 - [Bedtime Racing-Mind Worry Shelf & Sleep Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=en): Write bedtime worries down for 10 AM tomorrow, then picture unrelated things for 90 seconds
 - [How well do you know me?](https://dopabrain.com/portal/tools/know-me.html): Answer 7 questions, send the link, see how many your friend gets right
+- [Johari window test](https://dopabrain.com/portal/tools/johari-window.html): You pick 5 words, friends pick 5 for you: see what they notice that you missed
 - [Yut Nori board maker](https://dopabrain.com/portal/tools/yut-board.html): Print a Yut Nori board on 1, 4 or 9 sheets, blank or with your own challenges
 - [Daily Brain Game Circuit](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=en): A 5–15 minute game playlist with a local streak
 - [Past Life Story Studio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=en): Compose and collect fictional five-scene era stories
@@ -678,6 +680,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Diagnóstico Diferencial: Burnout vs. Estrés](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=es): Distingue sobrecarga aguda de agotamiento crónico por burnout y desbloquea tu ruta de recuperación
 - [Check-In Mental Diario (60s)](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=es): Evalúa energía, tensión y niebla mental en 60s para recibir una receta de herramientas y racha local
 - [Estante de Preocupaciones Nocturnas y Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=es): Anota las preocupaciones para mañana a las 10 e imagina cosas sin relación durante 90 segundos
+- [Test de la ventana de Johari](https://dopabrain.com/portal/tools/es/johari-window.html): Tú eliges 5 palabras y tus amigos otras 5: descubre lo que ellos ven y tú no
 - [Circuito diario de juegos mentales](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=es): Lista de 5–15 minutos con racha local
 - [Estudio de historias de vidas pasadas](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=es): Crea relatos ficticios de cinco escenas
 - [Constructor de Guiones de Límites Sanos](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=es): Genera frases claras y sin culpa para poner límites en trabajo, familia, amistades y pareja
@@ -1008,6 +1011,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Burnout vs. Stress Differenzial-Audit](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=de): Unterscheide akute Überlastung von chronischer Burnout-Erschöpfung mit Erholungs-Fahrplan
 - [60-Sekunden-Mind-Check-in](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=de): Bewerte Energie, Anspannung & Brain Fog in 60s für eine persönliche Tool-Empfehlung + 7-Tage-Serie
 - [Gedanken-Ablage vorm Schlafen & Cognitive Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=de): Sorgen auf morgen 10 Uhr legen und 90 Sekunden lang an Dinge ohne Zusammenhang denken
+- [Johari-Fenster-Test](https://dopabrain.com/portal/tools/de/johari-window.html): Du wählst 5 Wörter, Freunde wählen 5 für dich: Sieh, was nur sie bemerken
 - [Täglicher Denkspiel-Parcours](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=de): 5–15-Minuten-Spielliste mit lokaler Serie
 - [Früheres-Leben-Geschichtenstudio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=de): Erstelle fiktive Geschichten in fünf Szenen
 - [Gesunde-Grenzen-Skript-Builder](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=de): Erstelle ruhige, schuldfreie Abgrenzungs-Sätze für Job, Familie, Freunde und Partnerschaft
@@ -1099,6 +1103,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Différentiel Burn-out vs Stress](https://dopabrain.com/portal/tools/burnout-stress-differential.html?lang=fr): Distinguez surcharge passagère et épuisement chronique pour débloquer votre feuille de route
 - [Bilan Mental Quotidien (60s)](https://dopabrain.com/portal/tools/daily-mind-checkin.html?lang=fr): Évaluez énergie, tension et brouillard mental en 60s pour une prescription d’outils + série locale
 - [Étagère à Soucis du Soir & Cognitive Shuffle Sommeil](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=fr): Notez vos soucis pour demain 10 h, puis imaginez pendant 90 secondes des choses sans lien entre elles
+- [Test de la fenêtre de Johari](https://dopabrain.com/portal/tools/fr/johari-window.html): Tu choisis 5 mots, tes amis 5 autres : découvre ce qu’ils voient et pas toi
 - [Circuit quotidien de jeux cérébraux](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=fr): Sélection de 5–15 minutes avec série locale
 - [Studio d’histoires de vies antérieures](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=fr): Créez des récits fictifs en cinq scènes
 - [Générateur de Scripts de Limites Saines](https://dopabrain.com/portal/tools/boundary-script-builder.html?lang=fr): Créez des phrases calmes et sans culpabilité pour poser vos limites au travail ou en famille
