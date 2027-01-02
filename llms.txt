@@ -93,6 +93,7 @@ Languages: 한국어 (ko), English (en), 中文 (zh), हिन्दी (hi), �
 - [Bedtime Racing-Mind Worry Shelf & Sleep Shuffle](https://dopabrain.com/portal/tools/racing-mind-bedtime-worry-shelf.html?lang=en): Write bedtime worries down for 10 AM tomorrow, then picture unrelated things for 90 seconds
 - [How well do you know me?](https://dopabrain.com/portal/tools/know-me.html): Answer 7 questions, send the link, see how many your friend gets right
 - [Johari window test](https://dopabrain.com/portal/tools/johari-window.html): You pick 5 words, friends pick 5 for you: see what they notice that you missed
+- [North, South, East or West?](https://dopabrain.com/portal/tools/compass-test.html): Eight quick scenes show how you act in a group, with a hand count and a printable sheet
 - [Yut Nori board maker](https://dopabrain.com/portal/tools/yut-board.html): Print a Yut Nori board on 1, 4 or 9 sheets, blank or with your own challenges
 - [Daily Brain Game Circuit](https://dopabrain.com/portal/tools/brain-game-workout.html?lang=en): A 5–15 minute game playlist with a local streak
 - [Past Life Story Studio](https://dopabrain.com/portal/tools/past-life-story-studio.html?lang=en): Compose and collect fictional five-scene era stories
